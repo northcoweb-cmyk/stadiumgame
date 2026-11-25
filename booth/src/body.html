@@ -1,0 +1,114 @@
+<title>Faceoff Live</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>/*@@CSS@@*/</style>
+
+<div id="app">
+  <header id="top">
+    <div class="brand"><span class="net">ICE<b>CAST</b></span><span class="show">FACEOFF LIVE</span></div>
+    <div class="onair" id="onair"><i></i><span id="onairTxt">STANDBY</span><code id="tc">00:00:00</code></div>
+    <div class="viewers"><span class="lbl">Watching</span><b id="viewers">—</b><canvas id="vSpark" width="120" height="28"></canvas></div>
+    <div class="grade"><span class="lbl">Broadcast grade</span><b id="gradeTop">—</b></div>
+    <div class="topctl">
+      <button id="btnMute" class="ghost" title="Arena sound (S)">Sound on</button>
+      <button id="btnPause" class="ghost" title="Pause (Esc)">Pause</button>
+    </div>
+  </header>
+
+  <aside id="spot" aria-label="Spotting board">
+    <div class="phead">Spotting board <span>tap a name for the hot card</span></div>
+    <div id="spotTeams"></div>
+  </aside>
+
+  <main id="stage">
+    <div id="camBar">
+      <div class="seg" role="tablist" aria-label="View">
+        <button data-view="program" class="on">Program feed</button>
+        <button data-view="booth">Booth</button>
+        <button data-view="free">Arena cam</button>
+      </div>
+      <span class="hint" id="viewHint">What viewers at home are seeing.</span>
+    </div>
+    <div id="screen">
+      <canvas id="cv"></canvas>
+      <div id="gfxWrap"><div id="gfx">
+        <div id="bugTop"><span class="wm">ICE<b>CAST</b></span><span class="live" id="liveTag">LIVE</span></div>
+        <div id="replayTag" hidden>REPLAY</div>
+        <div id="chip" hidden></div>
+        <div id="l3" hidden></div>
+        <div id="statGfx" hidden></div>
+        <div id="cc" hidden><div id="ccAnalyst" hidden></div><div id="ccMe"></div></div>
+        <div id="bug">
+          <div class="b-net">ICE<b>CAST</b></div>
+          <div class="b-team" id="bugT1"><i></i><span class="ab"></span><b class="sc">0</b></div>
+          <div class="b-team" id="bugT0"><i></i><span class="ab"></span><b class="sc">0</b></div>
+          <div class="b-clock"><span id="bugPer">1ST</span><b id="bugClock">6:00</b></div>
+          <div class="b-pp" id="bugPP" hidden></div>
+        </div>
+        <div id="wipe" hidden><div class="w1"></div><div class="w2"></div><div class="wl">ICE<b>CAST</b><small>INSTANT REPLAY</small></div></div>
+        <div id="ad" hidden></div>
+        <div id="inter" hidden></div>
+        <div id="titleCard" hidden></div>
+      </div></div>
+      <div id="setup">
+        <div class="card">
+          <div class="kicker">IceCast Sports presents</div>
+          <h1>Faceoff Live</h1>
+          <p class="match"><span class="t1">Ironwood Forge</span> at <span class="t0">Lakeshore Blizzard</span> · Harborview Arena</p>
+          <p class="lede">You're the play-by-play voice tonight. Call the game, keep the viewers, and talk it over with your color analyst, Denny Ruiz. The producer is in your ear.</p>
+          <div class="fields">
+            <label>Your on-air name<input id="fName" maxlength="24" placeholder="e.g. Sam Rivers" autocomplete="off"></label>
+            <label>Period length<select id="fLen"><option value="180">3 min (quick)</option><option value="360" selected>6 min</option><option value="600">10 min</option><option value="1200">20 min (full NHL)</option></select></label>
+            <label>Microphone<select id="fMic"><option value="ptt" selected>Hold Space to talk</option><option value="open">Open mic (click to toggle)</option></select></label>
+            <label>Tonight's sponsor<input id="fSponsor" maxlength="26" value="Harbor Lane Realty" autocomplete="off"></label>
+            <label class="chk"><input type="checkbox" id="fVoice" checked> Denny speaks out loud</label>
+          </div>
+          <button id="goAir" class="primary">Go to air</button>
+          <p class="fine" id="setupNote">Use headphones so the crowd noise stays out of your mic. Claude's dictation turns your voice into text, and the game scores those words against the play. The page never receives your audio, only the words.</p>
+        </div>
+      </div>
+      <div id="pauseVeil" hidden><b>Paused</b><span>Press Esc or Resume to continue the broadcast.</span><button id="resume" class="primary">Resume</button></div>
+    </div>
+
+    <section id="strip">
+      <div class="ifb">
+        <div class="phead">IFB · Producer <span id="ifbCount"></span></div>
+        <div id="ifbNow" class="ifb-now">Standing by for the open.</div>
+        <div id="ifbBar"><i></i></div>
+      </div>
+      <div class="mic">
+        <button id="micBtn" class="mic-btn" aria-pressed="false"><span class="dot"></span><span id="micLbl">Hold to talk</span><kbd>Space</kbd></button>
+        <div class="me-line"><span class="who">You</span><span id="meText" class="t">Your call shows up here as you speak.</span></div>
+        <form id="typeForm" hidden><input id="typeIn" placeholder="Dictation isn't available here. Type your call and press Enter." autocomplete="off"></form>
+      </div>
+      <div class="ana">
+        <div class="ana-head"><span class="av">DR</span><div><b>Denny Ruiz</b><small>Color analyst · 11 NHL seasons on the blue line</small></div><button id="tossBtn" class="ghost" title="Toss to Denny (D)">Toss to Denny <kbd>D</kbd></button></div>
+        <div id="anaText" class="t">"Big night in Harborview. Let's have some fun."</div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="desk">
+    <div class="tabs" role="tablist">
+      <button data-tab="cards" class="on">Hot cards</button>
+      <button data-tab="pbp">Play-by-play</button>
+      <button data-tab="stats">Stats</button>
+      <button data-tab="grade">Your grade</button>
+    </div>
+    <div class="tab" id="tab-cards">
+      <div id="bigCard" class="index"></div>
+      <div class="cardnav"><button id="cPrev" class="ghost">◀ <kbd>[</kbd></button><span id="cPos"></span><button id="cNext" class="ghost"><kbd>]</kbd> ▶</button></div>
+      <div class="cardgroups" id="cardGroups"></div>
+      <div id="myCards">
+        <div class="phead">My cards <span>saved in this browser</span></div>
+        <form id="cardForm"><input id="cTitle" maxlength="40" placeholder="Card title" autocomplete="off"><textarea id="cBody" rows="3" maxlength="600" placeholder="What you want to say on air"></textarea><button class="primary small">Add card</button></form>
+      </div>
+    </div>
+    <div class="tab" id="tab-pbp" hidden><ol id="pbpList"></ol></div>
+    <div class="tab" id="tab-stats" hidden><div id="statsBox"></div></div>
+    <div class="tab" id="tab-grade" hidden><div id="gradeBox"></div><div class="phead">Live call log</div><ol id="callLog"></ol></div>
+  </aside>
+</div>
+<div id="toasts"></div>

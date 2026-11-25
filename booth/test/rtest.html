@@ -1,0 +1,22 @@
+<!doctype html><html><head><style>html,body{margin:0;height:100%;background:#000}canvas{width:100%;height:100%;display:block}</style></head><body><canvas id="c"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<meta charset="utf-8"><script src="../src/sim.js"></script><script src="../src/render.js"></script>
+<script>
+const sim = HockeySim.create({ seed: 5, periodLen: 360 });
+const R = ArenaRenderer.create(document.getElementById('c'), sim, { preserve: true });
+window.runTo = (secs, view, shot, extra) => {
+  if (sim.S.mode === 'pregame') sim.begin();
+  for (let i = 0; i < secs * 60; i++) sim.update(1 / 60);
+  R.viewMode = view;
+  const snap = sim.snapshot();
+  for (let k = 0; k < 3; k++) {
+    R.applySnapshot(snap, 1 / 60);
+    R.updateProgramCamera(shot, snap, 1 / 60, Object.assign({ spread: 14 }, extra || {}));
+    R.frame(1 / 60, { board: { clock: '4:12', period: 1, score: [1, 0], shots: [5, 3] }, hype: 0.3, pip: view !== 'program' });
+  }
+  return sim.S.mode;
+};
+</script></body></html>
+<script>
+window.paintDesk = () => { let n = 0; R.scene.traverse(o => { if (o.isMesh && o.layers.mask === 8 && o.geometry.type === 'BoxGeometry' && o.geometry.parameters.width === 3.6 && o.geometry.parameters.height === 0.06) { o.material = new THREE.MeshBasicMaterial({ color: 0xff0000 }); n++; } }); return n; };
+</script>
