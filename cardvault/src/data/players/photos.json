@@ -502,5 +502,69 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File%3ASidney_Crosby_2019-01-06_1.jpg"
+  },
+  "kobe": {
+    "file": "/images/players/kobe.jpg",
+    "title": "Kobe Bryant 2014.jpg",
+    "author": "Keith Allison",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKobe_Bryant_2014.jpg"
+  },
+  "mahomes": {
+    "file": "/images/players/mahomes.jpg",
+    "title": "Patrick Mahomes (51615475056).jpg",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APatrick_Mahomes_%2851615475056%29.jpg"
+  },
+  "soto": {
+    "file": "/images/players/soto.jpg",
+    "title": "Juan Soto (52032918248) (cropped).jpg",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJuan_Soto_%2852032918248%29_%28cropped%29.jpg"
+  },
+  "carroll": {
+    "file": "/images/players/carroll.jpg",
+    "title": "Corbin Carroll 8.19.2023.jpg",
+    "author": "Casey Aguinaldo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACorbin_Carroll_8.19.2023.jpg"
+  },
+  "holliday": {
+    "file": "/images/players/holliday.jpg",
+    "title": "Jackson Holliday Orioles Caravan (54299424773) (cropped).jpg",
+    "author": "Baltimore County Government",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJackson_Holliday_Orioles_Caravan_%2854299424773%29_%28cropped%29.jpg"
+  },
+  "carlsson": {
+    "file": "/images/players/carlsson.jpg",
+    "title": "Leo Carlsson Anaheim Ducks.jpg",
+    "author": "Pwinger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeo_Carlsson_Anaheim_Ducks.jpg"
+  },
+  "acuna": {
+    "file": "/images/players/acuna.jpg",
+    "title": "Ronald Acuna (48396667787) (cropped).jpg",
+    "author": "Ian D'Andrea on Flickr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARonald_Acuna_%2848396667787%29_%28cropped%29.jpg"
+  },
+  "makar": {
+    "file": "/images/players/makar.jpg",
+    "title": "Cale Makar playing with the Avalanche in 2020 (Quintin Soloviev) (cropped).jpg",
+    "author": "Quintin Soloviev",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACale_Makar_playing_with_the_Avalanche_in_2020_%28Quintin_Soloviev%29_%28cropped%29.jpg"
   }
 }

@@ -24,6 +24,9 @@ import { CHARGE_MS, RevealBurst, revealTier, TIER_COLOR } from './RevealEffects'
 
 type Phase = 'intro' | 'tear' | 'reveal' | 'summary';
 
+/** One easing curve for every motion in the rip (smooth ease-out). */
+const EASE = [0.22, 1, 0.36, 1] as const;
+
 const TIER_SOUND = {
   base: sfx.flip,
   silver: () => { sfx.flip(); sfx.silver(); },
@@ -84,7 +87,7 @@ export function PackOpening({ packUid }: { packUid: string }) {
     setTimeout(() => {
       setPhase('reveal');
       busy.current = false;
-    }, reduced ? 350 : 1150);
+    }, reduced ? 350 : 1050);
   };
 
   const flip = () => {
@@ -141,11 +144,11 @@ export function PackOpening({ packUid }: { packUid: string }) {
       {/* Ambient light */}
       <div className="pointer-events-none absolute inset-0" style={{ background: `radial-gradient(70% 45% at 50% 42%, ${pack.colors[1]}33, transparent 70%), radial-gradient(120% 80% at 50% 120%, #1b1e24, #000 60%)` }} />
       <AnimatePresence>
-        {charging && tier === 'mythic' && <motion.div className="pointer-events-none absolute inset-0 z-[5] bg-black" initial={{ opacity: 0 }} animate={{ opacity: 0.85 }} exit={{ opacity: 0 }} />}
+        {charging && tier === 'mythic' && <motion.div className="pointer-events-none absolute inset-0 z-[5] bg-black" initial={{ opacity: 0 }} animate={{ opacity: 0.8 }} exit={{ opacity: 0 }} transition={{ duration: 0.8, ease: EASE }} />}
       </AnimatePresence>
       <AnimatePresence>
         {flipped && phase === 'reveal' && (tier === 'mythic' || tier === 'auto') && (
-          <motion.div key={`flash-${idx}`} className="pointer-events-none absolute inset-0 z-[6] bg-white" initial={{ opacity: tier === 'mythic' ? 0.95 : 0.5 }} animate={{ opacity: 0 }} transition={{ duration: tier === 'mythic' ? 1.2 : 0.6 }} />
+          <motion.div key={`flash-${idx}`} className="pointer-events-none absolute inset-0 z-[6] bg-white" initial={{ opacity: tier === 'mythic' ? 0.7 : 0.3 }} animate={{ opacity: 0 }} transition={{ duration: tier === 'mythic' ? 1.1 : 0.55, ease: EASE }} />
         )}
       </AnimatePresence>
 
@@ -170,7 +173,7 @@ export function PackOpening({ packUid }: { packUid: string }) {
       {phase === 'reveal' && (
         <div className="relative z-10 mt-3 flex justify-center gap-1 px-6">
           {order.map((c, i) => (
-            <span key={c.uid} className="h-1 flex-1 rounded-full transition-colors" style={{ maxWidth: 28, background: i < idx || (i === idx && flipped) ? (revealTier(c.parallel) === 'base' ? '#8a909b' : TIER_COLOR[revealTier(c.parallel)] === 'rgba(201,206,214,0.0)' ? '#8a909b' : PARALLELS[c.parallel].accent) : 'rgba(255,255,255,0.12)' }} />
+            <span key={c.uid} className="h-1 flex-1 rounded-full transition-colors duration-500" style={{ maxWidth: 28, background: i < idx || (i === idx && flipped) ? (c.parallel === 'base' ? '#8a909b' : PARALLELS[c.parallel].accent) : 'rgba(255,255,255,0.12)' }} />
           ))}
         </div>
       )}
@@ -180,37 +183,43 @@ export function PackOpening({ packUid }: { packUid: string }) {
         {/* Intro & tear */}
         {(phase === 'intro' || phase === 'tear') && (
           <button className="relative flex w-full flex-col items-center" onClick={tear} aria-label="Tap to open pack">
-            <div className="relative w-[62vw] max-w-[260px]">
-              <motion.div
-                animate={phase === 'intro' ? { y: [0, -10, 0], rotate: [-1.5, 1.5, -1.5] } : { y: 0, rotate: 0 }}
-                transition={phase === 'intro' ? { duration: 3.2, repeat: Infinity, ease: 'easeInOut' } : { duration: 0.2 }}
-                className="drop-shadow-[0_30px_40px_rgba(0,0,0,0.9)]"
-              >
+            <motion.div
+              className="relative w-[60vw] max-w-[250px]"
+              initial={{ opacity: 0, y: 24, scale: 0.96 }}
+              animate={phase === 'intro' ? { opacity: 1, y: [0, -8, 0], scale: 1 } : { opacity: 1, y: 0, scale: 1 }}
+              transition={phase === 'intro' ? { y: { duration: 3.6, repeat: Infinity, ease: 'easeInOut' }, default: { duration: 0.5, ease: EASE } } : { duration: 0.2, ease: EASE }}
+            >
+              <div className="drop-shadow-[0_28px_36px_rgba(0,0,0,0.85)]">
                 <motion.div
-                  animate={phase === 'tear' ? { y: -160, x: 40, rotate: -18, opacity: 0 } : { y: 0, x: 0, rotate: 0, opacity: 1 }}
-                  transition={{ duration: reduced ? 0.2 : 0.7, ease: [0.2, 0.7, 0.3, 1] }}
+                  animate={phase === 'tear' ? { x: 70, y: -110, rotate: -16, opacity: 0 } : { x: 0, y: 0, rotate: 0, opacity: 1 }}
+                  transition={{ duration: reduced ? 0.15 : 0.55, ease: EASE }}
                   style={{ transformOrigin: '0% 100%' }}
                 >
                   <PackArt pack={pack} part="top" className="w-full" />
                 </motion.div>
                 <motion.div
-                  animate={phase === 'tear' ? { y: [0, 6, 0, 120], opacity: [1, 1, 1, 0] } : { y: 0, opacity: 1 }}
-                  transition={{ duration: reduced ? 0.3 : 1.1, times: [0, 0.15, 0.4, 1], ease: 'easeIn' }}
+                  animate={phase === 'tear' ? { y: 150, opacity: 0 } : { y: 0, opacity: 1 }}
+                  transition={{ duration: reduced ? 0.2 : 0.55, delay: reduced ? 0 : 0.35, ease: [0.55, 0, 0.75, 0.2] }}
                   className="-mt-[1px]"
                 >
                   <PackArt pack={pack} part="body" className="w-full" />
                 </motion.div>
-              </motion.div>
+              </div>
               {phase === 'tear' && (
-                <motion.div className="absolute left-[9%] top-[14%] w-[82%]" initial={{ y: 40, opacity: 0 }} animate={{ y: -30, opacity: 1 }} transition={{ delay: reduced ? 0.05 : 0.35, duration: 0.6 }}>
+                <motion.div
+                  className="absolute left-[7%] top-[13%] w-[86%]"
+                  initial={{ y: 30, opacity: 0 }}
+                  animate={{ y: -18, opacity: 1 }}
+                  transition={{ delay: reduced ? 0 : 0.25, duration: reduced ? 0.2 : 0.6, ease: EASE }}
+                >
                   <CardBack />
                 </motion.div>
               )}
-            </div>
+            </motion.div>
             {phase === 'intro' && (
-              <motion.div className="mt-10 flex flex-col items-center" animate={{ opacity: [0.5, 1, 0.5] }} transition={{ duration: 2, repeat: Infinity }}>
+              <motion.div className="mt-10 flex flex-col items-center" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 0.4 }}>
                 <div className="text-[15px] font-semibold tracking-wide text-white">Tap to tear open</div>
-                <div className="mt-1 text-[12px] text-ink-400">{pack.brand} · {pack.tier}</div>
+                <div className="mt-1 text-[12px] text-ink-400">{pack.slots.reduce((a, x) => a + x.count, 0)} cards · {pack.tier}</div>
               </motion.div>
             )}
           </button>
@@ -219,44 +228,65 @@ export function PackOpening({ packUid }: { packUid: string }) {
         {/* Card reveal */}
         {phase === 'reveal' && card && (
           <div className="flex w-full flex-col items-center">
-            <div className="relative flex w-full justify-center" style={{ perspective: 1200 }}>
+            <div className="relative flex w-full justify-center" style={{ perspective: 1400 }}>
               {flipped && <RevealBurst key={`burst-${idx}`} tier={tier} accent={PARALLELS[card.parallel].accent} />}
-              {/* Stack of remaining cards */}
+              {/* Remaining stack */}
               {order.slice(idx + 1, idx + 3).map((c, i) => (
-                <div key={c.uid} className="absolute w-[64vw] max-w-[280px]" style={{ transform: `translateY(${(i + 1) * 6}px) scale(${1 - (i + 1) * 0.03})`, opacity: 0.5 - i * 0.2, zIndex: -1 - i }}>
+                <div
+                  key={c.uid}
+                  className="absolute w-[64vw] max-w-[280px] transition-transform duration-300"
+                  style={{ transform: `translateY(${(i + 1) * 7}px) scale(${1 - (i + 1) * 0.035})`, opacity: 0.55 - i * 0.2, zIndex: -1 - i }}
+                >
                   <CardBack />
                 </div>
               ))}
-              <motion.button
-                key={card.uid}
-                onClick={next}
-                className="relative w-[64vw] max-w-[280px]"
-                style={{ transformStyle: 'preserve-3d' }}
-                initial={{ x: 0, y: 30, opacity: 0, rotateY: 0 }}
-                animate={
-                  charging
-                    ? { opacity: 1, y: 0, rotateY: 0, x: [0, -4, 4, -3, 3, 0], scale: tier === 'mythic' ? [1, 1.04, 1.02, 1.06] : 1.02 }
-                    : { opacity: 1, y: 0, x: 0, rotateY: flipped ? 180 : 0, scale: flipped && tier !== 'base' ? 1.03 : 1 }
-                }
-                transition={
-                  charging
-                    ? { x: { duration: 0.35, repeat: Infinity }, scale: { duration: CHARGE_MS[tier] / 1000 }, default: { duration: 0.3 } }
-                    : { rotateY: { duration: reduced ? 0.2 : tier === 'mythic' ? 0.9 : 0.55, ease: [0.3, 0.7, 0.2, 1] }, default: { duration: 0.35 } }
-                }
-                aria-label={flipped ? 'Next card' : 'Reveal card'}
-              >
-                <div style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}>
-                  <CardBack glow={charging ? TIER_COLOR[tier] : undefined} />
-                </div>
-                <div className="absolute inset-0" style={{ transform: 'rotateY(180deg)', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}>
-                  <TradingCard card={card} animate={tier !== 'base'} />
-                </div>
-              </motion.button>
+              {/* Charge-up glow for big hits */}
+              <AnimatePresence>
+                {charging && (
+                  <motion.div
+                    className="pointer-events-none absolute left-1/2 top-1/2 h-[120%] w-[90vw] max-w-[380px] -translate-x-1/2 -translate-y-1/2 rounded-full"
+                    style={{ background: `radial-gradient(closest-side, ${TIER_COLOR[tier]}, transparent)` }}
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: [0.35, 0.9, 0.35], scale: [0.9, 1.05, 0.9] }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 1.1, repeat: Infinity, ease: 'easeInOut' }}
+                  />
+                )}
+              </AnimatePresence>
+              <AnimatePresence initial={false} mode="popLayout">
+                <motion.button
+                  key={card.uid}
+                  onClick={next}
+                  className="relative w-[64vw] max-w-[280px]"
+                  style={{ transformStyle: 'preserve-3d' }}
+                  initial={{ y: 7, scale: 0.965, opacity: 0.9, rotateY: 0 }}
+                  animate={{
+                    y: 0,
+                    opacity: 1,
+                    rotateY: flipped ? 180 : 0,
+                    scale: charging ? (tier === 'mythic' ? 1.05 : 1.03) : flipped && tier !== 'base' ? 1.02 : 1,
+                  }}
+                  exit={{ x: '-125%', rotate: -9, opacity: 0, transition: { duration: reduced ? 0.15 : 0.38, ease: [0.4, 0, 1, 1] } }}
+                  transition={{
+                    rotateY: { duration: reduced ? 0.2 : tier === 'mythic' ? 0.85 : 0.6, ease: EASE },
+                    scale: { duration: charging ? CHARGE_MS[tier] / 1000 : 0.4, ease: EASE },
+                    default: { duration: 0.35, ease: EASE },
+                  }}
+                  aria-label={flipped ? 'Next card' : 'Reveal card'}
+                >
+                  <div style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}>
+                    <CardBack />
+                  </div>
+                  <div className="absolute inset-0" style={{ transform: 'rotateY(180deg)', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}>
+                    <TradingCard card={card} animate={tier !== 'base'} />
+                  </div>
+                </motion.button>
+              </AnimatePresence>
               <AnimatePresence>
                 {charging && tier !== 'color' && (
-                  <motion.div className="pointer-events-none absolute -top-10 left-0 right-0 text-center" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}>
-                    <span className={cn('text-[13px] font-bold uppercase tracking-[0.3em]', tier === 'mythic' ? 'shimmer-gold' : 'text-gold-light')}>
-                      {tier === 'mythic' ? 'Something special…' : tier === 'auto' ? 'Big hit incoming' : 'Hit!'}
+                  <motion.div className="pointer-events-none absolute -top-11 left-0 right-0 text-center" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.3, ease: EASE }}>
+                    <span className={cn('text-[12.5px] font-bold uppercase tracking-[0.32em]', tier === 'mythic' ? 'shimmer-gold' : 'text-gold-light')}>
+                      {tier === 'mythic' ? 'Something special' : tier === 'auto' ? 'Big hit' : 'Hit'}
                     </span>
                   </motion.div>
                 )}
@@ -264,10 +294,10 @@ export function PackOpening({ packUid }: { packUid: string }) {
             </div>
 
             {/* Info */}
-            <div className="mt-6 h-[176px] w-full max-w-[360px]">
+            <div className="mt-7 h-[176px] w-full max-w-[360px]">
               <AnimatePresence mode="wait">
                 {flipped ? (
-                  <motion.div key={`info-${idx}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ delay: reduced ? 0 : 0.25 }}>
+                  <motion.div key={`info-${idx}`} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, transition: { duration: 0.12 } }} transition={{ delay: reduced ? 0 : 0.3, duration: 0.35, ease: EASE }}>
                     <CardInfoBlock card={card} />
                     <div className="mt-4 flex gap-2">
                       <button className="btn btn-secondary btn-sm flex-1 gap-1.5 whitespace-nowrap px-2" onClick={() => setInspect(true)}>
@@ -282,8 +312,8 @@ export function PackOpening({ packUid }: { packUid: string }) {
                     </div>
                   </motion.div>
                 ) : (
-                  <motion.div key="hint" className="pt-6 text-center text-[13px] text-ink-400" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-                    {charging ? '' : 'Tap the card to reveal'}
+                  <motion.div key="hint" className="pt-6 text-center text-[13px] text-ink-400" initial={{ opacity: 0 }} animate={{ opacity: charging ? 0 : 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }}>
+                    Tap the card to reveal
                   </motion.div>
                 )}
               </AnimatePresence>

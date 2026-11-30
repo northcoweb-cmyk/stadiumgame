@@ -8,9 +8,9 @@ export function CreditsScreen() {
   const entries = Object.entries(PLAYER_PHOTOS).sort((a, b) => (PLAYER_BY_ID[a[0]]?.name ?? a[0]).localeCompare(PLAYER_BY_ID[b[0]]?.name ?? b[0]));
   return (
     <Screen>
-      <PageHeader title="Photo Credits" subtitle={`${entries.length} freely licensed player photos`} back backTo="/settings" />
+      <PageHeader title="Credits" subtitle={`${entries.length} freely licensed player photos`} back backTo="/settings" />
       <p className="panel mb-3 p-4 text-[12.5px] leading-relaxed text-ink-300">
-        Player photos come from Wikimedia Commons and are used under their Creative Commons or public-domain licenses. They were cropped and resized for the card frames. Card designs are original illustrations — they are not photographs of physical trading cards. Players without a freely licensed photo use illustrated jersey art.
+        Team and league logos are from ESPN's public logo CDN; the Topps and Upper Deck logos are from Wikimedia Commons. All logos are trademarks of their respective owners, used for identification only. Player photos come from Wikimedia Commons and are used under their Creative Commons or public-domain licenses. They were cropped and resized for the card frames. Card designs are original illustrations — they are not photographs of physical trading cards. Players without a freely licensed photo show their team logo instead.
       </p>
       <div className="panel divide-y divide-white/[0.05]">
         {entries.map(([id, p]) => (

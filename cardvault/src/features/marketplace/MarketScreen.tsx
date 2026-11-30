@@ -9,6 +9,7 @@ import { PARALLELS, RARITY_META, RARITY_ORDER } from '@/data/cards/parallels';
 import { useGame, useNow } from '@/hooks/useGame';
 import { navigate, useRoute } from '@/hooks/useRoute';
 import { cn } from '@/lib/cn';
+import { LeagueLogo, TeamLogo } from '@/components/common/Logo';
 import { money, timeAgo } from '@/lib/format';
 import { buyerTotal, sellChance } from '@/services/marketplace';
 import { cardValue, conditionFromQuality, trend } from '@/services/pricing';
@@ -116,7 +117,7 @@ export function MarketScreen() {
             <input className="input pl-10" placeholder="Search players, teams, sets" value={q} onChange={(e) => setQ(e.target.value)} type="search" />
           </div>
           <div className="mt-2.5">
-            <Chips value={sport} onChange={setSport} options={[{ value: 'ALL', label: 'All' }, { value: 'NBA', label: 'NBA' }, { value: 'NFL', label: 'NFL' }, { value: 'MLB', label: 'MLB' }, { value: 'NHL', label: 'NHL' }]} />
+            <Chips value={sport} onChange={setSport} options={[{ value: 'ALL', label: 'All' }, { value: 'NBA', label: 'NBA', icon: <LeagueLogo sport="NBA" size={15} /> }, { value: 'NFL', label: 'NFL', icon: <LeagueLogo sport="NFL" size={15} /> }, { value: 'MLB', label: 'MLB', icon: <LeagueLogo sport="MLB" size={15} /> }, { value: 'NHL', label: 'NHL', icon: <LeagueLogo sport="NHL" size={15} /> }]} />
           </div>
           <div className="mt-2.5 grid grid-cols-3 gap-2">
             <select className="input h-10 text-[13px]" value={rarity} onChange={(e) => setRarity(e.target.value as 'ALL' | RarityTier)} aria-label="Rarity">
@@ -245,6 +246,7 @@ function ListingRow({ l, value, now, onClick }: { l: MarketListing; value: numbe
       <div className="w-[44px] shrink-0"><TradingCard card={l.card} detail={false} glow={false} /></div>
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-1.5">
+          <TeamLogo teamId={info.team.id} size={15} />
           <span className="truncate text-[13.5px] font-semibold text-white">{info.player.name}</span>
           {info.template.rookie && <span className="badge bg-loss/20 text-[#ffb3b3]">RC</span>}
         </div>

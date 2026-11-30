@@ -73,6 +73,9 @@ EXCLUDE = {
     "File:Giannis Antetokounmpo Free Throw 2026 Denver.jpg",
     "File:Bo Nix.jpg",
     "File:Anthony Edwards Argentina v Egypt 7 July 2026-069 (cropped).jpg",
+    "File:Andrew Benintendi, Jackie Bradley, Mookie Betts (34100896001) (cropped).jpg",
+    "File:Joel Embiid layup 2019 (cropped).jpg",
+    "File:Zach Wilson and Puka Nacua, Vegas Kickoff Classic, Brigham Young University (BYU) Cougars 24, University of Arizona Wildcats 16, Allegiant Stadium, Las Vegas, Nevada (51427825570) (cropped).jpg",
 }
 
 FREE = re.compile(r"^(cc[ -]?by(-sa)?([ -]\d(\.\d)?)?|cc0|public domain|pd\b|pd-|attribution)", re.I)

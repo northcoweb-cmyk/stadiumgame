@@ -1,3 +1,4 @@
+import { LeagueLogo, TeamLogo } from '@/components/common/Logo';
 import { Coins, Gem, Handshake, Heart, History, Info, LayoutGrid, ShieldCheck, Star, Tag, TrendingUp } from 'lucide-react';
 import { useState } from 'react';
 import { CardView } from '@/components/cards/GradedSlab';
@@ -167,8 +168,8 @@ export function CardDetailScreen({ uid }: { uid: string }) {
       <SectionTitle title="Card Details" icon={Info} />
       <div className="panel divide-y divide-white/[0.05] px-4">
         <Row label="Player">{player.name}</Row>
-        <Row label="Sport">{player.sport}</Row>
-        <Row label="Team">{team.city} {team.name}</Row>
+        <Row label="Sport"><span className="inline-flex items-center gap-2"><LeagueLogo sport={player.sport} size={18} />{player.sport}</span></Row>
+        <Row label="Team"><span className="inline-flex items-center gap-2"><TeamLogo teamId={team.id} size={20} />{team.city} {team.name}</span></Row>
         <Row label="Position">{player.position}</Row>
         <Row label="Manufacturer">{set.manufacturer}</Row>
         <Row label="Set">{set.name}</Row>

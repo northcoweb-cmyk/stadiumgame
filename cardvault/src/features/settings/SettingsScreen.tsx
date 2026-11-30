@@ -103,9 +103,9 @@ export function SettingsScreen() {
         </button>
       </div>
 
-      <SectionTitle title="Photo Credits" icon={Camera} />
+      <SectionTitle title="Credits" icon={Camera} />
       <button className="panel flex w-full items-center gap-3 p-4 text-left" onClick={() => navigate('/credits')}>
-        <span className="flex-1 text-[13.5px] text-ink-100">Player photos from Wikimedia Commons ({Object.keys(PLAYER_PHOTOS).length})</span>
+        <span className="flex-1 text-[13.5px] text-ink-100">Player photos ({Object.keys(PLAYER_PHOTOS).length}) and logos</span>
         <ChevronRight size={17} className="text-ink-400" />
       </button>
 
@@ -113,7 +113,7 @@ export function SettingsScreen() {
       <div className="panel p-4 text-[12px] leading-relaxed text-ink-400">
         CARDVAULT v1.0 · save schema v{SAVE_VERSION} · collector since {shortDate(createdAt)}.
         <br />
-        A sports card collecting simulator. All currency, packs, NPC collectors, marketplace activity and grades are simulated. Card designs are illustrative and generated in-app; player photos are freely licensed images from Wikimedia Commons (see Photo Credits); team identities use names and colors only. Brand and player names are used for identification; CARDVAULT is not affiliated with or endorsed by any league, players association, card manufacturer or grading company.
+        A sports card collecting simulator. All currency, packs, NPC collectors, marketplace activity and grades are simulated. Card designs are illustrative and generated in-app; player photos are freely licensed images from Wikimedia Commons; team, league and brand logos are trademarks of their owners, used for identification (see Credits). Brand and player names are used for identification; CARDVAULT is not affiliated with or endorsed by any league, players association, card manufacturer or grading company.
       </div>
 
       <ImportSheet open={importOpen} onClose={() => setImportOpen(false)} />

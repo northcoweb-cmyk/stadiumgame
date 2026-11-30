@@ -1,3 +1,4 @@
+import { TeamLogo } from '@/components/common/Logo';
 import { motion } from 'framer-motion';
 import {
   Activity, Award, CalendarCheck, ChevronRight, Flame, Gem, Gift, Grid3x3, Handshake, Layers, Package, Sparkles, Star, TrendingUp, Trophy,
@@ -233,7 +234,7 @@ export function HomeScreen() {
                 <TradingCard card={{ templateId: t.id, parallel: 'base', serial: null }} detail={false} glow={false} />
               </div>
               <div className="min-w-0">
-                <div className="truncate text-[13px] font-semibold text-white">{info.player.name}</div>
+                <div className="flex items-center gap-1.5"><TeamLogo teamId={info.team.id} size={14} /><span className="truncate text-[13px] font-semibold text-white">{info.player.name}</span></div>
                 <div className="truncate text-[11.5px] text-ink-300">{info.set.year} {info.set.brand}</div>
                 <div className={cn('num text-[12px] font-bold', d >= 0 ? 'text-gain' : 'text-loss')}>{d >= 0 ? '▲' : '▼'} {(Math.abs(d) * 100).toFixed(1)}% · 24h</div>
               </div>

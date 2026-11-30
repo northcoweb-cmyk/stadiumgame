@@ -10,6 +10,7 @@ import { TEAM_BY_ID } from '@/data/players';
 import { useGame, useNow } from '@/hooks/useGame';
 import { navigate } from '@/hooks/useRoute';
 import { cn } from '@/lib/cn';
+import { LeagueLogo, TeamLogo } from '@/components/common/Logo';
 import { money, num } from '@/lib/format';
 import { cardLock, duplicateGroups } from '@/services/collection';
 import { cardValue, conditionFromQuality, quickSellPrice } from '@/services/pricing';
@@ -179,7 +180,7 @@ export function CollectionScreen() {
         </button>
       </div>
       <div className="mt-3">
-        <Chips value={f.sport} onChange={(v) => set({ sport: v })} options={[{ value: 'ALL', label: 'All sports' }, { value: 'NBA', label: 'Basketball' }, { value: 'NFL', label: 'Football' }, { value: 'MLB', label: 'Baseball' }, { value: 'NHL', label: 'Hockey' }]} />
+        <Chips value={f.sport} onChange={(v) => set({ sport: v })} options={[{ value: 'ALL', label: 'All sports' }, { value: 'NBA', label: 'Basketball', icon: <LeagueLogo sport="NBA" size={15} /> }, { value: 'NFL', label: 'Football', icon: <LeagueLogo sport="NFL" size={15} /> }, { value: 'MLB', label: 'Baseball', icon: <LeagueLogo sport="MLB" size={15} /> }, { value: 'NHL', label: 'Hockey', icon: <LeagueLogo sport="NHL" size={15} /> }]} />
       </div>
       <div className="mt-3 flex items-center justify-between gap-2">
         <div className="text-[12.5px] text-ink-300">
@@ -238,6 +239,7 @@ export function CollectionScreen() {
                   <div className="w-[46px] shrink-0"><TradingCard card={c} detail={false} glow={false} /></div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-1.5">
+                      <TeamLogo teamId={info.team.id} size={16} />
                       <span className="truncate text-[14px] font-semibold text-white">{info.player.name}</span>
                       {info.template.rookie && <span className="badge bg-loss/20 text-[#ffb3b3]">RC</span>}
                       {c.protected && <Lock size={12} className="text-gain" />}

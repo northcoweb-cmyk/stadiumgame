@@ -86,7 +86,7 @@ export const PACKS: PackDef[] = [
   {
     id: 'heritage-bb-value', name: 'Topps Heritage Value Pack', brand: 'Topps Heritage', sport: 'MLB', tier: 'Budget', categories: ['Baseball', 'Budget'],
     price: 50, setIds: ['heritage-bb-24'], slots: [slot(5, 'Heritage Cards', ODDS.retail)], unlockLevel: 1,
-    colors: ['#efe6d2', '#b23a2e', '#1a2a4a'], description: 'Five vintage-styled cards on cream stock.',
+    colors: ['#1a2a4a', '#b23a2e', '#efe6d2'], description: 'Five vintage-styled cards on cream stock.',
   },
   {
     id: 'chrome-bb-pack', name: 'Topps Chrome Baseball Pack', brand: 'Topps Chrome', sport: 'MLB', tier: 'Standard', categories: ['Baseball'],

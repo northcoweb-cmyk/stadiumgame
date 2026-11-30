@@ -10,9 +10,9 @@ import { money, pct } from '@/lib/format';
 export function Screen({ children, className }: { children: ReactNode; className?: string }) {
   return (
     <motion.main
-      initial={{ opacity: 0, y: 8 }}
+      initial={{ opacity: 0, y: 4 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.22, ease: 'easeOut' }}
+      transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
       className={cn('mx-auto w-full max-w-[560px] px-4 pb-nav', className)}
     >
       {children}
@@ -122,11 +122,12 @@ export function Segmented<T extends string>({ value, options, onChange, classNam
   );
 }
 
-export function Chips<T extends string>({ value, options, onChange }: { value: T; options: { value: T; label: string }[]; onChange: (v: T) => void }) {
+export function Chips<T extends string>({ value, options, onChange }: { value: T; options: { value: T; label: string; icon?: ReactNode }[]; onChange: (v: T) => void }) {
   return (
     <div className="scroll-x">
       {options.map((o) => (
         <button key={o.value} onClick={() => onChange(o.value)} className={cn('chip', value === o.value && 'chip-active')}>
+          {o.icon}
           {o.label}
         </button>
       ))}

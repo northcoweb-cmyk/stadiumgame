@@ -1,5 +1,6 @@
 import type { ParallelId, Player, SetDesign, Team } from '@/types';
 import { PARALLELS } from '@/data/cards/parallels';
+import { teamLogo } from '@/data/logos';
 
 // Photo-based card layouts. Each set family frames the player photo differently,
 // the way real products do: full-bleed chromium, bordered Topps Chrome, gold-framed
@@ -162,12 +163,19 @@ export function AutoPanel({ name, accent, cut }: { name: string; accent: string;
   );
 }
 
-/** Team badge for the nameplate (abbreviation + jersey number; no logos). */
+/** Team badge for the nameplate: the official team logo, with a text fallback. */
 export function TeamBadge({ team, number }: { team: Team; number: string }) {
+  const logo = teamLogo(team.id);
+  if (logo) {
+    return (
+      <g transform="translate(213,303)">
+        <image href={logo} x="-20" y="-20" width="40" height="40" preserveAspectRatio="xMidYMid meet" />
+      </g>
+    );
+  }
   return (
     <g transform="translate(213,304)">
       <circle r="18" fill={team.primary} stroke={team.secondary} strokeWidth="2.5" />
-      <circle r="14.5" fill="none" stroke="#fff" strokeOpacity="0.18" />
       <text y="0" textAnchor="middle" fontFamily="'Arial Black', Arial, sans-serif" fontWeight="900" fontSize={team.abbr.length > 2 ? 9 : 11} fill="#fff">
         {team.abbr}
       </text>

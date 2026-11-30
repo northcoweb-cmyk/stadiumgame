@@ -7,7 +7,8 @@ It runs on your iPhone like a native game and works offline.
 Everything runs in the browser: no server, database, API key or subscription is needed.
 
 > All currency, packs, NPC collectors, marketplace activity and grades are simulated. Card designs are illustrative.
-> Player photos are freely licensed images from Wikimedia Commons (see **Photo credits** below). CARDVAULT is not
+> Player photos are freely licensed images from Wikimedia Commons. Team, league and brand logos are trademarks of their owners,
+> used for identification only (see **Credits** below). CARDVAULT is not
 > affiliated with or endorsed by any league, players association, card manufacturer or grading company.
 
 ---
@@ -146,7 +147,7 @@ All game data lives in `src/data/`:
 **Card images:** every card always renders, with three layers of fallback:
 1. Optional `image` URL on a card (checklist row). Use only images you own or are licensed to use.
 2. A bundled player photo (`public/images/players/<playerId>.jpg`, listed in `src/data/players/photos.json`).
-3. Illustrated jersey artwork generated in the app.
+3. The official team logo (then illustrated jersey art if no logo exists).
 
 To refresh or add player photos from Wikimedia Commons (freely licensed only; attribution is recorded automatically):
 
@@ -158,7 +159,13 @@ pip install pillow
 python3 scripts/fetch-player-photos.py
 ```
 
-Add new players to the `PLAYERS` map at the top of that script first. Pass player ids to refetch specific players, for example `python3 scripts/fetch-player-photos.py lebron doncic`.
+Team, league and brand logos are bundled in `public/images/logos` (map: `src/data/logos.json`). To refresh them:
+
+```bash
+python3 scripts/fetch-logos.py
+```
+
+Add new players to the `PLAYERS` map at the top of the photo script first. Pass player ids to refetch specific players, for example `python3 scripts/fetch-player-photos.py lebron doncic`.
 
 ## 9. Adjust odds and the economy
 
@@ -191,6 +198,8 @@ cardvault/
   vercel.json, vite.config.ts, tailwind.config.js
 ```
 
-## Photo credits
+## Credits
 
-Player photos are from Wikimedia Commons under CC BY, CC BY-SA, CC0 or public-domain terms. Each photo's author, license and source link are listed in the app (**Settings → Photo Credits**) and in `src/data/players/photos.json`. The photos were cropped and resized for the card frames. Using real players' names and likenesses in a public or commercial product may raise right-of-publicity issues; this project is intended as a personal, non-commercial fan game.
+Team and league logos come from ESPN's public logo CDN; the Topps and Upper Deck logos come from Wikimedia Commons (public-domain text logos). Panini and Bowman product names are rendered as wordmarks. All logos and product names are trademarks of their respective owners and are used here for identification in a non-commercial fan game.
+
+Player photos are from Wikimedia Commons under CC BY, CC BY-SA, CC0 or public-domain terms. Each photo's author, license and source link are listed in the app (**Settings → Credits**) and in `src/data/players/photos.json`. The photos were cropped and resized for the card frames. Using real players' likenesses and league/team/brand logos in a public or commercial product may raise right-of-publicity and trademark issues; this project is intended as a personal, non-commercial fan game.

@@ -6,6 +6,7 @@ import { ALL_SETS, TEMPLATES_BY_SET } from '@/data/cards/catalog';
 import { useGame } from '@/hooks/useGame';
 import { navigate } from '@/hooks/useRoute';
 import { cn } from '@/lib/cn';
+import { LeagueLogo } from '@/components/common/Logo';
 import { money } from '@/lib/format';
 import type { Sport } from '@/types';
 
@@ -20,7 +21,7 @@ export function SetsScreen() {
   return (
     <Screen>
       <PageHeader title="Set Collections" subtitle={`${completed} of ${ALL_SETS.length} sets completed`} back />
-      <Chips value={sport} onChange={setSport} options={[{ value: 'ALL', label: 'All' }, { value: 'NBA', label: 'Basketball' }, { value: 'NFL', label: 'Football' }, { value: 'MLB', label: 'Baseball' }, { value: 'NHL', label: 'Hockey' }]} />
+      <Chips value={sport} onChange={setSport} options={[{ value: 'ALL', label: 'All' }, { value: 'NBA', label: 'Basketball', icon: <LeagueLogo sport="NBA" size={15} /> }, { value: 'NFL', label: 'Football', icon: <LeagueLogo sport="NFL" size={15} /> }, { value: 'MLB', label: 'Baseball', icon: <LeagueLogo sport="MLB" size={15} /> }, { value: 'NHL', label: 'Hockey', icon: <LeagueLogo sport="NHL" size={15} /> }]} />
       <div className="mt-3 space-y-3">
         {sets.map((s) => {
           const list = TEMPLATES_BY_SET[s.id];

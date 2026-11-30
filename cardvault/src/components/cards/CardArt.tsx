@@ -3,6 +3,8 @@ import { cardInfo, parallelName, printRun } from '@/data/cards/catalog';
 import { PARALLELS } from '@/data/cards/parallels';
 import { PLAYER_PHOTOS } from '@/data/players/photos';
 import { AutoPanel, PhotoWindow, TeamBadge } from './PhotoArt';
+import { BrandDefs, CardBrandMark } from '@/components/brand/Brand';
+import { teamLogo } from '@/data/logos';
 import type { ParallelId, SetDesign, Sport } from '@/types';
 
 // ───────────────────────────────────────────────────────────────
@@ -42,10 +44,6 @@ const BASE_FRAME_BY_DESIGN: Partial<Record<SetDesign, Grad>> = {
   donruss: ['#e9edf2', '#b8c0cb', '#e9edf2'],
 };
 
-const BRAND_MARK: Record<SetDesign, string> = {
-  prizm: 'PRIZM', select: 'SELECT', optic: 'OPTIC', donruss: 'Donruss', treasures: 'NATIONAL TREASURES', flawless: 'FLAWLESS',
-  chrome: 'TOPPS CHROME', bowman: 'BOWMAN CHROME', heritage: 'Topps Heritage', finest: 'FINEST', younguns: 'UPPER DECK', upperdeck: 'UPPER DECK', cup: 'THE CUP',
-};
 
 function lightText(hex: string) {
   const h = hex.replace('#', '');
@@ -196,6 +194,25 @@ function Background({ design, primary, secondary, id }: { design: SetDesign; pri
   }
 }
 
+/** Card art for players without a photo: the official team logo on a lit backdrop. */
+function LogoArt({ rid, logo, number, compact }: { rid: string; logo: string; number: string; compact?: boolean }) {
+  // Smaller and higher when an autograph panel / patch window shares the space.
+  const box = compact ? { x: 70, y: 50, s: 130 } : { x: 40, y: 55, s: 170 };
+  return (
+    <g>
+      <radialGradient id={`${rid}-lglow`} cx="50%" cy="50%" r="50%">
+        <stop offset="0" stopColor="#ffffff" stopOpacity="0.16" />
+        <stop offset="1" stopColor="#ffffff" stopOpacity="0" />
+      </radialGradient>
+      <text x="125" y="236" textAnchor="middle" fontFamily="'Arial Black', 'Helvetica Neue', Arial, sans-serif" fontWeight="900" fontSize="150" fill="none" stroke="#ffffff" strokeOpacity="0.07" strokeWidth="2">
+        {number}
+      </text>
+      <circle cx={box.x + box.s / 2} cy={box.y + box.s / 2} r={box.s * 0.6} fill={`url(#${rid}-lglow)`} />
+      <image href={logo} x={box.x} y={box.y} width={box.s} height={box.s} preserveAspectRatio="xMidYMid meet" />
+    </g>
+  );
+}
+
 export interface CardArtProps {
   templateId: string;
   parallel: ParallelId;
@@ -229,9 +246,8 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
   const pinstripes = team.id === 'mlb-nyy';
   const nameLen = lastName.length;
   const nameSize = nameLen > 11 ? 15 : nameLen > 8 ? 18 : 22;
-  const brand = BRAND_MARK[design];
-  const brandDark = design === 'heritage';
   const photo = !photoFailed ? PLAYER_PHOTOS[player.id] : undefined;
+  const logo = teamLogo(team.id);
   const nameFont = player.name.length > 20 ? 12.5 : player.name.length > 15 ? 14 : 16.5;
   // Keep nameplate text clear of the team badge (photo cards) / frame edge.
   const maxText = photo ? 172 : 214;
@@ -265,6 +281,7 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
           <stop offset="0.35" stopColor="#000" stopOpacity="0.55" />
           <stop offset="1" stopColor="#000" stopOpacity="0.9" />
         </linearGradient>
+        <BrandDefs id={rid} />
         <clipPath id={`${rid}-inner`}>
           <rect x="9" y="9" width={W - 18} height={H - 18} rx="6" />
         </clipPath>
@@ -283,6 +300,8 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
         <Background design={design} primary={team.primary} secondary={team.secondary} id={rid} />
         {photo ? (
           <PhotoWindow rid={rid} href={photo.file} design={design} team={team} player={player} parallel={parallel} onError={() => setPhotoFailed(true)} />
+        ) : logo ? (
+          <LogoArt rid={rid} logo={logo} number={player.number} compact={parallel === 'patch' || isAuto} />
         ) : (
         <g transform="translate(0,6)">
           <Jersey sport={player.sport} primary={team.primary} secondary={team.secondary} pinstripes={pinstripes} id={rid} />
@@ -304,8 +323,8 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
         )}
 
         {/* Autograph */}
-        {isAuto && photo && <AutoPanel name={player.name} accent={parallel === 'patch' ? '#c8a961' : PARALLELS[parallel].accent} cut={player.cutAuto} />}
-        {isAuto && !photo && (
+        {isAuto && (photo || logo) && <AutoPanel name={player.name} accent={parallel === 'patch' ? '#c8a961' : PARALLELS[parallel].accent} cut={player.cutAuto} />}
+        {isAuto && !photo && !logo && (
           <g transform="rotate(-8 125 238)">
             <text x="125" y="246" textAnchor="middle" fontFamily="'Snell Roundhand', 'Brush Script MT', 'Segoe Script', cursive" fontStyle="italic" fontSize="34" fill={design === 'heritage' ? '#1d2c6b' : '#e9eefc'} stroke="#0b1b4d" strokeWidth="0.6" opacity="0.95">
               {player.name}
@@ -331,12 +350,7 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
       </g>
 
       {/* Brand mark */}
-      <g>
-        <rect x="16" y="16" width={Math.min(150, brand.length * 7.4 + 14)} height="18" rx="3" fill={brandDark ? '#efe6d2' : '#000'} opacity={brandDark ? 0.95 : 0.55} />
-        <text x="23" y="29" fontFamily="-apple-system, 'Helvetica Neue', Arial, sans-serif" fontWeight="800" fontSize="10" fill={mythic || set.premium ? '#e6cf8f' : brandDark ? '#9e2a20' : '#fff'} letterSpacing="1.6">
-          {brand}
-        </text>
-      </g>
+      <CardBrandMark design={design} />
 
       {/* Rookie badge */}
       {template.rookie && (
@@ -346,11 +360,6 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
               <circle cx="14" cy="14" r="14" fill="#c8102e" stroke="#fff" strokeWidth="2" />
               <text x="14" y="12" textAnchor="middle" fontSize="6" fontWeight="800" fill="#fff" fontFamily="Arial, sans-serif">RATED</text>
               <text x="14" y="20" textAnchor="middle" fontSize="6" fontWeight="800" fill="#fff" fontFamily="Arial, sans-serif">ROOKIE</text>
-            </>
-          ) : design === 'younguns' ? (
-            <>
-              <rect x="-26" y="0" width="54" height="18" rx="3" fill="#c8102e" />
-              <text x="1" y="13" textAnchor="middle" fontSize="8.5" fontWeight="900" fill="#fff" fontFamily="Arial, sans-serif" letterSpacing="0.8">YOUNG GUNS</text>
             </>
           ) : (
             <>
