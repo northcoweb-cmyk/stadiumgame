@@ -159,6 +159,16 @@ pip install pillow
 python3 scripts/fetch-player-photos.py
 ```
 
+Cards are built around a cut-out of the player (background removed), like real modern cards. After adding or refreshing photos, regenerate the cut-outs:
+
+```bash
+pip install "rembg[cpu]"
+```
+
+```bash
+python3 scripts/make-cutouts.py
+```
+
 Team, league and brand logos are bundled in `public/images/logos` (map: `src/data/logos.json`). To refresh them:
 
 ```bash

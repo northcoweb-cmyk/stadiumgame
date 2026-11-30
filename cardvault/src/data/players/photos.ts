@@ -7,6 +7,8 @@ export interface PlayerPhoto {
   license: string;
   licenseUrl: string;
   source: string;
+  /** Transparent player cut-out (scripts/make-cutouts.py). */
+  cutout?: string;
 }
 
 /**

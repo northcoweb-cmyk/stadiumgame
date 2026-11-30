@@ -16,7 +16,7 @@ export default defineConfig({
       manifest: false,
       includeAssets: ['icons/*.png', 'icons/*.svg', 'manifest.json'],
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,jpg,ico,json,webmanifest,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,ico,json,webmanifest,woff2}'],
         // iOS launch images are only fetched at install time; keep them out of the offline cache.
         globIgnores: ['**/images/splash-*.png'],
         navigateFallback: '/index.html',

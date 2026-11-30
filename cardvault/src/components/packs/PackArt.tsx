@@ -34,7 +34,8 @@ function heroFor(pack: PackDef) {
   if (!options.length) return null;
   const t = options[hashString(pack.id) % Math.min(4, options.length)];
   const player = PLAYER_BY_ID[t.playerId];
-  return { photo: PLAYER_PHOTOS[t.playerId].file, teamId: t.teamId ?? player.teamId, name: player.name };
+  const ph = PLAYER_PHOTOS[t.playerId];
+  return { photo: ph.file, cutout: ph.cutout, teamId: t.teamId ?? player.teamId, name: player.name };
 }
 
 function isLight(hex: string) {
@@ -86,6 +87,11 @@ function PackArtInner({ pack, className, part = 'whole' }: { pack: PackDef; clas
           <stop offset="0.45" stopColor={c0} stopOpacity="0" />
           <stop offset="1" stopColor={c0} stopOpacity="1" />
         </linearGradient>
+        <linearGradient id={`${id}-fade2`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={c0} stopOpacity="0" />
+          <stop offset="0.55" stopColor={c0} stopOpacity="0.85" />
+          <stop offset="1" stopColor={c0} stopOpacity="1" />
+        </linearGradient>
         <radialGradient id={`${id}-glow`} cx="50%" cy="45%" r="60%">
           <stop offset="0" stopColor={c1} stopOpacity="0.55" />
           <stop offset="1" stopColor={c1} stopOpacity="0" />
@@ -104,20 +110,31 @@ function PackArtInner({ pack, className, part = 'whole' }: { pack: PackDef; clas
           <line key={i} x1={i * 30 - 40} y1={H} x2={i * 30 + 60} y2={0} stroke="#fff" strokeOpacity="0.04" strokeWidth="10" />
         ))}
 
-        {/* Hero window */}
-        <rect x={win.x} y={win.y} width={win.w} height={win.h} rx="8" fill={`url(#${id}-glow)`} />
-        <g clipPath={`url(#${id}-win)`}>
-          {hero ? (
-            <>
-              <image href={hero.photo} x={win.x} y={win.y} width={win.w} height={win.h + 40} preserveAspectRatio="xMidYMin slice" />
-              <rect x={win.x} y={win.y} width={win.w} height={win.h} fill={`url(#${id}-fade)`} />
-            </>
-          ) : (
-            sports[0] && leagueLogo(sports[0]) && <image href={leagueLogo(sports[0])} x={W / 2 - 40} y={win.y + 22} width="80" height="80" preserveAspectRatio="xMidYMid meet" opacity="0.9" />
-          )}
-        </g>
-        <rect x={win.x} y={win.y} width={win.w} height={win.h} rx="8" fill="none" stroke={premium ? `url(#${id}-goldtxt)` : c1} strokeWidth="1.5" strokeOpacity="0.85" />
-        {hero && teamLogo(hero.teamId) && <image href={teamLogo(hero.teamId)} x={win.x + win.w - 34} y={win.y + 6} width="28" height="28" preserveAspectRatio="xMidYMid meet" />}
+        {/* Hero: cut-out star rising out of a glow (boxed photo if no cut-out exists) */}
+        {hero?.cutout ? (
+          <>
+            <ellipse cx={W / 2} cy="130" rx="92" ry="96" fill={`url(#${id}-glow)`} />
+            <image href={hero.cutout} x="12" y="40" width="176" height="229" preserveAspectRatio="xMidYMin meet" />
+            <rect x="0" y="150" width={W} height="120" fill={`url(#${id}-fade2)`} />
+            {teamLogo(hero.teamId) && <image href={teamLogo(hero.teamId)} x={W - 46} y="46" width="30" height="30" preserveAspectRatio="xMidYMid meet" />}
+          </>
+        ) : (
+          <>
+            <rect x={win.x} y={win.y} width={win.w} height={win.h} rx="8" fill={`url(#${id}-glow)`} />
+            <g clipPath={`url(#${id}-win)`}>
+              {hero ? (
+                <>
+                  <image href={hero.photo} x={win.x} y={win.y} width={win.w} height={win.h + 40} preserveAspectRatio="xMidYMin slice" />
+                  <rect x={win.x} y={win.y} width={win.w} height={win.h} fill={`url(#${id}-fade)`} />
+                </>
+              ) : (
+                sports[0] && leagueLogo(sports[0]) && <image href={leagueLogo(sports[0])} x={W / 2 - 40} y={win.y + 22} width="80" height="80" preserveAspectRatio="xMidYMid meet" opacity="0.9" />
+              )}
+            </g>
+            <rect x={win.x} y={win.y} width={win.w} height={win.h} rx="8" fill="none" stroke={premium ? `url(#${id}-goldtxt)` : c1} strokeWidth="1.5" strokeOpacity="0.85" />
+            {hero && teamLogo(hero.teamId) && <image href={teamLogo(hero.teamId)} x={win.x + win.w - 34} y={win.y + 6} width="28" height="28" preserveAspectRatio="xMidYMid meet" />}
+          </>
+        )}
 
         {/* Product identity */}
         <PackWordmark design={design} id={id} cx={W / 2} y={208} override={override} />

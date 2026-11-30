@@ -2,7 +2,8 @@ import { memo, useId, useState } from 'react';
 import { cardInfo, parallelName, printRun } from '@/data/cards/catalog';
 import { PARALLELS } from '@/data/cards/parallels';
 import { PLAYER_PHOTOS } from '@/data/players/photos';
-import { AutoPanel, PhotoWindow, TeamBadge } from './PhotoArt';
+import { AutoPanel } from './PhotoArt';
+import { ProductCardArt } from './ProductCard';
 import { BrandDefs, CardBrandMark } from '@/components/brand/Brand';
 import { teamLogo } from '@/data/logos';
 import type { ParallelId, SetDesign, Sport } from '@/types';
@@ -233,6 +234,10 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
       </svg>
     );
   }
+  const photo = !photoFailed ? PLAYER_PHOTOS[info.player.id] : undefined;
+  if (photo) {
+    return <ProductCardArt info={info} parallel={parallel} serial={serial} photo={photo} detail={detail} rid={rid} onError={() => setPhotoFailed(true)} />;
+  }
   const { player, team, set, template } = info;
   const design = set.design;
   const frame = parallel === 'base' ? BASE_FRAME_BY_DESIGN[design] ?? FRAMES.base : FRAMES[parallel];
@@ -246,11 +251,9 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
   const pinstripes = team.id === 'mlb-nyy';
   const nameLen = lastName.length;
   const nameSize = nameLen > 11 ? 15 : nameLen > 8 ? 18 : 22;
-  const photo = !photoFailed ? PLAYER_PHOTOS[player.id] : undefined;
   const logo = teamLogo(team.id);
-  const nameFont = player.name.length > 20 ? 12.5 : player.name.length > 15 ? 14 : 16.5;
   // Keep nameplate text clear of the team badge (photo cards) / frame edge.
-  const maxText = photo ? 172 : 214;
+  const maxText = 214;
   const teamLine = `${team.city.toUpperCase()} ${team.name.toUpperCase()} · ${player.position}`;
   const fit = (text: string, size: number, k: number) => (text.length * size * k > maxText ? { textLength: maxText, lengthAdjust: 'spacingAndGlyphs' as const } : {});
 
@@ -298,9 +301,7 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
       {/* Art window */}
       <g clipPath={`url(#${rid}-inner)`}>
         <Background design={design} primary={team.primary} secondary={team.secondary} id={rid} />
-        {photo ? (
-          <PhotoWindow rid={rid} href={photo.file} design={design} team={team} player={player} parallel={parallel} onError={() => setPhotoFailed(true)} />
-        ) : logo ? (
+        {logo ? (
           <LogoArt rid={rid} logo={logo} number={player.number} compact={parallel === 'patch' || isAuto} />
         ) : (
         <g transform="translate(0,6)">
@@ -323,8 +324,8 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
         )}
 
         {/* Autograph */}
-        {isAuto && (photo || logo) && <AutoPanel name={player.name} accent={parallel === 'patch' ? '#c8a961' : PARALLELS[parallel].accent} cut={player.cutAuto} />}
-        {isAuto && !photo && !logo && (
+        {isAuto && logo && <AutoPanel name={player.name} accent={parallel === 'patch' ? '#c8a961' : PARALLELS[parallel].accent} cut={player.cutAuto} />}
+        {isAuto && !logo && (
           <g transform="rotate(-8 125 238)">
             <text x="125" y="246" textAnchor="middle" fontFamily="'Snell Roundhand', 'Brush Script MT', 'Segoe Script', cursive" fontStyle="italic" fontSize="34" fill={design === 'heritage' ? '#1d2c6b' : '#e9eefc'} stroke="#0b1b4d" strokeWidth="0.6" opacity="0.95">
               {player.name}
@@ -334,9 +335,7 @@ function CardArtInner({ templateId, parallel, serial, detail = true }: CardArtPr
 
         {/* Nameplate */}
         <rect x="0" y="262" width={W} height="90" fill={`url(#${rid}-plate)`} />
-        {photo && <rect x="0" y="279" width={W} height="72" fill="#000" opacity="0.35" />}
-        {photo && <TeamBadge team={team} number={player.number} />}
-        <text x="18" y="300" fontFamily="-apple-system, 'Helvetica Neue', Arial, sans-serif" fontWeight="800" fontSize={photo ? nameFont : player.name.length > 20 ? 14 : 16.5} fill="#fff" letterSpacing="0.6" {...fit(player.name, photo ? nameFont : player.name.length > 20 ? 14 : 16.5, 0.72)}>
+        <text x="18" y="300" fontFamily="-apple-system, 'Helvetica Neue', Arial, sans-serif" fontWeight="800" fontSize={player.name.length > 20 ? 14 : 16.5} fill="#fff" letterSpacing="0.6" {...fit(player.name, player.name.length > 20 ? 14 : 16.5, 0.72)}>
           {player.name.toUpperCase()}
         </text>
         <text x="18" y="316" fontFamily="-apple-system, 'Helvetica Neue', Arial, sans-serif" fontWeight="600" fontSize="9.5" fill="#fff" opacity="0.72" letterSpacing="1.4" {...fit(teamLine, 9.5, 0.78)}>

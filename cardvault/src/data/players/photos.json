@@ -5,7 +5,8 @@
     "author": "Clément Bardot",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg",
+    "cutout": "/images/players/cut/curry.webp"
   },
   "risacher": {
     "file": "/images/players/risacher.jpg",
@@ -13,7 +14,8 @@
     "author": "Yoann210",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Zaccharie_Risacher_All_Star_Game_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Zaccharie_Risacher_All_Star_Game_(cropped).jpg",
+    "cutout": "/images/players/cut/risacher.webp"
   },
   "castle": {
     "file": "/images/players/castle.jpg",
@@ -21,7 +23,8 @@
     "author": "Petsbikes",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals_(cropped).jpg",
+    "cutout": "/images/players/cut/castle.webp"
   },
   "bmiller": {
     "file": "/images/players/bmiller.jpg",
@@ -29,7 +32,8 @@
     "author": "Gamecock Central",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Brandon_Miller_Alabama_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Brandon_Miller_Alabama_(cropped).jpg",
+    "cutout": "/images/players/cut/bmiller.webp"
   },
   "wembanyama": {
     "file": "/images/players/wembanyama.jpg",
@@ -37,7 +41,8 @@
     "author": "Daiei Onoguchi",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg",
+    "cutout": "/images/players/cut/wembanyama.webp"
   },
   "durant": {
     "file": "/images/players/durant.jpg",
@@ -45,7 +50,8 @@
     "author": "Clément Bardot",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg",
+    "cutout": "/images/players/cut/durant.webp"
   },
   "tatum": {
     "file": "/images/players/tatum.jpg",
@@ -53,7 +59,8 @@
     "author": "Erik Drost",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJayson_Tatum_%2851688503300%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJayson_Tatum_%2851688503300%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/tatum.webp"
   },
   "doncic": {
     "file": "/images/players/doncic.jpg",
@@ -61,7 +68,8 @@
     "author": "Erik Drost",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ALuka_Doncic_%2851914951721%29_%28cropped1%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ALuka_Doncic_%2851914951721%29_%28cropped1%29.jpg",
+    "cutout": "/images/players/cut/doncic.webp"
   },
   "lebron": {
     "file": "/images/players/lebron.jpg",
@@ -69,7 +77,8 @@
     "author": "Erik Drost",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_%2851959977144%29_%28cropped2%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_%2851959977144%29_%28cropped2%29.jpg",
+    "cutout": "/images/players/cut/lebron.webp"
   },
   "jokic": {
     "file": "/images/players/jokic.jpg",
@@ -77,7 +86,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ANikola_Jokic_free_throw_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ANikola_Jokic_free_throw_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/jokic.webp"
   },
   "sga": {
     "file": "/images/players/sga.jpg",
@@ -85,7 +95,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AShai_Gilgeous-Alexander_%2851815871018%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AShai_Gilgeous-Alexander_%2851815871018%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/sga.webp"
   },
   "bronny": {
     "file": "/images/players/bronny.jpg",
@@ -93,7 +104,8 @@
     "author": "Erik Drost",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABronny_James_Jr._%2855095342116%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ABronny_James_Jr._%2855095342116%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/bronny.webp"
   },
   "holmgren": {
     "file": "/images/players/holmgren.jpg",
@@ -101,7 +113,8 @@
     "author": "Steve Cheng, Bruin Report Online",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AChet_Holmgren.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AChet_Holmgren.jpg",
+    "cutout": "/images/players/cut/holmgren.webp"
   },
   "morant": {
     "file": "/images/players/morant.jpg",
@@ -109,7 +122,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJa_Morant_2021.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJa_Morant_2021.jpg",
+    "cutout": "/images/players/cut/morant.webp"
   },
   "henderson-s": {
     "file": "/images/players/henderson-s.jpg",
@@ -117,7 +131,8 @@
     "author": "Frenchieinportland",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AScoot_Henderson_2024_%28cropped2%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AScoot_Henderson_2024_%28cropped2%29.jpg",
+    "cutout": "/images/players/cut/henderson-s.webp"
   },
   "athompson": {
     "file": "/images/players/athompson.jpg",
@@ -125,7 +140,8 @@
     "author": "Pikraken",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AAmen_Thompson_2026.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AAmen_Thompson_2026.jpg",
+    "cutout": "/images/players/cut/athompson.webp"
   },
   "haliburton": {
     "file": "/images/players/haliburton.jpg",
@@ -133,7 +149,8 @@
     "author": "Chensiyuan",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3A1_tyrese_haliburton_2025_%28cropped_2%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3A1_tyrese_haliburton_2025_%28cropped_2%29.jpg",
+    "cutout": "/images/players/cut/haliburton.webp"
   },
   "brunson": {
     "file": "/images/players/brunson.jpg",
@@ -141,7 +158,8 @@
     "author": "Erik Drost",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJalen_Brunson_2023_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJalen_Brunson_2023_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/brunson.webp"
   },
   "zion": {
     "file": "/images/players/zion.jpg",
@@ -149,7 +167,8 @@
     "author": "Erik Drost",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AZion_Williamson_2020_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AZion_Williamson_2020_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/zion.webp"
   },
   "jordan": {
     "file": "/images/players/jordan.jpg",
@@ -157,7 +176,8 @@
     "author": "DOD photo by D. Myles Cullen",
     "license": "Public domain",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File%3AMichael_Jordan_in_2014.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AMichael_Jordan_in_2014.jpg",
+    "cutout": "/images/players/cut/jordan.webp"
   },
   "shaq": {
     "file": "/images/players/shaq.jpg",
@@ -165,7 +185,8 @@
     "author": "MarkScottAustinTX",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AShaquille_O%27Neal_October_2017_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AShaquille_O%27Neal_October_2017_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/shaq.webp"
   },
   "lamar": {
     "file": "/images/players/lamar.jpg",
@@ -173,7 +194,8 @@
     "author": "U.S. Air Force Staff Sgt. Delano Scott",
     "license": "Public domain",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File%3ALamar_jackson_ravens_camp_2018_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ALamar_jackson_ravens_camp_2018_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/lamar.webp"
   },
   "daniels": {
     "file": "/images/players/daniels.jpg",
@@ -181,7 +203,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJayden_Daniels_2025.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJayden_Daniels_2025.jpg",
+    "cutout": "/images/players/cut/daniels.webp"
   },
   "cwilliams": {
     "file": "/images/players/cwilliams.jpg",
@@ -189,7 +212,8 @@
     "author": "All-Pro Reels from District of Columbia, USA",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACaleb_Williams_%2854858668366%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ACaleb_Williams_%2854858668366%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/cwilliams.webp"
   },
   "nabers": {
     "file": "/images/players/nabers.jpg",
@@ -197,7 +221,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AMalik_Nabers_Giants_week_1_2025.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AMalik_Nabers_Giants_week_1_2025.jpg",
+    "cutout": "/images/players/cut/nabers.webp"
   },
   "bowers": {
     "file": "/images/players/bowers.jpg",
@@ -205,7 +230,8 @@
     "author": "All-Pro Reels from District of Columbia, USA",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABrock_Bowers_%282025%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrock_Bowers_%282025%29.jpg",
+    "cutout": "/images/players/cut/bowers.webp"
   },
   "lamb": {
     "file": "/images/players/lamb.jpg",
@@ -213,7 +239,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACeedee_Lamb_2021_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ACeedee_Lamb_2021_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/lamb.webp"
   },
   "chase": {
     "file": "/images/players/chase.jpg",
@@ -221,7 +248,8 @@
     "author": "Gatorfan252525",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJa%27Marr_Chase_being_interviewed_by_CBS_Sports_at_Cincinnati_Bengals_training_camp_in_August_2025.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJa%27Marr_Chase_being_interviewed_by_CBS_Sports_at_Cincinnati_Bengals_training_camp_in_August_2025.jpg",
+    "cutout": "/images/players/cut/chase.webp"
   },
   "odunze": {
     "file": "/images/players/odunze.jpg",
@@ -229,7 +257,8 @@
     "author": "Bobak Ha'Eri",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3A2024-0106-Rome_Odunze.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3A2024-0106-Rome_Odunze.jpg",
+    "cutout": "/images/players/cut/odunze.webp"
   },
   "hurts": {
     "file": "/images/players/hurts.jpg",
@@ -237,7 +266,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJalen_Hurts%2C_2020_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJalen_Hurts%2C_2020_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/hurts.webp"
   },
   "stroud": {
     "file": "/images/players/stroud.jpg",
@@ -245,7 +275,8 @@
     "author": "Maize & Blue Nation",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACJ_Stroud_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ACJ_Stroud_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/stroud.webp"
   },
   "bthomas": {
     "file": "/images/players/bthomas.jpg",
@@ -253,7 +284,8 @@
     "author": "Tammy Anthony Baker from Louisiana",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABrian_Thomas_Jr_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrian_Thomas_Jr_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/bthomas.webp"
   },
   "henry": {
     "file": "/images/players/henry.jpg",
@@ -261,7 +293,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ADerrick_Henry_OCT2022_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ADerrick_Henry_OCT2022_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/henry.webp"
   },
   "ohtani": {
     "file": "/images/players/ohtani.jpg",
@@ -269,7 +302,8 @@
     "author": "All-Pro Reels on Flickr (Original version) UCinternational (Crop)",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AShohei_Ohtani_on_April_23%2C_2024_%282%29_53677091634.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AShohei_Ohtani_on_April_23%2C_2024_%282%29_53677091634.jpg",
+    "cutout": "/images/players/cut/ohtani.webp"
   },
   "judge": {
     "file": "/images/players/judge.jpg",
@@ -277,7 +311,8 @@
     "author": "The White House",
     "license": "Public domain",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File%3AAaron_Judge_posing_with_Donald_Trump_2025-09-11_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AAaron_Judge_posing_with_Donald_Trump_2025-09-11_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/judge.webp"
   },
   "mantle": {
     "file": "/images/players/mantle.jpg",
@@ -285,7 +320,8 @@
     "author": "Unknown authorUnknown author",
     "license": "Public domain",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File%3AMickey_Mantle_1957_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AMickey_Mantle_1957_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/mantle.webp"
   },
   "skenes": {
     "file": "/images/players/skenes.jpg",
@@ -293,7 +329,8 @@
     "author": "Johnmaxmena2",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3APaul_Skenes_stl_2024.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3APaul_Skenes_stl_2024.jpg",
+    "cutout": "/images/players/cut/skenes.webp"
   },
   "chourio": {
     "file": "/images/players/chourio.jpg",
@@ -301,7 +338,8 @@
     "author": "Sewageboy on Wikimedia Commons (Original version) UCinternational (Crop)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJackson_Chourio_on_June_18%2C_2024_%282%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJackson_Chourio_on_June_18%2C_2024_%282%29.jpg",
+    "cutout": "/images/players/cut/chourio.webp"
   },
   "mcdavid": {
     "file": "/images/players/mcdavid.jpg",
@@ -309,7 +347,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AConnor_McDavid_2-FEB-2022_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AConnor_McDavid_2-FEB-2022_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/mcdavid.webp"
   },
   "matthews": {
     "file": "/images/players/matthews.jpg",
@@ -317,7 +356,8 @@
     "author": "All-Pro Reels from District of Columbia, USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3A2022-02-28_Auston_Matthews_%28cropped%29.jpeg"
+    "source": "https://commons.wikimedia.org/wiki/File%3A2022-02-28_Auston_Matthews_%28cropped%29.jpeg",
+    "cutout": "/images/players/cut/matthews.webp"
   },
   "gretzky": {
     "file": "/images/players/gretzky.jpg",
@@ -325,7 +365,8 @@
     "author": "Andre Forget - Andrew Scheer",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File%3AAndrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AAndrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/gretzky.webp"
   },
   "bedard": {
     "file": "/images/players/bedard.jpg",
@@ -333,7 +374,8 @@
     "author": "Kaiser matias",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AConnor_Bedard_2022.09.30.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AConnor_Bedard_2022.09.30.jpg",
+    "cutout": "/images/players/cut/bedard.webp"
   },
   "pastrnak": {
     "file": "/images/players/pastrnak.jpg",
@@ -341,7 +383,8 @@
     "author": "Bostonbruinsfan22",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ADavid_pastrnak_2019_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ADavid_pastrnak_2019_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/pastrnak.webp"
   },
   "brady": {
     "file": "/images/players/brady.jpg",
@@ -349,7 +392,8 @@
     "author": "Keith Allison Camera location38°&#160;54′&#160;24.48″&#160;N, 76°&#160;51′&#160;56.52″&#160;W&#160;",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ATom_Brady_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ATom_Brady_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/brady.webp"
   },
   "allen": {
     "file": "/images/players/allen.jpg",
@@ -357,7 +401,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJosh_Allen_SEPT2021_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJosh_Allen_SEPT2021_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/allen.webp"
   },
   "trout": {
     "file": "/images/players/trout.jpg",
@@ -365,7 +410,8 @@
     "author": "Mogami Kariya",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AMike_Trout_%2852252097714%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AMike_Trout_%2852252097714%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/trout.webp"
   },
   "jaquez": {
     "file": "/images/players/jaquez.jpg",
@@ -373,7 +419,8 @@
     "author": "Steve Cheng, Bruin Report Online",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJaime_Jaquez_Jr_2021_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJaime_Jaquez_Jr_2021_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/jaquez.webp"
   },
   "mccarthy": {
     "file": "/images/players/mccarthy.jpg",
@@ -381,7 +428,8 @@
     "author": "Maize & Blue Nation",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJ.J._McCarthy_B1GCCG_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJ.J._McCarthy_B1GCCG_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/mccarthy.webp"
   },
   "bijan": {
     "file": "/images/players/bijan.jpg",
@@ -389,7 +437,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABijan_Robinson_2025.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ABijan_Robinson_2025.jpg",
+    "cutout": "/images/players/cut/bijan.webp"
   },
   "griffey": {
     "file": "/images/players/griffey.jpg",
@@ -397,7 +446,8 @@
     "author": "Original uploader was Rdikeman at en.wikipedia",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File%3AKen_Griffey_Jr_2004.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AKen_Griffey_Jr_2004.jpg",
+    "cutout": "/images/players/cut/griffey.webp"
   },
   "fantilli": {
     "file": "/images/players/fantilli.jpg",
@@ -405,7 +455,8 @@
     "author": "Jenn G.",
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "source": "https://commons.wikimedia.org/wiki/File%3AAdam_Fantilli_%28closeup%29_2024.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AAdam_Fantilli_%28closeup%29_2024.jpg",
+    "cutout": "/images/players/cut/fantilli.webp"
   },
   "lhughes": {
     "file": "/images/players/lhughes.jpg",
@@ -413,7 +464,8 @@
     "author": "Jenn G",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ALuke_Hughes_2023_12_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ALuke_Hughes_2023_12_07.jpg",
+    "cutout": "/images/players/cut/lhughes.webp"
   },
   "faber": {
     "file": "/images/players/faber.jpg",
@@ -421,7 +473,8 @@
     "author": "Jenn G from Seattle, WA",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABrock_Faber_2026-01-08.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrock_Faber_2026-01-08.jpg",
+    "cutout": "/images/players/cut/faber.webp"
   },
   "kgeorge": {
     "file": "/images/players/kgeorge.jpg",
@@ -429,7 +482,8 @@
     "author": "Brady Saylor",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AKeyonte_George_Jan_14_2026.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AKeyonte_George_Jan_14_2026.jpg",
+    "cutout": "/images/players/cut/kgeorge.webp"
   },
   "burrow": {
     "file": "/images/players/burrow.jpg",
@@ -437,7 +491,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJoe_Burrow_2021.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJoe_Burrow_2021.jpg",
+    "cutout": "/images/players/cut/burrow.webp"
   },
   "mackinnon": {
     "file": "/images/players/mackinnon.jpg",
@@ -445,7 +500,8 @@
     "author": "5of7",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ANathan_MacKinnon_at_Colorado_Avalanche.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ANathan_MacKinnon_at_Colorado_Avalanche.jpg",
+    "cutout": "/images/players/cut/mackinnon.webp"
   },
   "nix": {
     "file": "/images/players/nix.jpg",
@@ -453,7 +509,8 @@
     "author": "Munnaf Joarder",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABo_Nix_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ABo_Nix_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/nix.webp"
   },
   "edwards": {
     "file": "/images/players/edwards.jpg",
@@ -461,7 +518,8 @@
     "author": "All-Pro Reels",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AAnthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29_%28cropped%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AAnthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29_%28cropped%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/edwards.webp"
   },
   "giannis": {
     "file": "/images/players/giannis.jpg",
@@ -469,7 +527,8 @@
     "author": "Keith Allison",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AGiannis_Antetokounmpo.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AGiannis_Antetokounmpo.jpg",
+    "cutout": "/images/players/cut/giannis.webp"
   },
   "mhj": {
     "file": "/images/players/mhj.jpg",
@@ -477,7 +536,8 @@
     "author": "Alexander Jonesi",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AMarvin_Harrison_Jr_2022_no_helmet_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AMarvin_Harrison_Jr_2022_no_helmet_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/mhj.webp"
   },
   "draisaitl": {
     "file": "/images/players/draisaitl.jpg",
@@ -485,7 +545,8 @@
     "author": "5of7",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ALeon_Draisaitl_-_2014_Top_Prospect.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeon_Draisaitl_-_2014_Top_Prospect.jpg",
+    "cutout": "/images/players/cut/draisaitl.webp"
   },
   "barkley": {
     "file": "/images/players/barkley.jpg",
@@ -493,7 +554,8 @@
     "author": "PistonsFan2223",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ASaquon_Barkley_112024.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ASaquon_Barkley_112024.jpg",
+    "cutout": "/images/players/cut/barkley.webp"
   },
   "crosby": {
     "file": "/images/players/crosby.jpg",
@@ -501,7 +563,8 @@
     "author": "Michael Miller",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ASidney_Crosby_2019-01-06_1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ASidney_Crosby_2019-01-06_1.jpg",
+    "cutout": "/images/players/cut/crosby.webp"
   },
   "kobe": {
     "file": "/images/players/kobe.jpg",
@@ -509,7 +572,8 @@
     "author": "Keith Allison",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AKobe_Bryant_2014.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AKobe_Bryant_2014.jpg",
+    "cutout": "/images/players/cut/kobe.webp"
   },
   "mahomes": {
     "file": "/images/players/mahomes.jpg",
@@ -517,7 +581,8 @@
     "author": "All-Pro Reels from District of Columbia, USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3APatrick_Mahomes_%2851615475056%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3APatrick_Mahomes_%2851615475056%29.jpg",
+    "cutout": "/images/players/cut/mahomes.webp"
   },
   "soto": {
     "file": "/images/players/soto.jpg",
@@ -525,7 +590,8 @@
     "author": "All-Pro Reels from District of Columbia, USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJuan_Soto_%2852032918248%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJuan_Soto_%2852032918248%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/soto.webp"
   },
   "carroll": {
     "file": "/images/players/carroll.jpg",
@@ -533,7 +599,8 @@
     "author": "Casey Aguinaldo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACorbin_Carroll_8.19.2023.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ACorbin_Carroll_8.19.2023.jpg",
+    "cutout": "/images/players/cut/carroll.webp"
   },
   "holliday": {
     "file": "/images/players/holliday.jpg",
@@ -541,7 +608,8 @@
     "author": "Baltimore County Government",
     "license": "Public domain",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File%3AJackson_Holliday_Orioles_Caravan_%2854299424773%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3AJackson_Holliday_Orioles_Caravan_%2854299424773%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/holliday.webp"
   },
   "carlsson": {
     "file": "/images/players/carlsson.jpg",
@@ -549,7 +617,8 @@
     "author": "Pwinger",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ALeo_Carlsson_Anaheim_Ducks.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeo_Carlsson_Anaheim_Ducks.jpg",
+    "cutout": "/images/players/cut/carlsson.webp"
   },
   "acuna": {
     "file": "/images/players/acuna.jpg",
@@ -557,7 +626,8 @@
     "author": "Ian D'Andrea on Flickr",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ARonald_Acuna_%2848396667787%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ARonald_Acuna_%2848396667787%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/acuna.webp"
   },
   "makar": {
     "file": "/images/players/makar.jpg",
@@ -565,6 +635,7 @@
     "author": "Quintin Soloviev",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACale_Makar_playing_with_the_Avalanche_in_2020_%28Quintin_Soloviev%29_%28cropped%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3ACale_Makar_playing_with_the_Avalanche_in_2020_%28Quintin_Soloviev%29_%28cropped%29.jpg",
+    "cutout": "/images/players/cut/makar.webp"
   }
 }
