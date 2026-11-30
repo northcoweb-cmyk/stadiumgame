@@ -1,0 +1,66 @@
+{
+  "curry": {
+    "file": "/images/players/curry.jpg",
+    "title": "Stephen Curry, Olympic Games 2024 (cropped).jpg",
+    "author": "Clément Bardot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg"
+  },
+  "risacher": {
+    "file": "/images/players/risacher.jpg",
+    "title": "Zaccharie Risacher All Star Game (cropped).jpg",
+    "author": "Yoann210",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaccharie_Risacher_All_Star_Game_(cropped).jpg"
+  },
+  "castle": {
+    "file": "/images/players/castle.jpg",
+    "title": "Stephon Castle in 2026 Western Conference Finals (cropped).jpg",
+    "author": "Petsbikes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals_(cropped).jpg"
+  },
+  "bmiller": {
+    "file": "/images/players/bmiller.jpg",
+    "title": "Brandon Miller Alabama (cropped).jpg",
+    "author": "Gamecock Central",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandon_Miller_Alabama_(cropped).jpg"
+  },
+  "wembanyama": {
+    "file": "/images/players/wembanyama.jpg",
+    "title": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+    "author": "Daiei Onoguchi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg"
+  },
+  "edwards": {
+    "file": "/images/players/edwards.jpg",
+    "title": "Anthony Edwards Argentina v Egypt 7 July 2026-069 (cropped).jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_(cropped).jpg"
+  },
+  "durant": {
+    "file": "/images/players/durant.jpg",
+    "title": "Kevin Durant, Paris 2024 (cropped).jpg",
+    "author": "Clément Bardot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg"
+  },
+  "giannis": {
+    "file": "/images/players/giannis.jpg",
+    "title": "Giannis Antetokounmpo Free Throw 2026 Denver.jpg",
+    "author": "MhcL947",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_Free_Throw_2026_Denver.jpg"
+  }
+}
