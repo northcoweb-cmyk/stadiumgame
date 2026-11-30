@@ -39,14 +39,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg"
   },
-  "edwards": {
-    "file": "/images/players/edwards.jpg",
-    "title": "Anthony Edwards Argentina v Egypt 7 July 2026-069 (cropped).jpg",
-    "author": "Bryan Berlin",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_(cropped).jpg"
-  },
   "durant": {
     "file": "/images/players/durant.jpg",
     "title": "Kevin Durant, Paris 2024 (cropped).jpg",
@@ -55,12 +47,444 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg"
   },
-  "giannis": {
-    "file": "/images/players/giannis.jpg",
-    "title": "Giannis Antetokounmpo Free Throw 2026 Denver.jpg",
-    "author": "MhcL947",
+  "tatum": {
+    "file": "/images/players/tatum.jpg",
+    "title": "Jayson Tatum (51688503300) (cropped).jpg",
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJayson_Tatum_%2851688503300%29_%28cropped%29.jpg"
+  },
+  "doncic": {
+    "file": "/images/players/doncic.jpg",
+    "title": "Luka Doncic (51914951721) (cropped1).jpg",
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALuka_Doncic_%2851914951721%29_%28cropped1%29.jpg"
+  },
+  "lebron": {
+    "file": "/images/players/lebron.jpg",
+    "title": "LeBron James (51959977144) (cropped2).jpg",
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_%2851959977144%29_%28cropped2%29.jpg"
+  },
+  "jokic": {
+    "file": "/images/players/jokic.jpg",
+    "title": "Nikola Jokic free throw (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANikola_Jokic_free_throw_%28cropped%29.jpg"
+  },
+  "sga": {
+    "file": "/images/players/sga.jpg",
+    "title": "Shai Gilgeous-Alexander (51815871018) (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShai_Gilgeous-Alexander_%2851815871018%29_%28cropped%29.jpg"
+  },
+  "bronny": {
+    "file": "/images/players/bronny.jpg",
+    "title": "Bronny James Jr. (55095342116) (cropped).jpg",
+    "author": "Erik Drost",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABronny_James_Jr._%2855095342116%29_%28cropped%29.jpg"
+  },
+  "holmgren": {
+    "file": "/images/players/holmgren.jpg",
+    "title": "Chet Holmgren.jpg",
+    "author": "Steve Cheng, Bruin Report Online",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChet_Holmgren.jpg"
+  },
+  "morant": {
+    "file": "/images/players/morant.jpg",
+    "title": "Ja Morant 2021.jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJa_Morant_2021.jpg"
+  },
+  "henderson-s": {
+    "file": "/images/players/henderson-s.jpg",
+    "title": "Scoot Henderson 2024 (cropped2).jpg",
+    "author": "Frenchieinportland",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AScoot_Henderson_2024_%28cropped2%29.jpg"
+  },
+  "athompson": {
+    "file": "/images/players/athompson.jpg",
+    "title": "Amen Thompson 2026.jpg",
+    "author": "Pikraken",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAmen_Thompson_2026.jpg"
+  },
+  "haliburton": {
+    "file": "/images/players/haliburton.jpg",
+    "title": "1 tyrese haliburton 2025 (cropped 2).jpg",
+    "author": "Chensiyuan",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_Free_Throw_2026_Denver.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File%3A1_tyrese_haliburton_2025_%28cropped_2%29.jpg"
+  },
+  "brunson": {
+    "file": "/images/players/brunson.jpg",
+    "title": "Jalen Brunson 2023 (cropped).jpg",
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJalen_Brunson_2023_%28cropped%29.jpg"
+  },
+  "zion": {
+    "file": "/images/players/zion.jpg",
+    "title": "Zion Williamson 2020 (cropped).jpg",
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AZion_Williamson_2020_%28cropped%29.jpg"
+  },
+  "jordan": {
+    "file": "/images/players/jordan.jpg",
+    "title": "Michael Jordan in 2014.jpg",
+    "author": "DOD photo by D. Myles Cullen",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMichael_Jordan_in_2014.jpg"
+  },
+  "shaq": {
+    "file": "/images/players/shaq.jpg",
+    "title": "Shaquille O'Neal October 2017 (cropped).jpg",
+    "author": "MarkScottAustinTX",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShaquille_O%27Neal_October_2017_%28cropped%29.jpg"
+  },
+  "lamar": {
+    "file": "/images/players/lamar.jpg",
+    "title": "Lamar jackson ravens camp 2018 (cropped).jpg",
+    "author": "U.S. Air Force Staff Sgt. Delano Scott",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALamar_jackson_ravens_camp_2018_%28cropped%29.jpg"
+  },
+  "daniels": {
+    "file": "/images/players/daniels.jpg",
+    "title": "Jayden Daniels 2025.jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJayden_Daniels_2025.jpg"
+  },
+  "cwilliams": {
+    "file": "/images/players/cwilliams.jpg",
+    "title": "Caleb Williams (54858668366) (cropped).jpg",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACaleb_Williams_%2854858668366%29_%28cropped%29.jpg"
+  },
+  "nabers": {
+    "file": "/images/players/nabers.jpg",
+    "title": "Malik Nabers Giants week 1 2025.jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMalik_Nabers_Giants_week_1_2025.jpg"
+  },
+  "bowers": {
+    "file": "/images/players/bowers.jpg",
+    "title": "Brock Bowers (2025).jpg",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrock_Bowers_%282025%29.jpg"
+  },
+  "lamb": {
+    "file": "/images/players/lamb.jpg",
+    "title": "Ceedee Lamb 2021 (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACeedee_Lamb_2021_%28cropped%29.jpg"
+  },
+  "chase": {
+    "file": "/images/players/chase.jpg",
+    "title": "Ja'Marr Chase being interviewed by CBS Sports at Cincinnati Bengals training camp in August 2025.jpg",
+    "author": "Gatorfan252525",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJa%27Marr_Chase_being_interviewed_by_CBS_Sports_at_Cincinnati_Bengals_training_camp_in_August_2025.jpg"
+  },
+  "odunze": {
+    "file": "/images/players/odunze.jpg",
+    "title": "2024-0106-Rome Odunze.jpg",
+    "author": "Bobak Ha'Eri",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2024-0106-Rome_Odunze.jpg"
+  },
+  "hurts": {
+    "file": "/images/players/hurts.jpg",
+    "title": "Jalen Hurts, 2020 (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJalen_Hurts%2C_2020_%28cropped%29.jpg"
+  },
+  "stroud": {
+    "file": "/images/players/stroud.jpg",
+    "title": "CJ Stroud (cropped).jpg",
+    "author": "Maize & Blue Nation",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACJ_Stroud_%28cropped%29.jpg"
+  },
+  "bthomas": {
+    "file": "/images/players/bthomas.jpg",
+    "title": "Brian Thomas Jr (cropped).jpg",
+    "author": "Tammy Anthony Baker from Louisiana",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrian_Thomas_Jr_%28cropped%29.jpg"
+  },
+  "henry": {
+    "file": "/images/players/henry.jpg",
+    "title": "Derrick Henry OCT2022 (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADerrick_Henry_OCT2022_%28cropped%29.jpg"
+  },
+  "ohtani": {
+    "file": "/images/players/ohtani.jpg",
+    "title": "Shohei Ohtani on April 23, 2024 (2) 53677091634.jpg",
+    "author": "All-Pro Reels on Flickr (Original version) UCinternational (Crop)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShohei_Ohtani_on_April_23%2C_2024_%282%29_53677091634.jpg"
+  },
+  "judge": {
+    "file": "/images/players/judge.jpg",
+    "title": "Aaron Judge posing with Donald Trump 2025-09-11 (cropped).jpg",
+    "author": "The White House",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAaron_Judge_posing_with_Donald_Trump_2025-09-11_%28cropped%29.jpg"
+  },
+  "mantle": {
+    "file": "/images/players/mantle.jpg",
+    "title": "Mickey Mantle 1957 (cropped).jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMickey_Mantle_1957_%28cropped%29.jpg"
+  },
+  "skenes": {
+    "file": "/images/players/skenes.jpg",
+    "title": "Paul Skenes stl 2024.jpg",
+    "author": "Johnmaxmena2",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APaul_Skenes_stl_2024.jpg"
+  },
+  "chourio": {
+    "file": "/images/players/chourio.jpg",
+    "title": "Jackson Chourio on June 18, 2024 (2).jpg",
+    "author": "Sewageboy on Wikimedia Commons (Original version) UCinternational (Crop)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJackson_Chourio_on_June_18%2C_2024_%282%29.jpg"
+  },
+  "mcdavid": {
+    "file": "/images/players/mcdavid.jpg",
+    "title": "Connor McDavid 2-FEB-2022 (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AConnor_McDavid_2-FEB-2022_%28cropped%29.jpg"
+  },
+  "matthews": {
+    "file": "/images/players/matthews.jpg",
+    "title": "2022-02-28 Auston Matthews (cropped).jpeg",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2022-02-28_Auston_Matthews_%28cropped%29.jpeg"
+  },
+  "gretzky": {
+    "file": "/images/players/gretzky.jpg",
+    "title": "Andrew Scheer with Wayne Gretzky (48055697168) (cropped).jpg",
+    "author": "Andre Forget - Andrew Scheer",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAndrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg"
+  },
+  "bedard": {
+    "file": "/images/players/bedard.jpg",
+    "title": "Connor Bedard 2022.09.30.jpg",
+    "author": "Kaiser matias",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AConnor_Bedard_2022.09.30.jpg"
+  },
+  "pastrnak": {
+    "file": "/images/players/pastrnak.jpg",
+    "title": "David pastrnak 2019 (cropped).jpg",
+    "author": "Bostonbruinsfan22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADavid_pastrnak_2019_%28cropped%29.jpg"
+  },
+  "brady": {
+    "file": "/images/players/brady.jpg",
+    "title": "Tom Brady (cropped).jpg",
+    "author": "Keith Allison Camera location38°&#160;54′&#160;24.48″&#160;N, 76°&#160;51′&#160;56.52″&#160;W&#160;",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATom_Brady_%28cropped%29.jpg"
+  },
+  "allen": {
+    "file": "/images/players/allen.jpg",
+    "title": "Josh Allen SEPT2021 (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJosh_Allen_SEPT2021_%28cropped%29.jpg"
+  },
+  "trout": {
+    "file": "/images/players/trout.jpg",
+    "title": "Mike Trout (52252097714) (cropped).jpg",
+    "author": "Mogami Kariya",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMike_Trout_%2852252097714%29_%28cropped%29.jpg"
+  },
+  "jaquez": {
+    "file": "/images/players/jaquez.jpg",
+    "title": "Jaime Jaquez Jr 2021 (cropped).jpg",
+    "author": "Steve Cheng, Bruin Report Online",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJaime_Jaquez_Jr_2021_%28cropped%29.jpg"
+  },
+  "mccarthy": {
+    "file": "/images/players/mccarthy.jpg",
+    "title": "J.J. McCarthy B1GCCG (cropped).jpg",
+    "author": "Maize & Blue Nation",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJ.J._McCarthy_B1GCCG_%28cropped%29.jpg"
+  },
+  "bijan": {
+    "file": "/images/players/bijan.jpg",
+    "title": "Bijan Robinson 2025.jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABijan_Robinson_2025.jpg"
+  },
+  "griffey": {
+    "file": "/images/players/griffey.jpg",
+    "title": "Ken Griffey Jr 2004.jpg",
+    "author": "Original uploader was Rdikeman at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKen_Griffey_Jr_2004.jpg"
+  },
+  "fantilli": {
+    "file": "/images/players/fantilli.jpg",
+    "title": "Adam Fantilli (closeup) 2024.jpg",
+    "author": "Jenn G.",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAdam_Fantilli_%28closeup%29_2024.jpg"
+  },
+  "lhughes": {
+    "file": "/images/players/lhughes.jpg",
+    "title": "Luke Hughes 2023 12 07.jpg",
+    "author": "Jenn G",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALuke_Hughes_2023_12_07.jpg"
+  },
+  "faber": {
+    "file": "/images/players/faber.jpg",
+    "title": "Brock Faber 2026-01-08.jpg",
+    "author": "Jenn G from Seattle, WA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrock_Faber_2026-01-08.jpg"
+  },
+  "kgeorge": {
+    "file": "/images/players/kgeorge.jpg",
+    "title": "Keyonte George Jan 14 2026.jpg",
+    "author": "Brady Saylor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKeyonte_George_Jan_14_2026.jpg"
+  },
+  "burrow": {
+    "file": "/images/players/burrow.jpg",
+    "title": "Joe Burrow 2021.jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJoe_Burrow_2021.jpg"
+  },
+  "mackinnon": {
+    "file": "/images/players/mackinnon.jpg",
+    "title": "Nathan MacKinnon at Colorado Avalanche.jpg",
+    "author": "5of7",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANathan_MacKinnon_at_Colorado_Avalanche.jpg"
+  },
+  "nix": {
+    "file": "/images/players/nix.jpg",
+    "title": "Bo Nix (cropped).jpg",
+    "author": "Munnaf Joarder",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABo_Nix_%28cropped%29.jpg"
+  },
+  "edwards": {
+    "file": "/images/players/edwards.jpg",
+    "title": "Anthony Edwards Kentavious Caldwell-Pope (51734745028) (cropped) (cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAnthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29_%28cropped%29_%28cropped%29.jpg"
+  },
+  "giannis": {
+    "file": "/images/players/giannis.jpg",
+    "title": "Giannis Antetokounmpo.jpg",
+    "author": "Keith Allison",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGiannis_Antetokounmpo.jpg"
+  },
+  "mhj": {
+    "file": "/images/players/mhj.jpg",
+    "title": "Marvin Harrison Jr 2022 no helmet (cropped).jpg",
+    "author": "Alexander Jonesi",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMarvin_Harrison_Jr_2022_no_helmet_%28cropped%29.jpg"
+  },
+  "draisaitl": {
+    "file": "/images/players/draisaitl.jpg",
+    "title": "Leon Draisaitl - 2014 Top Prospect.jpg",
+    "author": "5of7",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeon_Draisaitl_-_2014_Top_Prospect.jpg"
   }
 }

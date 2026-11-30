@@ -10,7 +10,7 @@ in the app (card detail + Settings > Photo credits).
 
 Usage:  python3 scripts/fetch-player-photos.py [--force] [player_id ...]
 Needs:  Python 3.9+ and Pillow (pip install pillow)
-Hosts:  commons.wikimedia.org (API) and upload.wikimedia.org (images)
+Hosts:  commons.wikimedia.org (category + file pages) and upload.wikimedia.org (images)
 """
 import io
 import json
@@ -29,7 +29,6 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "images" / "players"
 CREDITS = ROOT / "src" / "data" / "players" / "photos.json"
 UA = "CardVaultAssetFetcher/1.0 (offline asset build script for a card collecting game)"
-API = "https://commons.wikimedia.org/w/api.php"
 SIZE = (400, 520)  # card photo window aspect (~0.77)
 
 # player id -> (Commons category / article title, sport keyword for fallback search)
@@ -69,6 +68,13 @@ PLAYERS = {
 }
 LEGENDS = {"jordan", "kobe", "shaq", "brady", "mantle", "griffey", "gretzky"}
 
+# Files reviewed by hand and rejected (player not visible / not a playing or portrait shot).
+EXCLUDE = {
+    "File:Giannis Antetokounmpo Free Throw 2026 Denver.jpg",
+    "File:Bo Nix.jpg",
+    "File:Anthony Edwards Argentina v Egypt 7 July 2026-069 (cropped).jpg",
+}
+
 FREE = re.compile(r"^(cc[ -]?by(-sa)?([ -]\d(\.\d)?)?|cc0|public domain|pd\b|pd-|attribution)", re.I)
 NOT_FREE = re.compile(r"(\bnc\b|-nc|\bnd\b|-nd|non-?commercial|no ?deriv|fair use)", re.I)
 REJECT = re.compile(
@@ -92,11 +98,11 @@ def strip_html(s: str) -> str:
 _last_download = [0.0]
 
 
-def get(url: str, binary=False, tries=6):
+def get(url: str, binary=False, tries=4):
     last = None
     for i in range(tries):
         # Be polite: Wikimedia rate-limits bursts from anonymous clients.
-        wait = (2.5 if binary else 1.5) - (time.time() - _last_download[0])
+        wait = 2.0 - (time.time() - _last_download[0])
         if wait > 0:
             time.sleep(wait)
         _last_download[0] = time.time()
@@ -109,139 +115,150 @@ def get(url: str, binary=False, tries=6):
                 return json.loads(data.decode("utf-8"))
         except urllib.error.HTTPError as e:
             last = e
-            if e.code == 404 or e.code == 400:
-                break
-            time.sleep(30 * (i + 1) if e.code == 429 else 1.5 * (i + 1))
+            if e.code in (400, 404) or (binary and e.code == 429):
+                break  # thumbnails: fall through to the next size instead of waiting
+            time.sleep(45 if e.code == 429 else 1.5 * (i + 1))
         except Exception as e:  # transient proxy errors, non-JSON error pages
             last = e
             time.sleep(1.5 * (i + 1))
     raise RuntimeError(f"request failed: {last}")
 
 
-def query_all(params: dict):
-    """Run an API query, following continuation so every page gets its imageinfo."""
-    pages: dict = {}
-    cont: dict = {}
-    for _ in range(8):
-        data = get(API + "?" + urllib.parse.urlencode({**params, **cont}))
-        for pid, page in data.get("query", {}).get("pages", {}).items():
-            if pid in pages:
-                if page.get("imageinfo") and not pages[pid].get("imageinfo"):
-                    pages[pid]["imageinfo"] = page["imageinfo"]
-            else:
-                pages[pid] = page
-        if "continue" not in data:
-            break
-        cont = data["continue"]
-    return list(pages.values())
+COMMONS = "https://commons.wikimedia.org/wiki/"
 
 
-def candidates(title: str, sport: str):
-    props = {
-        "prop": "imageinfo",
-        "iiprop": "url|size|mime|extmetadata",
-        "iiextmetadatafilter": "LicenseShortName|Artist|LicenseUrl|DateTimeOriginal|Credit",
-        "format": "json",
-        "action": "query",
-    }
-    q = dict(props, generator="categorymembers", gcmtitle=f"Category:{title}", gcmtype="file", gcmlimit="100")
-    pages = query_all(q)
-    if len([p for p in pages if p.get("imageinfo")]) < 3:
-        name = re.sub(r" \(.*\)$", "", title)
-        q = dict(props, generator="search", gsrsearch=f'"{name}" {sport}', gsrnamespace="6", gsrlimit="40")
-        pages += query_all(q)
-    return pages
+def html(url: str) -> str:
+    return get(url, binary=True).decode("utf-8", "replace")
 
 
-def score(pid: str, title: str, page: dict):
-    info = (page.get("imageinfo") or [{}])[0]
-    if info.get("mime") != "image/jpeg":
-        return None
-    md = info.get("extmetadata", {})
-    lic = strip_html(md.get("LicenseShortName", {}).get("value", ""))
-    if not lic or not FREE.search(lic) or NOT_FREE.search(lic):
-        return None
-    t = page["title"]
-    nt = norm(t)
+def search_files(title: str, sport: str):
+    """Fallback: Commons full-text search restricted to the File namespace."""
     name = re.sub(r" \(.*\)$", "", title)
-    # Both first and last name must appear in the file name (avoids relatives/teammates in the category).
+    q = urllib.parse.urlencode({"search": f'"{name}" {sport}', "title": "Special:Search", "ns6": "1", "fulltext": "1", "limit": "60"})
+    page = html("https://commons.wikimedia.org/w/index.php?" + q)
+    files = []
+    for m in re.finditer(r'href="/wiki/(File:[^"#?]+)"', page):
+        f = urllib.parse.unquote(m.group(1)).replace("_", " ")
+        if f not in files and re.search(r"\.jpe?g$", f, re.I):
+            files.append(f)
+    return files
+
+
+def category_files(title: str):
+    """File names listed on the player's Commons category page (empty if it doesn't exist)."""
+    try:
+        page = html(COMMONS + urllib.parse.quote("Category:" + title.replace(" ", "_")))
+    except RuntimeError:
+        return []
+    files = []
+    for m in re.finditer(r'href="/wiki/(File:[^"#?]+)"', page):
+        f = urllib.parse.unquote(m.group(1)).replace("_", " ")
+        if f not in files and re.search(r"\.jpe?g$", f, re.I):
+            files.append(f)
+    return files
+
+
+def name_score(pid: str, title: str, f: str):
+    """Rank a file by its name before fetching its page."""
+    nt = norm(f)
+    name = re.sub(r" \(.*\)$", "", title)
     tokens = [norm(x).strip(".") for x in name.replace(".", "").split(" ") if x not in ("Jr.", "Sr.", "Jr", "Sr")]
-    hay = nt.replace("'", "").replace("_", " ").replace(".", "")
+    hay = nt.replace("'", "").replace(".", "")
     if not all(tok.replace("'", "") in hay for tok in (tokens[0], tokens[-1])):
         return None
-    if REJECT.search(t):
+    if REJECT.search(f) or f in EXCLUDE:
         return None
-    w, h = info.get("width", 0), info.get("height", 0)
-    if w < 300 or h < 300:
-        return None
-    s = 0.0
+    sc = 0.0
     if "crop" in nt:
-        s += 4
-    ratio = h / w
-    if 1.0 <= ratio <= 1.8:
-        s += 3
-    elif ratio < 0.75:
-        s -= 2
+        sc += 4
     if re.search(r"( and | with |&| vs\.? |team|celebrat|parade|ceremony|crowd|fans)", nt):
-        s -= 3
-    if w >= 800:
-        s += 1
-    m = re.search(r"(19|20)\d\d", md.get("DateTimeOriginal", {}).get("value", "") or t)
-    if m and pid not in LEGENDS:
-        s += max(0, int(m.group(0)) - 2012) * 0.25
-    return s, info, lic, md
+        sc -= 3
+    m = re.search(r"(19|20)\d\d", f)
+    if m and pid not in LEGENDS and not re.search(r"\(\d{8,}\)", f[: m.start() + 5]):
+        sc += max(0, int(m.group(0)) - 2012) * 0.25
+    return sc
+
+
+def file_info(f: str):
+    """License, author, size and original URL parsed from a Commons file page."""
+    page = html(COMMONS + urllib.parse.quote(f.replace(" ", "_")))
+    lic = re.search(r'class="licensetpl(?:&#95;|_)short"[^>]*>([^<]*)', page)
+    link = re.search(r'class="licensetpl(?:&#95;|_)link"[^>]*>([^<]*)', page)
+    dims = re.search(r"Original file.{0,200}?\(([\d,]+)\s*×\s*([\d,]+)\s*pixels", page, re.S)
+    orig = re.search(r'https://upload\.wikimedia\.org/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^"?&]+', page)
+    author = re.search(r">\s*Author\s*</t[dh]>\s*<td[^>]*>(.*?)</td>", page, re.S)
+    return {
+        "license": strip_html(lic.group(1)) if lic else "",
+        "licenseUrl": strip_html(link.group(1)) if link else "",
+        "width": int(dims.group(1).replace(",", "")) if dims else 0,
+        "height": int(dims.group(2).replace(",", "")) if dims else 0,
+        "url": orig.group(0) if orig else "",
+        "author": strip_html(author.group(1))[:120] if author else "",
+        "source": COMMONS + urllib.parse.quote(f.replace(" ", "_")),
+    }
 
 
 def process(pid: str, force: bool, credits: dict):
-    title, sport = PLAYERS[pid]
+    title, _sport = PLAYERS[pid]
     out = OUT / f"{pid}.jpg"
     if not force and pid in credits and out.exists():
         return "cached"
-    best = None
-    for page in candidates(title, sport):
-        r = score(pid, title, page)
-        if r and (best is None or r[0] > best[0]):
-            best = (r[0], page, r[1], r[2], r[3])
-    if not best:
-        return "no free photo"
-    _, page, info, lic, md = best
-    # Standard thumbnail width served from upload.wikimedia.org
-    # Prefer a standard-size thumbnail (Wikimedia only serves fixed widths), else the original.
-    orig = info["url"].split("?")[0]
-    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(\w)/(\w\w)/(.+)$", orig)
-    urls = []
-    if m:
-        ow, oh = info.get("width", 1), info.get("height", 1)
-        need = max(SIZE[0], SIZE[1] * ow / oh)  # width needed so the crop isn't upscaled
-        widths = [w for w in (500, 960, 1280) if w >= need][:1] + [330]
-        for w in widths:
-            if ow > w:
-                urls.append(f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/{w}px-{m.group(3)}")
-    urls.append(orig)
-    raw = None
-    for u in urls:
-        try:
-            raw = get(u, binary=True, tries=2)
-            break
-        except Exception:
+    def rank(files):
+        r = sorted(((name_score(pid, title, f), f) for f in files), key=lambda x: -(x[0] or -99))
+        return [(sc, f) for sc, f in r if sc is not None]
+
+    ranked = rank(category_files(title))
+    if len(ranked) < 3:
+        seen = {f for _, f in ranked}
+        ranked += [x for x in rank(search_files(title, _sport)) if x[1] not in seen]
+        ranked.sort(key=lambda x: -x[0])
+    ranked = ranked[:6]
+    if not ranked:
+        return "no matching photo found"
+    throttled = False
+    for _, f in ranked:
+        info = file_info(f)
+        lic = info["license"]
+        if not lic or not FREE.search(lic) or NOT_FREE.search(lic) or not info["url"]:
             continue
-    if raw is None:
-        return "download failed"
-    img = Image.open(io.BytesIO(raw))
-    img = ImageOps.exif_transpose(img).convert("RGB")
-    # Portrait crop anchored near the top so faces stay in frame.
-    img = ImageOps.fit(img, SIZE, Image.LANCZOS, centering=(0.5, 0.22))
-    OUT.mkdir(parents=True, exist_ok=True)
-    img.save(out, "JPEG", quality=80, optimize=True, progressive=True)
-    credits[pid] = {
-        "file": f"/images/players/{pid}.jpg",
-        "title": page["title"].removeprefix("File:"),
-        "author": strip_html(md.get("Artist", {}).get("value", "")) or "Unknown author",
-        "license": lic,
-        "licenseUrl": md.get("LicenseUrl", {}).get("value", ""),
-        "source": info.get("descriptionurl", ""),
-    }
-    return f"ok {lic} {out.stat().st_size // 1024}KB {page['title']}"
+        ow, oh = info["width"] or 1000, info["height"] or 1000
+        if min(ow, oh) < 300:
+            continue
+        need = max(SIZE[0], SIZE[1] * ow / oh)  # width needed so the crop isn't upscaled
+        m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(\w)/(\w\w)/(.+)$", info["url"])
+        urls = []
+        if m:
+            for w in [w for w in (500, 960, 1280) if w >= need][:1] + [330]:
+                if ow > w:
+                    urls.append(f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/{w}px-{m.group(3)}")
+        if ow <= 1600:
+            urls.append(info["url"])
+        raw = None
+        for u in urls:
+            try:
+                raw = get(u, binary=True, tries=1)
+                break
+            except Exception:
+                continue
+        if raw is None:
+            throttled = True
+            continue
+        img = Image.open(io.BytesIO(raw))
+        img = ImageOps.exif_transpose(img).convert("RGB")
+        # Portrait crop anchored near the top so faces stay in frame.
+        img = ImageOps.fit(img, SIZE, Image.LANCZOS, centering=(0.5, 0.22))
+        OUT.mkdir(parents=True, exist_ok=True)
+        img.save(out, "JPEG", quality=80, optimize=True, progressive=True)
+        credits[pid] = {
+            "file": f"/images/players/{pid}.jpg",
+            "title": f.removeprefix("File:"),
+            "author": info["author"] or "Unknown author",
+            "license": lic,
+            "licenseUrl": info["licenseUrl"],
+            "source": info["source"],
+        }
+        return f"ok {lic} {out.stat().st_size // 1024}KB {f}"
+    return "download throttled (retry later)" if throttled else "no freely licensed photo"
 
 
 def main():
