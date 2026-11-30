@@ -486,5 +486,21 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File%3ALeon_Draisaitl_-_2014_Top_Prospect.jpg"
+  },
+  "barkley": {
+    "file": "/images/players/barkley.jpg",
+    "title": "Saquon Barkley 112024.jpg",
+    "author": "PistonsFan2223",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASaquon_Barkley_112024.jpg"
+  },
+  "crosby": {
+    "file": "/images/players/crosby.jpg",
+    "title": "Sidney Crosby 2019-01-06 1.jpg",
+    "author": "Michael Miller",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASidney_Crosby_2019-01-06_1.jpg"
   }
 }
