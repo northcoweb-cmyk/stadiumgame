@@ -144,7 +144,14 @@ All game data lives in `src/data/`:
 }
 ```
 
-**Card images:** every card always renders, with three layers of fallback:
+**Real card & pack photos:** to show the actual cards and packs, use images you own or have rights to (for example, photos of your own cards):
+
+- **In the app:** open any card (or a pack in the shop) and tap **Add real card photo** / **Add real pack photo**. On iPhone this opens the camera or photo library. The photo is cropped to card (5:7) or pack (2:3) shape and saved on that device (IndexedDB). Manage them in Settings → Real Card & Pack Photos.
+- **Built into the app for everyone:** drop files into `src/assets/cards/` named `<setId>_<cardNumber>.jpg` (all parallels) or `<setId>_<cardNumber>_<parallel>.jpg` (one parallel), e.g. `prizm-bk-24_1_silver.jpg`, and into `src/assets/packs/` named `<packId>.png`, e.g. `prizm-bk-hobby.png`. Rebuild and they're bundled and cached for offline play.
+
+A real image always wins over the illustrated design; graded slabs, foil shine and the pack-tear animation still work on top of it.
+
+**Card images:** every card always renders, with these layers of fallback (after real photos):
 1. Optional `image` URL on a card (checklist row). Use only images you own or are licensed to use.
 2. A bundled player photo (`public/images/players/<playerId>.jpg`, listed in `src/data/players/photos.json`).
 3. The official team logo (then illustrated jersey art if no logo exists).

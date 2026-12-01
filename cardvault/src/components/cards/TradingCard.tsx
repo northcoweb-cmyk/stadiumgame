@@ -3,6 +3,7 @@ import { getTemplate } from '@/data/cards/catalog';
 import { cn } from '@/lib/cn';
 import type { GradeInfo, ParallelId } from '@/types';
 import { CardArt } from './CardArt';
+import { useCardImage } from '@/store/imageStore';
 
 export interface CardLike {
   templateId: string;
@@ -47,6 +48,7 @@ export function TradingCard({ card, className, style, interactive = false, anima
   const ref = useRef<HTMLDivElement>(null);
   const [imgFailed, setImgFailed] = useState(false);
   const template = getTemplate(card.templateId);
+  const real = useCardImage(card.templateId, card.parallel);
   const foil = FOIL[card.parallel];
 
   const onMove = (e: PointerEvent<HTMLDivElement>) => {
@@ -81,8 +83,12 @@ export function TradingCard({ card, className, style, interactive = false, anima
       onPointerLeave={onLeave}
       onPointerUp={onLeave}
     >
-      <CardArt templateId={card.templateId} parallel={card.parallel} serial={card.serial} detail={detail} />
-      {template?.image && !imgFailed && (
+      {real && !imgFailed ? (
+        <img src={real} alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" onError={() => setImgFailed(true)} loading="lazy" />
+      ) : (
+        <CardArt templateId={card.templateId} parallel={card.parallel} serial={card.serial} detail={detail} />
+      )}
+      {template?.image && !real && !imgFailed && (
         <img
           src={template.image}
           alt=""

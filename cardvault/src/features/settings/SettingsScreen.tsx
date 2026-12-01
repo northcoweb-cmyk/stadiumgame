@@ -1,3 +1,5 @@
+import { realImages, useImages } from '@/store/imageStore';
+import { bundledCounts } from '@/services/realImages';
 import { Camera, ChevronRight, Download, HardDrive, Info, RotateCcw, Smartphone, Upload, Volume2 } from 'lucide-react';
 import { navigate } from '@/hooks/useRoute';
 import { PLAYER_PHOTOS } from '@/data/players/photos';
@@ -21,6 +23,8 @@ export function SettingsScreen() {
   const cards = useGame((s) => s.cards.length);
   const askConfirm = useUi((s) => s.askConfirm);
   const [importOpen, setImportOpen] = useState(false);
+  const photoCount = useImages((s) => Object.keys(s.images).length);
+  const bundled = bundledCounts();
 
   const toggle = (k: keyof Settings) => game.updateSettings({ [k]: !settings[k] });
 
@@ -66,6 +70,17 @@ export function SettingsScreen() {
         <button className="btn btn-secondary w-full" onClick={download}><Download size={16} /> Download backup file</button>
         <button className="btn btn-secondary w-full" onClick={copy}><Download size={16} /> Copy save to clipboard</button>
         <button className="btn btn-secondary w-full" onClick={() => setImportOpen(true)}><Upload size={16} /> Restore from backup</button>
+      </div>
+
+      <SectionTitle title="Real Card & Pack Photos" icon={Camera} />
+      <div className="panel space-y-2.5 p-4">
+        <p className="text-[12.5px] leading-relaxed text-ink-300">
+          Open any card or pack and tap <b>Add real photo</b> to use a picture of the real thing. {photoCount} photo{photoCount === 1 ? '' : 's'} saved on this device
+          {bundled.cards + bundled.packs > 0 ? `, plus ${bundled.cards} card and ${bundled.packs} pack images built into the app` : ''}. Photos stay on this device and aren't included in save backups.
+        </p>
+        <button className="btn btn-secondary w-full" disabled={!photoCount} onClick={() => askConfirm({ title: 'Remove all real photos?', body: 'Cards and packs go back to the illustrated designs.', confirmLabel: 'Remove', danger: true, onConfirm: () => void realImages.clearAll() })}>
+          Remove all real photos
+        </button>
       </div>
 
       <SectionTitle title="Install on iPhone" icon={Smartphone} />

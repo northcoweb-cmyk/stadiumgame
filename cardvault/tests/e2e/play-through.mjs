@@ -352,6 +352,39 @@ await flush();
 s = await save();
 pass('Elite pack contains a guaranteed autograph', s.cards.some((c) => ['auto', 'patch', 'oneofone'].includes(c.parallel) && c.templateId.startsWith('flawless')));
 
+// ── 11b. Real card & pack photos ──
+{
+  s = await save();
+  const target = s.cards[0];
+  await go(`#/card/${target.uid}`);
+  await page.setInputFiles('main input[type="file"]', 'public/images/players/lebron.jpg');
+  await page.waitForSelector('text=Real photo added', { timeout: 10000 });
+  await wait(400);
+  const shown = await page.evaluate(() => [...document.querySelectorAll('main .tc img')].some((i) => i.getAttribute('src')?.startsWith('data:image/jpeg')));
+  pass('Real card photo replaces the illustrated card', shown);
+  await shot('29-real-card-photo');
+  await go('#/shop/optic-bk-pack');
+  await page.setInputFiles('main input[type="file"]', 'public/images/splash-1179x2556.png');
+  await page.waitForSelector('text=Real photo added', { timeout: 10000 });
+  await wait(300);
+  const packShown = await page.evaluate(() => [...document.querySelectorAll('main [role="img"]')].some((d) => (d.getAttribute('style') || '').includes('data:image/jpeg')));
+  pass('Real pack photo replaces the illustrated wrapper', packShown);
+  await page.reload();
+  await page.waitForSelector('text=Pack Odds');
+  await wait(800);
+  const persisted = await page.evaluate(() => [...document.querySelectorAll('main [role="img"]')].some((d) => (d.getAttribute('style') || '').includes('data:image/jpeg')));
+  pass('Real photos persist after reload (IndexedDB)', persisted);
+  await page.click('button:has-text("Rip 1 now")');
+  await page.waitForSelector('text=Tap to tear open');
+  await page.click('[aria-label="Tap to open pack"]');
+  await wait(1400);
+  await page.click('text=Skip to results');
+  await page.waitForSelector('text=Pack value');
+  pass('Real pack photo still tears open', true);
+  await page.click('[aria-label="Close"]');
+  await wait(300);
+}
+
 // ── 12. Corrupt / unknown data does not crash ──
 await editSave((env) => { env.data.cards.push({ uid: 'ghost', templateId: 'retired-set:999', parallel: 'base', serial: null, quality: 90 }); }, '/#/home');
 await page.waitForSelector('text=Available balance');

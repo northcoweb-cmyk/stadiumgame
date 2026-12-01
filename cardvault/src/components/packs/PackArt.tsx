@@ -5,6 +5,7 @@ import { PLAYER_BY_ID } from '@/data/players';
 import { PLAYER_PHOTOS } from '@/data/players/photos';
 import { leagueLogo, teamLogo } from '@/data/logos';
 import { cn } from '@/lib/cn';
+import { usePackImage } from '@/store/imageStore';
 import { hashString } from '@/lib/rng';
 import { chaseCards, packCardCount } from '@/services/packGenerator';
 import type { PackDef, Sport } from '@/types';
@@ -170,4 +171,29 @@ function PackArtInner({ pack, className, part = 'whole' }: { pack: PackDef; clas
   );
 }
 
-export const PackArt = memo(PackArtInner);
+const PackArtSvg = memo(PackArtInner);
+
+/**
+ * Pack wrapper. Shows a real pack photo when one exists (added in-app or bundled
+ * in src/assets/packs), otherwise the illustrated wrapper. `part` splits the
+ * image at the tear line so real packs tear open too.
+ */
+export function PackArt({ pack, className, part = 'whole' }: { pack: PackDef; className?: string; part?: 'whole' | 'top' | 'body' }) {
+  const real = usePackImage(pack.id);
+  if (!real) return <PackArtSvg pack={pack} className={className} part={part} />;
+  const ratio = part === 'top' ? `${W} / ${TEAR_Y + 6}` : part === 'body' ? `${W} / ${H - TEAR_Y}` : `${W} / ${H}`;
+  return (
+    <div
+      role="img"
+      aria-label={pack.name}
+      className={cn('block', part === 'whole' && 'rounded-[6px]', className)}
+      style={{
+        aspectRatio: ratio,
+        backgroundImage: `url("${real}")`,
+        backgroundSize: '100% auto',
+        backgroundPosition: part === 'body' ? 'center bottom' : 'center top',
+        backgroundRepeat: 'no-repeat',
+      }}
+    />
+  );
+}

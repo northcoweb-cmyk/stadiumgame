@@ -1,3 +1,6 @@
+import { RealPhotoButton } from '@/components/common/RealPhotoButton';
+import { realImages, useImages } from '@/store/imageStore';
+import { cardKey } from '@/services/realImages';
 import { Heart, Layers, Search, ShoppingBag } from 'lucide-react';
 import { useState } from 'react';
 import { TradingCard } from '@/components/cards/TradingCard';
@@ -23,6 +26,7 @@ export function TemplateDetailScreen({ templateId }: { templateId: string }) {
   const listings = useGame((s) => s.market.listings.filter((l) => !l.sellerIsPlayer && l.card.templateId === templateId));
   const serials = useGame((s) => s.serials);
   const [preview, setPreview] = useState<ParallelId>('base');
+  const userPhoto = useImages((s) => s.images[cardKey(templateId, preview)]);
 
   if (!info) {
     return (
@@ -53,6 +57,14 @@ export function TemplateDetailScreen({ templateId }: { templateId: string }) {
         </div>
       </div>
       <p className="text-center text-[11px] text-ink-400">{PLAYER_PHOTOS[player.id] ? `Photo: ${PLAYER_PHOTOS[player.id].author.slice(0, 32)} (${PLAYER_PHOTOS[player.id].license})` : 'Illustrative artwork'} · {owned.length ? `You own ${owned.length} cop${owned.length > 1 ? 'ies' : 'y'}` : 'Not in your vault yet'}</p>
+
+      <RealPhotoButton
+        className="mt-3"
+        label={`Add real photo (${parallelName(set.id, preview, player.id)})`}
+        hasPhoto={!!userPhoto}
+        onPick={(f) => realImages.setCard(templateId, preview, f)}
+        onRemove={() => realImages.setCard(templateId, preview, null)}
+      />
 
       <SectionTitle title="Parallels" icon={Layers} />
       <div className="panel divide-y divide-white/[0.05]">

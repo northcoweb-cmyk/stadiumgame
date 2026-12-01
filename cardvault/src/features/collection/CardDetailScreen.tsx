@@ -1,3 +1,6 @@
+import { RealPhotoButton } from '@/components/common/RealPhotoButton';
+import { realImages, useImages } from '@/store/imageStore';
+import { cardKey } from '@/services/realImages';
 import { LeagueLogo, TeamLogo } from '@/components/common/Logo';
 import { Coins, Gem, Handshake, Heart, History, Info, LayoutGrid, ShieldCheck, Star, Tag, TrendingUp } from 'lucide-react';
 import { useState } from 'react';
@@ -33,6 +36,7 @@ export function CardDetailScreen({ uid }: { uid: string }) {
   const confirmSells = useGame((s) => s.settings.confirmSells);
   const now = useNow(30_000);
   const askConfirm = useUi((s) => s.askConfirm);
+  const userPhoto = useImages((s) => (card ? s.images[cardKey(card.templateId, card.parallel)] : undefined));
   const [listOpen, setListOpen] = useState(false);
   const [gradeOpen, setGradeOpen] = useState(false);
 
@@ -88,7 +92,9 @@ export function CardDetailScreen({ uid }: { uid: string }) {
       </div>
       <p className="mb-3 flex items-center justify-center gap-1.5 px-4 text-center text-[11px] leading-snug text-ink-400">
         <Info size={12} className="shrink-0" />
-        {PLAYER_PHOTOS[player.id] ? (
+        {userPhoto ? (
+          <span>Your photo of this card. Drag to tilt.</span>
+        ) : PLAYER_PHOTOS[player.id] ? (
           <span>
             Illustrative card design. Photo: {PLAYER_PHOTOS[player.id].author.slice(0, 40)} ·{' '}
             <a className="underline" href={PLAYER_PHOTOS[player.id].source} target="_blank" rel="noreferrer noopener">{PLAYER_PHOTOS[player.id].license}</a>, Wikimedia Commons
@@ -97,6 +103,14 @@ export function CardDetailScreen({ uid }: { uid: string }) {
           <span>Illustrative artwork — not a photo of a physical card. Drag to tilt.</span>
         )}
       </p>
+
+      <RealPhotoButton
+        className="mb-4"
+        label="Add real card photo"
+        hasPhoto={!!userPhoto}
+        onPick={(f) => realImages.setCard(card.templateId, card.parallel, f)}
+        onRemove={() => realImages.setCard(card.templateId, card.parallel, null)}
+      />
 
       <div className="flex flex-wrap justify-center gap-1.5">
         <span className="badge" style={{ background: `${RARITY_META[par.rarity].color}22`, color: RARITY_META[par.rarity].color }}>{RARITY_META[par.rarity].label}</span>

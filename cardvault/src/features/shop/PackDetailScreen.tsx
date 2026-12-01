@@ -1,3 +1,6 @@
+import { RealPhotoButton } from '@/components/common/RealPhotoButton';
+import { realImages, useImages } from '@/store/imageStore';
+import { packKey } from '@/services/realImages';
 import { motion } from 'framer-motion';
 import { Info, Lock, Package, ShoppingBag, Sparkles, Zap } from 'lucide-react';
 import { useState } from 'react';
@@ -32,6 +35,7 @@ export function PackDetailScreen({ packId }: { packId: string }) {
   const balance = useGame((s) => s.balance);
   const [qty, setQty] = useState(1);
   const startOpening = useUi((s) => s.startOpening);
+  const userPackPhoto = useImages((s) => s.images[packKey(packId)]);
 
   if (!pack) {
     return (
@@ -67,6 +71,13 @@ export function PackDetailScreen({ packId }: { packId: string }) {
         </motion.div>
       </div>
 
+      <RealPhotoButton
+        className="mb-3"
+        label="Add real pack photo"
+        hasPhoto={!!userPackPhoto}
+        onPick={(f) => realImages.setPack(pack.id, f)}
+        onRemove={() => realImages.setPack(pack.id, null)}
+      />
       <div className="panel-raised p-4">
         <p className="text-[14px] leading-relaxed text-ink-200">{pack.description}</p>
         <div className="divider my-3" />
