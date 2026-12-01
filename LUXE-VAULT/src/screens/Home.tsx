@@ -1,4 +1,5 @@
-import { ArrowRight, CalendarCheck, ChevronRight, Coins, Package, Sparkles } from 'lucide-react';
+import { ArrowRight, CalendarCheck, ChevronRight, Coins, Package, Share, Sparkles, X } from 'lucide-react';
+import { useState } from 'react';
 import { BOXES, ECONOMY, WATCH_BY_ID } from '../data/catalog';
 import { TopBar } from '../components/TopBar';
 import { WatchImage } from '../components/WatchImage';
@@ -69,6 +70,8 @@ export function Home() {
           </div>
         </button>
       </div>
+
+      <InstallHint />
 
       {(allowanceReady || stipendAvailable(s)) && (
         <div className="card row" style={{ marginTop: 14 }}>
@@ -275,6 +278,43 @@ export function Home() {
         </section>
       )}
     </>
+  );
+}
+
+/** Shown in iOS Safari (not when already installed) to explain Add to Home Screen. */
+function InstallHint() {
+  const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const standalone =
+    (navigator as Navigator & { standalone?: boolean }).standalone === true || window.matchMedia('(display-mode: standalone)').matches;
+  const [hidden, setHidden] = useState(() => {
+    try {
+      return localStorage.getItem('luxe-vault-install-hint') === 'hidden';
+    } catch {
+      return false;
+    }
+  });
+  if (!isIOS || standalone || hidden) return null;
+  return (
+    <div className="card row" style={{ marginTop: 14 }}>
+      <Share size={20} className="gold" />
+      <div className="grow small muted">
+        Install Luxe Vault: tap <b>Share</b>, then <b>Add to Home Screen</b> for full-screen, offline play.
+      </div>
+      <button
+        className="icon-btn"
+        aria-label="Dismiss"
+        onClick={() => {
+          setHidden(true);
+          try {
+            localStorage.setItem('luxe-vault-install-hint', 'hidden');
+          } catch {
+            /* ignore */
+          }
+        }}
+      >
+        <X size={18} />
+      </button>
+    </div>
   );
 }
 

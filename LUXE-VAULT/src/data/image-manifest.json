@@ -11,69 +11,114 @@
  "images": [
   {
    "watchId": "casio-f91w",
-   "file": null,
+   "file": "watches/casio/casio-f91w.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_watch_(2023)_(front_closeup_-_time)_(minor_retouch).jpg",
+   "sourceTitle": "File:Casio F-91W watch (2023) (front closeup - time) (minor retouch).jpg",
+   "author": "Multicherry",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
-   "watchId": "casio-dw5600",
-   "file": null,
+   "watchId": "casio-gwm5610",
+   "file": "watches/casio/casio-gwm5610.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:CASIO_G-Shock_GW-M5610U.jpg",
+   "sourceTitle": "File:CASIO G-Shock GW-M5610U.jpg",
+   "author": "Md. Rifat Hasan Jihan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
+  },
+  {
+   "watchId": "orient-bambino",
+   "file": "watches/orient/orient-bambino.webp",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orient_Watch_-_Bambino_(ER24005W)_(29121883374).jpg",
+   "sourceTitle": "File:Orient Watch - Bambino (ER24005W) (29121883374).jpg",
+   "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
+  },
+  {
+   "watchId": "citizen-ny0040",
+   "file": "watches/citizen/citizen-ny0040.webp",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citizen_Promaster_Automatic_NY0040-09EE_Diver_200_m.jpg",
+   "sourceTitle": "File:Citizen Promaster Automatic NY0040-09EE Diver 200 m.jpg",
+   "author": "Pittigrilli",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
+  },
+  {
+   "watchId": "seiko-sbdx001",
+   "file": "watches/seiko/seiko-sbdx001.webp",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seiko_SBDX001_Marinemaster.jpg",
+   "sourceTitle": "File:Seiko SBDX001 Marinemaster.jpg",
+   "author": "Francis Flinch",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "seiko-snk809",
-   "file": null,
+   "file": "watches/seiko/seiko-snk809.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seiko_SNK809.jpg",
+   "sourceTitle": "File:Seiko SNK809.jpg",
+   "author": "Soulreaper",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "seiko-skx007",
-   "file": null,
+   "file": "watches/seiko/seiko-skx007.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seiko_SKX007.jpg",
+   "sourceTitle": "File:Seiko SKX007.jpg",
+   "author": "Ashley Pomeroy",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "File documents an SKX007; shown on the rubber strap, i.e. SKX007K1."
   },
   {
    "watchId": "tissot-prx",
-   "file": null,
+   "file": "watches/tissot/tissot-prx.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tissot_PRX_35mm.jpg",
+   "sourceTitle": "File:Tissot PRX 35mm.jpg",
+   "author": "Soulreaper",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "File documents a 35 mm PRX; the black Powermatic 80 dial identifies T137.207.11.051.00."
   },
   {
    "watchId": "hamilton-khaki-field",
-   "file": null,
+   "file": "watches/hamilton/hamilton-khaki-field.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamilton_Khaki_Field_Mechanical_39.jpg",
+   "sourceTitle": "File:Hamilton Khaki Field Mechanical 39.jpg",
+   "author": "Giordano Tonelli",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "File documents a Khaki Field Mechanical 38; on the steel bracelet this is H69439131."
   },
   {
    "watchId": "rolex-submariner-14060m",
@@ -88,15 +133,17 @@
    "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
-   "watchId": "rolex-submariner-116610ln",
-   "file": null,
+   "watchId": "rolex-submariner-16613",
+   "file": "watches/rolex/rolex-submariner-16613.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolex_Oyster_Perpetual_Date_Submariner_Watch.JPG",
+   "sourceTitle": "File:Rolex Oyster Perpetual Date Submariner Watch.JPG",
+   "author": "User:Eternalsleeper",
+   "license": "Public domain",
    "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "Owner photo documenting a Submariner Date; the steel-and-gold case with blue dial and bezel identifies ref. 16613 (same uploader also documents a 16613)."
   },
   {
    "watchId": "rolex-daytona-16523",
@@ -398,17 +445,6 @@
    "photoShows": "5980R in 18k rose gold"
   },
   {
-   "watchId": "patek-nautilus-5740g",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
-  },
-  {
    "watchId": "patek-aquanaut-5167a",
    "file": null,
    "source": "Wikimedia Commons",
@@ -421,17 +457,6 @@
   },
   {
    "watchId": "patek-aquanaut-5164a",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
-  },
-  {
-   "watchId": "patek-aquanaut-5650g",
    "file": null,
    "source": "Wikimedia Commons",
    "sourceUrl": null,
@@ -537,17 +562,6 @@
    "notes": "File documents a Royal Oak Offshore chronograph; reference 26170ST identified visually (42 mm steel case, date at 4:30, Arabic-numeral Méga Tapisserie dial)."
   },
   {
-   "watchId": "ap-offshore-diver",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
-  },
-  {
    "watchId": "ap-royal-oak-qp",
    "file": "watches/audemars-piguet/ap-royal-oak-qp.webp",
    "source": "Wikimedia Commons",
@@ -575,14 +589,16 @@
   },
   {
    "watchId": "omega-seamaster-300m",
-   "file": null,
+   "file": "watches/omega/omega-seamaster-300m.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omega_Seamaster_Professional_Chronometer.jpg",
+   "sourceTitle": "File:Omega Seamaster Professional Chronometer.jpg",
+   "author": "Unknown (see source page)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "File documents a Seamaster Professional 300M Chronometer; the blue wave dial and bezel identify ref. 2531.80.00."
   },
   {
    "watchId": "omega-aqua-terra",
@@ -791,26 +807,16 @@
    "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
-   "watchId": "tudor-bb58-gold",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
-  },
-  {
    "watchId": "breitling-navitimer-806",
-   "file": null,
+   "file": "watches/breitling/breitling-navitimer-806.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breitling_Navitimer_806_E_last_version.jpg",
+   "sourceTitle": "File:Breitling Navitimer 806 E last version.jpg",
+   "author": "PAPPL",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "breitling-chronomat-b13050",
@@ -838,17 +844,6 @@
    "notes": "File documents the limited Big Pilot Antoine de Saint Exupéry edition; reference IW500422 per that edition."
   },
   {
-   "watchId": "iwc-portugieser-chrono",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
-  },
-  {
    "watchId": "vacheron-patrimony-33091",
    "file": "watches/vacheron-constantin/vacheron-patrimony-33091.webp",
    "source": "Wikimedia Commons",
@@ -859,17 +854,6 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "verification": "verified-reference",
    "modifications": "Cropped to square and resized/compressed to WebP for the game."
-  },
-  {
-   "watchId": "vacheron-overseas",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
   },
   {
    "watchId": "gs-sbga011",
@@ -897,14 +881,16 @@
   },
   {
    "watchId": "tag-aquaracer-caf2110",
-   "file": null,
+   "file": "watches/tag-heuer/tag-aquaracer-caf2110.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:TAG_Heuer_Aquaracer_Chronograph_(cropped).jpg",
+   "sourceTitle": "File:TAG Heuer Aquaracer Chronograph (cropped).jpg",
+   "author": "Juho Eskelä",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "File caption gives CAF2110.BA0809; the blue dial and bezel shown correspond to the blue variant CAF2112.BA0809, which is the reference used here."
   },
   {
    "watchId": "tag-carrera-cv2010",
@@ -920,26 +906,16 @@
    "photoShows": "a close-up of the dial"
   },
   {
-   "watchId": "tag-monaco",
-   "file": null,
-   "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
-  },
-  {
    "watchId": "panerai-pam111",
-   "file": null,
+   "file": "watches/panerai/panerai-pam111.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:LUMINOR_(30075754506).jpg",
+   "sourceTitle": "File:LUMINOR (30075754506).jpg",
+   "author": "Daniel Zimmermann from Bayern, Deutschland (Germany)",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "hublot-big-bang",
@@ -954,47 +930,52 @@
   },
   {
    "watchId": "zenith-el-primero-a384",
-   "file": null,
+   "file": "watches/zenith/zenith-el-primero-a384.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zenith_El_Primero_A_384.jpg",
+   "sourceTitle": "File:Zenith El Primero A 384.jpg",
+   "author": "EMore98",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "zenith-el-primero-36000",
-   "file": null,
+   "file": "watches/zenith/zenith-el-primero-36000.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zenith_El_Primero_36000.jpg",
+   "sourceTitle": "File:Zenith El Primero 36000.jpg",
+   "author": "Enerexex",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "jlc-reverso-day-date",
-   "file": null,
+   "file": "watches/jaeger-lecoultre/jlc-reverso-day-date.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaeger-LeCoultre_Reverso_Day-Date_ref._270.8.36_risalente_a_met%C3%A0_anni_Duemila.webp",
+   "sourceTitle": "File:Jaeger-LeCoultre Reverso Day-Date ref. 270.8.36 risalente a metà anni Duemila.webp",
+   "author": "EMore98",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-reference",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game."
   },
   {
    "watchId": "jlc-reverso-tribute",
-   "file": null,
+   "file": "watches/jaeger-lecoultre/jlc-reverso-tribute.webp",
    "source": "Wikimedia Commons",
-   "sourceUrl": null,
-   "author": null,
-   "license": null,
-   "licenseUrl": null,
-   "verification": "missing",
-   "notes": "No freely licensed photograph of this reference could be verified."
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:JLC_Reverso_Tribute_Monoface.jpg",
+   "sourceTitle": "File:JLC Reverso Tribute Monoface.jpg",
+   "author": "Provo rossi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "verification": "verified-model",
+   "modifications": "Cropped to square and resized/compressed to WebP for the game.",
+   "notes": "File documents a Reverso Tribute Monoface; the blue-dial reference Q3978480 was identified visually."
   }
  ]
 }

@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { Award, CircleAlert, CircleCheck, Info } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { onNotice, type Notice } from '../lib/store';
+import { onClearNotices, onNotice, type Notice } from '../lib/store';
 import { haptic } from '../lib/haptics';
 
 export function Toasts() {
@@ -12,8 +12,10 @@ export function Toasts() {
       haptic(n.tone === 'bad' ? 'error' : n.tone === 'gold' ? 'success' : 'tap');
       setTimeout(() => setItems((cur) => cur.filter((x) => x.id !== n.id)), n.tone === 'gold' ? 3800 : 2800);
     });
+    const offClear = onClearNotices(() => setItems([]));
     return () => {
       off();
+      offClear();
     };
   }, []);
   return (

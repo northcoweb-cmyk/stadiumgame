@@ -439,20 +439,23 @@
    "drops": [
     {
      "rarity": "common",
-     "chance": 97.8,
+     "chance": 98.4,
      "watches": [
       "casio-f91w",
-      "casio-dw5600",
+      "casio-gwm5610",
       "seiko-snk809",
+      "orient-bambino",
+      "citizen-ny0040",
       "seiko-skx007"
      ]
     },
     {
      "rarity": "uncommon",
-     "chance": 2.1,
+     "chance": 1.5,
      "watches": [
       "cartier-tank-francaise-chrono",
       "breitling-chronomat-b13050",
+      "omega-seamaster-300m",
       "cartier-tank-solo-xl",
       "cartier-panthere",
       "gs-sbgw005",
@@ -468,8 +471,10 @@
       "vacheron-patrimony-33091",
       "rolex-datejust-116334",
       "rolex-explorer-ii-16570",
+      "zenith-el-primero-36000",
       "rolex-datejust-126234",
       "rolex-sea-dweller-16600",
+      "rolex-submariner-16613",
       "rolex-milgauss-116400gv"
      ]
     }
@@ -489,9 +494,12 @@
    "drops": [
     {
      "rarity": "common",
-     "chance": 91.2,
+     "chance": 88.7,
      "watches": [
+      "casio-gwm5610",
       "seiko-snk809",
+      "orient-bambino",
+      "citizen-ny0040",
       "seiko-skx007",
       "hamilton-khaki-field",
       "tissot-prx"
@@ -499,10 +507,11 @@
     },
     {
      "rarity": "uncommon",
-     "chance": 8.5,
+     "chance": 11.0,
      "watches": [
       "cartier-tank-francaise-chrono",
       "breitling-chronomat-b13050",
+      "omega-seamaster-300m",
       "cartier-tank-solo-xl",
       "cartier-panthere",
       "gs-sbgw005",
@@ -521,8 +530,10 @@
       "vacheron-patrimony-33091",
       "rolex-datejust-116334",
       "rolex-explorer-ii-16570",
+      "zenith-el-primero-36000",
       "rolex-datejust-126234",
       "rolex-sea-dweller-16600",
+      "rolex-submariner-16613",
       "rolex-milgauss-116400gv"
      ]
     }
@@ -546,6 +557,7 @@
      "watches": [
       "hamilton-khaki-field",
       "tissot-prx",
+      "seiko-sbdx001",
       "tag-aquaracer-caf2110",
       "tag-carrera-cv2010"
      ]
@@ -556,6 +568,7 @@
      "watches": [
       "cartier-tank-francaise-chrono",
       "breitling-chronomat-b13050",
+      "omega-seamaster-300m",
       "cartier-tank-solo-xl",
       "cartier-panthere",
       "gs-sbgw005",
@@ -571,10 +584,11 @@
       "vacheron-patrimony-33091",
       "rolex-datejust-116334",
       "rolex-explorer-ii-16570",
+      "zenith-el-primero-36000",
       "rolex-datejust-126234",
       "rolex-sea-dweller-16600",
+      "rolex-submariner-16613",
       "rolex-milgauss-116400gv",
-      "rolex-submariner-116610ln",
       "zenith-el-primero-a384"
      ]
     },
@@ -607,6 +621,7 @@
      "watches": [
       "cartier-tank-francaise-chrono",
       "breitling-chronomat-b13050",
+      "omega-seamaster-300m",
       "cartier-tank-solo-xl",
       "cartier-panthere",
       "gs-sbgw005",
@@ -616,11 +631,8 @@
       "cartier-tank-americaine",
       "tudor-bb-chrono",
       "omega-speedmaster-3570",
-      "omega-seamaster-300m",
       "gs-sbga011",
       "panerai-pam111",
-      "zenith-el-primero-36000",
-      "tag-monaco",
       "omega-planet-ocean-03",
       "cartier-tank-louis",
       "jlc-reverso-day-date",
@@ -632,7 +644,6 @@
       "rolex-explorer-14270",
       "cartier-santos",
       "rolex-explorer-114270",
-      "iwc-portugieser-chrono",
       "hublot-big-bang",
       "rolex-datejust-126200"
      ]
@@ -645,10 +656,11 @@
       "vacheron-patrimony-33091",
       "rolex-datejust-116334",
       "rolex-explorer-ii-16570",
+      "zenith-el-primero-36000",
       "rolex-datejust-126234",
       "rolex-sea-dweller-16600",
+      "rolex-submariner-16613",
       "rolex-milgauss-116400gv",
-      "rolex-submariner-116610ln",
       "zenith-el-primero-a384",
       "rolex-gmt-116710ln",
       "iwc-big-pilot-saint-exupery",
@@ -663,9 +675,7 @@
       "rolex-sky-dweller-326934",
       "rolex-gmt-1675",
       "rolex-explorer-ii-1655",
-      "ap-offshore-diver",
       "ap-offshore",
-      "vacheron-overseas",
       "rolex-daytona-16528",
       "ap-royal-oak-chrono-25860",
       "patek-calatrava-6006g"
@@ -698,8 +708,6 @@
      "rarity": "uncommon",
      "chance": 28.0,
      "watches": [
-      "zenith-el-primero-36000",
-      "tag-monaco",
       "omega-planet-ocean-03",
       "cartier-tank-louis",
       "jlc-reverso-day-date",
@@ -711,7 +719,6 @@
       "rolex-explorer-14270",
       "cartier-santos",
       "rolex-explorer-114270",
-      "iwc-portugieser-chrono",
       "hublot-big-bang",
       "rolex-datejust-126200"
      ]
@@ -724,10 +731,11 @@
       "vacheron-patrimony-33091",
       "rolex-datejust-116334",
       "rolex-explorer-ii-16570",
+      "zenith-el-primero-36000",
       "rolex-datejust-126234",
       "rolex-sea-dweller-16600",
+      "rolex-submariner-16613",
       "rolex-milgauss-116400gv",
-      "rolex-submariner-116610ln",
       "zenith-el-primero-a384",
       "rolex-gmt-116710ln",
       "iwc-big-pilot-saint-exupery",
@@ -737,7 +745,6 @@
       "rolex-gmt-116710blnr",
       "patek-calatrava-3919g",
       "rolex-yacht-master-ii-116680",
-      "tudor-bb58-gold",
       "rolex-daytona-16523"
      ]
     },
@@ -749,9 +756,7 @@
       "rolex-sky-dweller-326934",
       "rolex-gmt-1675",
       "rolex-explorer-ii-1655",
-      "ap-offshore-diver",
       "ap-offshore",
-      "vacheron-overseas",
       "rolex-daytona-16528",
       "ap-royal-oak-chrono-25860",
       "patek-calatrava-6006g",
@@ -792,10 +797,11 @@
       "vacheron-patrimony-33091",
       "rolex-datejust-116334",
       "rolex-explorer-ii-16570",
+      "zenith-el-primero-36000",
       "rolex-datejust-126234",
       "rolex-sea-dweller-16600",
+      "rolex-submariner-16613",
       "rolex-milgauss-116400gv",
-      "rolex-submariner-116610ln",
       "zenith-el-primero-a384",
       "rolex-gmt-116710ln",
       "iwc-big-pilot-saint-exupery",
@@ -805,7 +811,6 @@
       "rolex-gmt-116710blnr",
       "patek-calatrava-3919g",
       "rolex-yacht-master-ii-116680",
-      "tudor-bb58-gold",
       "rolex-daytona-16523"
      ]
     },
@@ -817,9 +822,7 @@
       "rolex-sky-dweller-326934",
       "rolex-gmt-1675",
       "rolex-explorer-ii-1655",
-      "ap-offshore-diver",
       "ap-offshore",
-      "vacheron-overseas",
       "rolex-daytona-16528",
       "ap-royal-oak-chrono-25860",
       "patek-calatrava-6006g",
@@ -840,7 +843,6 @@
       "patek-nautilus-5980",
       "patek-nautilus-5711",
       "patek-nautilus-5811",
-      "rm-030",
       "rm-035",
       "rm-011"
      ]
@@ -849,8 +851,7 @@
      "rarity": "grail",
      "chance": 0.4,
      "watches": [
-      "patek-nautilus-5740g",
-      "patek-aquanaut-5650g",
+      "rm-030",
       "rm-055"
      ]
     }
@@ -876,9 +877,7 @@
       "rolex-sky-dweller-326934",
       "rolex-gmt-1675",
       "rolex-explorer-ii-1655",
-      "ap-offshore-diver",
       "ap-offshore",
-      "vacheron-overseas",
       "rolex-daytona-16528",
       "ap-royal-oak-chrono-25860",
       "patek-calatrava-6006g",
@@ -899,7 +898,6 @@
       "patek-nautilus-5980",
       "patek-nautilus-5711",
       "patek-nautilus-5811",
-      "rm-030",
       "rm-035",
       "rm-011"
      ]
@@ -908,8 +906,7 @@
      "rarity": "grail",
      "chance": 4.0,
      "watches": [
-      "patek-nautilus-5740g",
-      "patek-aquanaut-5650g",
+      "rm-030",
       "rm-055"
      ]
     }
@@ -932,9 +929,7 @@
      "chance": 8.0,
      "watches": [
       "rolex-explorer-ii-1655",
-      "ap-offshore-diver",
       "ap-offshore",
-      "vacheron-overseas",
       "rolex-daytona-16528",
       "ap-royal-oak-chrono-25860",
       "patek-calatrava-6006g",
@@ -955,7 +950,6 @@
       "patek-nautilus-5980",
       "patek-nautilus-5711",
       "patek-nautilus-5811",
-      "rm-030",
       "rm-035",
       "rm-011"
      ]
@@ -964,8 +958,7 @@
      "rarity": "grail",
      "chance": 22.0,
      "watches": [
-      "patek-nautilus-5740g",
-      "patek-aquanaut-5650g",
+      "rm-030",
       "rm-055"
      ]
     }

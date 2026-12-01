@@ -87,7 +87,9 @@ LUXE-VAULT/
 │  ├─ commons_fetch.py        downloads the selected photos
 │  ├─ process_images.py       crops/compresses photos to WebP and writes the manifest
 │  ├─ make_icons.py           generates app icons and launch images
+│  ├─ tune_boxes.py           optional helper to rebalance box odds (prints EV)
 │  └─ e2e-smoke.mjs           Playwright smoke test at iPhone 15 size
+├─ dist/                      prebuilt production app (upload this folder to any HTTPS host)
 └─ tests/                     Vitest suites
 ```
 
@@ -99,6 +101,10 @@ Everything is in `src/data/economy.json`:
 - `instantSellRate`: dealer buy-back rate (default 90 % of the simulated price).
 - `market`: tick length, volatility per rarity, mean reversion, NPC listing count, sale probability model.
 - `ranks`, `achievements`, `dailyChallenges`, `showroom`, `dailyAllowance`, `stipend`.
+
+## Why some boxes contain inexpensive watches
+
+The cheapest luxury watches cost thousands of dollars, but the Starter box costs $250. A box that always paid out a $3,000 watch would make the economy meaningless. So, as in case-opening games, the low tiers are filled with real, affordable "entry" pieces (Casio, Seiko, Orient, Citizen, Tissot, Hamilton…), and each box has a small chance at a genuine luxury reference. Every box's expected value sits a little below its price; see the odds sheet in the game.
 
 ## Prices
 
@@ -113,6 +119,23 @@ Each watch carries three separate numbers:
 Reference values are approximate estimates from publicly reported pre-owned prices. They are not appraisals and not live.
 
 ## Photographs
+
+**Status: 67 of 80 catalog references have a bundled, verified photograph** (50 reference-verified, 17 model-verified). The 13 without one show a labelled placeholder:
+
+- Rolex Sky-Dweller (326934)
+- Patek Philippe Nautilus (5711/1A-010)
+- Patek Philippe Nautilus (5811/1G-001)
+- Patek Philippe Aquanaut (5167A-001)
+- Patek Philippe Aquanaut Travel Time (5164A-001)
+- Audemars Piguet Royal Oak Selfwinding (15500ST)
+- Audemars Piguet Royal Oak Selfwinding (15510ST)
+- Omega Seamaster Aqua Terra (231.10.42.21.03.003)
+- Cartier Ballon Bleu de Cartier (WSBB0025)
+- Richard Mille RM 011 Felipe Massa (RM 011)
+- Richard Mille RM 035 Rafael Nadal (RM 035)
+- Richard Mille RM 055 Bubba Watson (RM 055)
+- Hublot Big Bang (301.SX.1170.RX)
+
 
 - All bundled photographs come from **Wikimedia Commons** under free licences (CC0, public domain, CC BY, CC BY-SA). Each one's author, licence and source page are recorded in `src/data/image-manifest.json` and shown in the game (watch page and **Vault → Profile → Photo credits**).
 - Photos were resized and cropped to square WebP for the game. For CC BY-SA images, these adaptations are shared under the same licence.

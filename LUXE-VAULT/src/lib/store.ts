@@ -31,9 +31,16 @@ export function notify(title: string, body?: string, tone: Notice['tone'] = 'inf
   else noticeListeners.forEach((l) => l(n));
 }
 /** Hold notifications (e.g. achievements) so they don't spoil a box reveal; release later. */
+const clearListeners = new Set<() => void>();
+export function onClearNotices(fn: () => void) {
+  clearListeners.add(fn);
+  return () => clearListeners.delete(fn);
+}
 export function holdNotices(on: boolean) {
   if (on) {
     held = held ?? [];
+    // Hide toasts that are still on screen so they never cover the opening scene's controls.
+    clearListeners.forEach((l) => l());
     return;
   }
   const q = held ?? [];
