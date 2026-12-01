@@ -27,11 +27,11 @@ const ok = (c, m) => { if (!c) { errors.push("ASSERT: " + m); console.log("✗",
 
   // search autocomplete
   await p.goto(base + "#/search");
-  await p.fill('[data-testid="search-input"]', "capit");
+  await p.fill('[data-testid="search-input"]:visible', "capit");
   await p.waitForSelector('[data-testid="search-suggestions"]');
   ok((await p.locator('[data-testid="search-suggestions"] [role="option"]').count()) > 0, "autocomplete suggestions");
   await shot("02-search");
-  await p.fill('[data-testid="search-input"]', "zzzzqq");
+  await p.fill('[data-testid="search-input"]:visible', "zzzzqq");
   ok(await p.getByText("No matches").isVisible(), "search empty state");
 
   // explore + filters

@@ -2,7 +2,7 @@ import * as React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Box, Eye, Receipt, ShieldCheck } from "lucide-react";
-import { CATEGORIES, EventRec, SPORTS, VENUES, getVenue, upcoming, venueEvents, fmtDate, fmtTime, priceRange } from "@/services/catalog";
+import { CATEGORIES, EventRec, SPORTS, VENUES, getImage, getVenue, upcoming, venueEvents, fmtDate, fmtTime, priceRange } from "@/services/catalog";
 import { money } from "@/services/pricing";
 import { useStore } from "@/services/store";
 import { EventCard, EventRow } from "@/components/site/EventCard";
@@ -40,7 +40,7 @@ export function Rail({ title, kicker, events, to, empty }: { title: string; kick
 export default function Home() {
   const { state } = useStore();
   const live = upcoming();
-  const featured = live.find((e) => e.featured && e.verification.status === "official") ?? live[0];
+  const featured = live.find((e) => e.featured && e.verification.status === "official" && getImage(e.image)) ?? live.find((e) => e.featured) ?? live[0];
   const fv = featured ? getVenue(featured.venueId)! : null;
   const trending = live.filter((e) => e.trending).slice(0, 8);
   const concerts = live.filter((e) => e.category === "concert").slice(0, 8);

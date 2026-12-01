@@ -46,12 +46,13 @@ export default function SeatsPage() {
   // release un-carted holds when leaving the page
   const cartRef = React.useRef(state.cart);
   cartRef.current = state.cart;
+  const committed = React.useRef<number[]>([]);
   React.useEffect(() => {
     return () => {
       if (!e) return;
       const line = cartRef.current.find((c) => c.eventId === e.id);
       const mine = statusFor(e.id, holder).mine;
-      const extra = mine.filter((i) => !line?.seats.includes(i));
+      const extra = mine.filter((i) => !line?.seats.includes(i) && !committed.current.includes(i));
       if (extra.length) releaseSeat(e.id, extra);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -84,6 +85,7 @@ export default function SeatsPage() {
   };
   const addToCart = () => {
     if (!selected.length) return;
+    committed.current = selected.slice();
     setCartLine(e.id, selected);
     notify(`${selected.length} ${selected.length === 1 ? "ticket" : "tickets"} added to cart`, "good");
     nav("/cart");

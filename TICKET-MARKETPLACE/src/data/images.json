@@ -53,5 +53,16 @@
     "credit": "Nick Cannon David Shankbone 2010 NYC",
     "dateTaken": "Taken on 5 August 2010",
     "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "venue-metlife-stadium": {
+    "src": "images/venue-metlife-stadium.jpg",
+    "title": "New York Giants vs Detroit Lions - 20 nov. 2022 - MetLife Stadium - file 03",
+    "author": "Elbert Hampton",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_Giants_vs_Detroit_Lions_-_20_nov._2022_-_MetLife_Stadium_-_file_03.jpg",
+    "credit": "Own work",
+    "dateTaken": "2022-11-20 14:08:15",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
   }
 }
