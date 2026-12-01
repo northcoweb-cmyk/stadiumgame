@@ -64,5 +64,27 @@
     "credit": "Own work",
     "dateTaken": "2022-11-20 14:08:15",
     "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "venue-capital-one-arena-concert": {
+    "src": "images/venue-capital-one-arena-concert.jpg",
+    "title": "Muse Concert - Verizon Center - February 1, 2016",
+    "author": "Mrs. Gemstone",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muse_Concert_-_Verizon_Center_-_February_1,_2016.jpg",
+    "credit": "https://www.flickr.com/photos/21893264@N00/25066694072/",
+    "dateTaken": "2016-02-01 19:30:12",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "venue-northwest-stadium": {
+    "src": "images/venue-northwest-stadium.jpg",
+    "title": "FedExField 2020",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FedExField_2020.jpg",
+    "credit": "https://www.flickr.com/photos/joeglo/50350509958/",
+    "dateTaken": "2020-09-13 10:04:42",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
   }
 }
