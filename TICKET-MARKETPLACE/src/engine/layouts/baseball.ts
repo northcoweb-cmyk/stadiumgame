@@ -182,5 +182,5 @@ export function buildBaseball(G: GB, seats: SeatT[], sections: SectionT[], cfg: 
   of(cfg.rightField, 0.27 * PI, 0.43 * PI, "Right Field");
   of(cfg.leftField, 0.57 * PI, 0.73 * PI, "Left Field");
 
-  return { look: [0, 26, 0], R: 150, yaw: 0, pitch: 0.78, T: [0, 40, 0], tiers: BASEBALL_TIERS, focus: "the infield" };
+  return { look: [0, 26, 0], R: 108, yaw: 0, pitch: 0.82, T: [0, 50, 0], tiers: BASEBALL_TIERS, focus: "the infield" };
 }

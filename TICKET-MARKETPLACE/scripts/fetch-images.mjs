@@ -53,6 +53,7 @@ for (let i = 0; i < titles.length; i += 20) {
 fs.mkdirSync("public/images", { recursive: true });
 fs.mkdirSync("scripts/.cache", { recursive: true });
 for (const [key, title] of Object.entries(MANIFEST)) {
+  if (out[key] && fs.existsSync(`public/images/${key}.jpg`)) continue;
   const p = meta[title];
   const ii = p?.imageinfo?.[0];
   if (!ii) { console.error("MISSING", key, title); continue; }
@@ -62,10 +63,10 @@ for (const [key, title] of Object.entries(MANIFEST)) {
     if (fs.existsSync(tmp)) fs.unlinkSync(tmp);
     const src = ii.url.split("?")[0];
     for (let a = 0; a < 4 && !fs.existsSync(tmp); a++) {
-      try { execFileSync("curl", ["-sSf", "-A", "ticket-marketplace-build/1.0 (educational project)", "-o", tmp, src]); } catch { if (fs.existsSync(tmp)) fs.unlinkSync(tmp); await new Promise((r) => setTimeout(r, 25000 * (a + 1))); }
+      try { execFileSync("curl", ["-sSf", "-A", "ticket-marketplace-build/1.0 (educational project)", "-o", tmp, src]); } catch { if (fs.existsSync(tmp)) fs.unlinkSync(tmp); await new Promise((r) => setTimeout(r, 60000 * (a + 1))); }
     }
     if (!fs.existsSync(tmp)) { console.error("FAILED", key); continue; }
-    await new Promise((r) => setTimeout(r, 6000));
+    await new Promise((r) => setTimeout(r, 30000));
   }
   execFileSync("convert", [tmp, "-auto-orient", "-resize", "1400x1400>", "-strip", "-quality", "78", "-interlace", "Plane", `public/images/${key}.jpg`]);
   out[key] = {

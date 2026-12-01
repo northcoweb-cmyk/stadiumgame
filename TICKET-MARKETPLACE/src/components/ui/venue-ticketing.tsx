@@ -119,6 +119,9 @@ export function VenueTicketing({
   const bufRef = React.useRef({} as { [k: string]: Buf });
   const pvBufRef = React.useRef({} as { [k: string]: Buf });
   const interacted = React.useRef(false);
+  /** true while the user is dragging/pinching — renders a lighter level of detail */
+  const moving = React.useRef(false);
+  const lastFast = React.useRef(false);
 
   const say = React.useCallback((text: string, tone = "info") => setToast({ text, tone, id: Date.now() }), []);
   React.useEffect(() => {
@@ -252,7 +255,9 @@ export function VenueTicketing({
     }
     const hit = hitRef.current.h;
     const sel = selRef.current;
-    renderScene(ctx, W, H, c, v, buf, { col: CF, pal: P, paint: PT, status: stRef.current, sel, hoverSeat: hoverRef.current.seat, hoverSec: hoverRef.current.sec, mask: maskRef.current, hit, skip: -1, near: 0.5, gaFill: GF });
+    const fast = !!tween.current || moving.current;
+    lastFast.current = fast;
+    renderScene(ctx, W, H, c, v, buf, { col: CF, pal: P, paint: PT, status: stRef.current, sel, hoverSeat: hoverRef.current.seat, hoverSec: hoverRef.current.sec, mask: maskRef.current, hit, skip: -1, near: 0.5, gaFill: GF, lod: fast ? 7 : 3.4 });
 
     const avgSize = (0.72 * F) / cam.current.D;
     const project = (x: number, y: number, z: number) => {
@@ -268,6 +273,7 @@ export function VenueTicketing({
       ctx.font = "600 10px ui-sans-serif, system-ui, sans-serif";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
+      const placed: number[][] = [];
       v.sections.forEach((S, i) => {
         const p = project(S.lx, S.ly, S.lz);
         if (!p) return;
@@ -275,6 +281,9 @@ export function VenueTicketing({
         if (x < 0 || y < 0 || x > W || y > H) return;
         const on = hoverRef.current.sec === i;
         const w = ctx.measureText(S.id).width + 8;
+        // skip labels that would collide with one already drawn (keeps the overview legible)
+        if (!on && placed.some((r) => Math.abs(r[0] - x) < (r[1] + w) / 2 + 2 && Math.abs(r[2] - y) < 15)) return;
+        placed.push([x, w, y]);
         ctx.globalAlpha = on ? 1 : 0.82;
         ctx.fillStyle = on ? "#ffffff" : P.labelBg;
         ctx.beginPath();
@@ -373,6 +382,7 @@ export function VenueTicketing({
         dirty.current = true;
       }
       if (flashes.current.length) dirty.current = true;
+      if (lastFast.current && !tween.current && !moving.current) dirty.current = true;
       if (dirty.current) {
         dirty.current = false;
         draw(t);
@@ -424,7 +434,7 @@ export function VenueTicketing({
       flyTo({ T: [S.lx * 0.85, S.ly * 0.85, 0], yaw: Math.atan2(-S.ox, S.oy), pitch: 0.95, D: S.ga ? 30 : 22 });
       return;
     }
-    flyTo({ T: [S.lx * 0.94, S.ly * 0.94, S.lz * 0.5], yaw: Math.atan2(-S.ox, S.oy), pitch: 0.6, D: Math.max(14, (0.72 * F) / 10.5) });
+    flyTo({ T: [S.lx * 0.94, S.ly * 0.94, S.lz * 0.5], yaw: Math.atan2(-S.ox, S.oy), pitch: 0.52, D: Math.max(14, Math.min(30, (0.72 * F) / 10.5)) });
   };
 
   /* hold timer tick */
@@ -598,10 +608,12 @@ export function VenueTicketing({
       if (drag.current.lastPinch) zoomBy(drag.current.lastPinch / d, (a.x + b.x) / 2, (a.y + b.y) / 2);
       drag.current.lastPinch = d;
       panBy(dx / 2, dy / 2);
+      moving.current = true;
       drag.current.moved += 10;
       return;
     }
     if (drag.current.moved < 5) return;
+    moving.current = true;
     tween.current = null;
     interacted.current = true;
     if (drag.current.pan) panBy(dx, dy);
@@ -618,6 +630,10 @@ export function VenueTicketing({
     const p = local(e);
     const wasMulti = nPtr() > 1;
     delete ptrs.current[e.pointerId];
+    if (!nPtr()) {
+      moving.current = false;
+      dirty.current = true;
+    }
     if (wasMulti || drag.current.moved >= 6) return;
     const h = hitAt(p.x, p.y);
     if (h.seat >= 0) {
@@ -765,6 +781,10 @@ export function VenueTicketing({
             onPointerUp={onUp}
             onPointerCancel={(e) => {
               delete ptrs.current[e.pointerId];
+              if (!nPtr()) {
+                moving.current = false;
+                dirty.current = true;
+              }
             }}
             onPointerLeave={() => setHov(-1, -1, 0, 0)}
             onContextMenu={(e) => e.preventDefault()}

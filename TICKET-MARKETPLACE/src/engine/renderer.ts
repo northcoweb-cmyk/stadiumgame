@@ -85,6 +85,8 @@ export type RenderOpts = {
   near: number;
   /** GA zone fill per section index */
   gaFill?: (sec: number) => string;
+  /** seats smaller than this many px render as flat squares (raise while the camera moves) */
+  lod?: number;
 };
 
 export function renderScene(ctx: CanvasRenderingContext2D, W: number, H: number, cam: Cam, V: VenueModel, buf: Buf, o: RenderOpts) {
@@ -188,9 +190,10 @@ export function renderScene(ctx: CanvasRenderingContext2D, W: number, H: number,
       const z = buf.dep[p];
       if (z < o.near + 0.4) return;
       const size = (0.72 * F) / z;
-      if (k === 2 && size < 3.4) return;
+      const lod = o.lod ?? 3.4;
+      if (k === 2 && size < lod) return;
       const s = g.ps[p];
-      if (k === 1 && size < 3.4) {
+      if (k === 1 && size < lod) {
         const x = (buf.sx[s] + buf.sx[s + 1] + buf.sx[s + 2] + buf.sx[s + 3]) / 4;
         const y = (buf.sy[s] + buf.sy[s + 1] + buf.sy[s + 2] + buf.sy[s + 3]) / 4;
         if (x < -10 || y < -10 || x > W + 10 || y > H + 10) return;

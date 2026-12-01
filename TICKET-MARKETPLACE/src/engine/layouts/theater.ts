@@ -56,7 +56,7 @@ export function buildTheater(G: GB, seats: SeatT[], sections: SectionT[], cfg: T
   buildBowl(G, seats, sections, path, orch, (x, y, _u, row) => (centerish(x, y) && row < 12 ? 0 : 1), () => false);
   buildBowl(G, seats, sections, path, mezz, () => 2, () => false);
   buildBowl(G, seats, sections, path, balc, () => 3, () => false);
-  return { look: [-6, 0, 2.2], R: 34, yaw: 1.05, pitch: 0.62, T: [6, 0, 2], tiers: THEATER_TIERS, focus: "the stage" };
+  return { look: [-6, 0, 2.2], R: 28, yaw: Math.PI / 2, pitch: 0.62, T: [6, 0, 2], tiers: THEATER_TIERS, focus: "the stage" };
 }
 
 export type AmphiCfg = { pavilionRows: number; sections: number; lawnCapacity: number; ids?: string[] };

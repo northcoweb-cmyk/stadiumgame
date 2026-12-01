@@ -302,9 +302,9 @@ export function buildArena(G: GB, seats: SeatT[], sections: SectionT[], cfg: Are
 
   // video board
   if (cfg.centerHung !== false && !stageEnd && v !== "wrestling") {
-    const s = 3.6,
-      z0 = 15,
-      z1 = 19;
+    const s = 3.2,
+      z0 = 23,
+      z1 = 26.5;
     const g0 = G.count();
     const k = G.add(vface(-s, -s * 0.7, s, -s * 0.7, z0, z1), "screen");
     G.add(vface(s, -s * 0.7, s, s * 0.7, z0, z1), "screen:0.8");
