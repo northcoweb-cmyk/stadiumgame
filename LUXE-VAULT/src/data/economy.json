@@ -1,0 +1,975 @@
+{
+ "version": 1,
+ "startingBalance": 1000,
+ "instantSellRate": 0.9,
+ "rarities": {
+  "common": {
+   "label": "Common",
+   "color": "#a19b90",
+   "xp": 0
+  },
+  "uncommon": {
+   "label": "Uncommon",
+   "color": "#86b393",
+   "xp": 10
+  },
+  "rare": {
+   "label": "Rare",
+   "color": "#7ea4cc",
+   "xp": 30
+  },
+  "epic": {
+   "label": "Epic",
+   "color": "#a98ad0",
+   "xp": 90
+  },
+  "legendary": {
+   "label": "Legendary",
+   "color": "#d9ab55",
+   "xp": 300
+  },
+  "grail": {
+   "label": "Grail",
+   "color": "#d7646f",
+   "xp": 1000
+  }
+ },
+ "rarityBands": {
+  "common": [
+   0,
+   2500
+  ],
+  "uncommon": [
+   2500,
+   8000
+  ],
+  "rare": [
+   8000,
+   20000
+  ],
+  "epic": [
+   20000,
+   60000
+  ],
+  "legendary": [
+   60000,
+   200000
+  ],
+  "grail": [
+   200000,
+   100000000
+  ]
+ },
+ "market": {
+  "tickSeconds": 90,
+  "maxCatchUpTicks": 80,
+  "historyLength": 60,
+  "meanReversion": 0.04,
+  "sentimentStrength": 0.003,
+  "sentimentSpan": 24,
+  "minMultiplier": 0.7,
+  "maxMultiplier": 1.45,
+  "volatility": {
+   "common": 0.006,
+   "uncommon": 0.007,
+   "rare": 0.008,
+   "epic": 0.009,
+   "legendary": 0.011,
+   "grail": 0.013
+  },
+  "npcListingCount": 12,
+  "listingLifetimeTicks": 24,
+  "listingRarityWeights": {
+   "common": 16,
+   "uncommon": 30,
+   "rare": 24,
+   "epic": 16,
+   "legendary": 10,
+   "grail": 4
+  },
+  "maxPlayerListings": 8,
+  "baseSaleChance": 0.22,
+  "priceSensitivity": 9
+ },
+ "viewingCapHours": 12,
+ "dailyAllowance": {
+  "base": 250,
+  "perRank": 150
+ },
+ "stipend": {
+  "amount": 500,
+  "cooldownMinutes": 30
+ },
+ "dailyChallengeCount": 3,
+ "ranks": [
+  {
+   "name": "Beginner",
+   "xp": 0
+  },
+  {
+   "name": "Enthusiast",
+   "xp": 150
+  },
+  {
+   "name": "Collector",
+   "xp": 500
+  },
+  {
+   "name": "Serious Collector",
+   "xp": 1500
+  },
+  {
+   "name": "Watch Connoisseur",
+   "xp": 4000
+  },
+  {
+   "name": "Luxury Dealer",
+   "xp": 9000
+  },
+  {
+   "name": "High-End Collector",
+   "xp": 20000
+  },
+  {
+   "name": "Watch Mogul",
+   "xp": 45000
+  },
+  {
+   "name": "Elite Collector",
+   "xp": 90000
+  },
+  {
+   "name": "Ultimate Collector",
+   "xp": 180000
+  }
+ ],
+ "achievements": [
+  {
+   "id": "first-watch",
+   "title": "First Watch",
+   "description": "Acquire your first watch.",
+   "reward": 100,
+   "xp": 25
+  },
+  {
+   "id": "first-rolex",
+   "title": "First Rolex",
+   "description": "Own a Rolex.",
+   "reward": 1000,
+   "xp": 150
+  },
+  {
+   "id": "five-watches",
+   "title": "First Five Watches",
+   "description": "Own five watches at once.",
+   "reward": 300,
+   "xp": 60
+  },
+  {
+   "id": "first-10k-watch",
+   "title": "First $10K Watch",
+   "description": "Own a watch worth $10,000 or more.",
+   "reward": 1500,
+   "xp": 200
+  },
+  {
+   "id": "collection-100k",
+   "title": "First $100K Collection",
+   "description": "Reach a collection value of $100,000.",
+   "reward": 5000,
+   "xp": 600
+  },
+  {
+   "id": "five-brands",
+   "title": "Five Different Brands",
+   "description": "Own watches from five different brands.",
+   "reward": 750,
+   "xp": 150
+  },
+  {
+   "id": "first-profitable-sale",
+   "title": "First Profitable Sale",
+   "description": "Sell a watch for more than you paid.",
+   "reward": 400,
+   "xp": 100
+  },
+  {
+   "id": "first-legendary",
+   "title": "First Legendary Watch",
+   "description": "Acquire a Legendary watch.",
+   "reward": 10000,
+   "xp": 1000
+  },
+  {
+   "id": "first-grail",
+   "title": "First Grail Watch",
+   "description": "Acquire a Grail watch.",
+   "reward": 25000,
+   "xp": 3000
+  },
+  {
+   "id": "first-trade",
+   "title": "Handshake",
+   "description": "Complete a trade with a collector.",
+   "reward": 500,
+   "xp": 120
+  },
+  {
+   "id": "first-market-buy",
+   "title": "Private Sale",
+   "description": "Buy a watch from another collector.",
+   "reward": 300,
+   "xp": 80
+  },
+  {
+   "id": "first-upgrade",
+   "title": "Interior Design",
+   "description": "Upgrade your showroom.",
+   "reward": 500,
+   "xp": 100
+  },
+  {
+   "id": "ten-boxes",
+   "title": "Unboxing Habit",
+   "description": "Open 10 mystery boxes.",
+   "reward": 500,
+   "xp": 100
+  },
+  {
+   "id": "first-patek",
+   "title": "Calatrava Cross",
+   "description": "Own a Patek Philippe.",
+   "reward": 5000,
+   "xp": 500
+  },
+  {
+   "id": "holy-trinity",
+   "title": "The Holy Trinity",
+   "description": "Own Patek Philippe, Audemars Piguet and Vacheron Constantin at once.",
+   "reward": 25000,
+   "xp": 2500
+  },
+  {
+   "id": "full-showroom",
+   "title": "Full House",
+   "description": "Fill every display case in your showroom.",
+   "reward": 1000,
+   "xp": 200
+  },
+  {
+   "id": "hundred-boxes",
+   "title": "Seasoned Unboxer",
+   "description": "Open 100 mystery boxes.",
+   "reward": 5000,
+   "xp": 800
+  },
+  {
+   "id": "all-boxes",
+   "title": "Connoisseur of Boxes",
+   "description": "Open every type of mystery box.",
+   "reward": 20000,
+   "xp": 2000
+  },
+  {
+   "id": "million-collection",
+   "title": "Seven Figures",
+   "description": "Reach a collection value of $1,000,000.",
+   "reward": 50000,
+   "xp": 5000
+  }
+ ],
+ "dailyChallenges": [
+  {
+   "id": "open-3",
+   "title": "Open 3 boxes",
+   "target": 3,
+   "counter": "open",
+   "reward": 300,
+   "xp": 60
+  },
+  {
+   "id": "open-luxury",
+   "title": "Open a Luxury box or better",
+   "target": 1,
+   "counter": "open-luxury",
+   "reward": 800,
+   "xp": 100
+  },
+  {
+   "id": "sell-1",
+   "title": "Sell a watch",
+   "target": 1,
+   "counter": "sell",
+   "reward": 250,
+   "xp": 40
+  },
+  {
+   "id": "buy-1",
+   "title": "Buy a watch on the market",
+   "target": 1,
+   "counter": "buy",
+   "reward": 400,
+   "xp": 60
+  },
+  {
+   "id": "trade-1",
+   "title": "Complete a trade",
+   "target": 1,
+   "counter": "trade",
+   "reward": 600,
+   "xp": 90
+  },
+  {
+   "id": "pull-rare",
+   "title": "Pull a Rare watch or better",
+   "target": 1,
+   "counter": "pull-rare",
+   "reward": 1000,
+   "xp": 120
+  },
+  {
+   "id": "deal-1",
+   "title": "Negotiate a price below asking",
+   "target": 1,
+   "counter": "deal",
+   "reward": 500,
+   "xp": 80
+  },
+  {
+   "id": "display-3",
+   "title": "Display 3 watches in your showroom",
+   "target": 3,
+   "counter": "state:displayed",
+   "reward": 300,
+   "xp": 50
+  },
+  {
+   "id": "list-1",
+   "title": "List a watch on the market",
+   "target": 1,
+   "counter": "list",
+   "reward": 200,
+   "xp": 40
+  },
+  {
+   "id": "profit-1",
+   "title": "Make a profitable sale",
+   "target": 1,
+   "counter": "profit",
+   "reward": 700,
+   "xp": 100
+  },
+  {
+   "id": "viewing-1",
+   "title": "Collect private viewing fees",
+   "target": 1,
+   "counter": "viewing",
+   "reward": 200,
+   "xp": 40
+  }
+ ],
+ "showroom": [
+  {
+   "level": 1,
+   "name": "Private Study",
+   "slots": 3,
+   "cost": 0,
+   "viewingRate": 0.0002,
+   "perWatchFee": 4,
+   "description": "A walnut cabinet in your study."
+  },
+  {
+   "level": 2,
+   "name": "Walnut Gallery",
+   "slots": 6,
+   "cost": 5000,
+   "viewingRate": 0.0003,
+   "perWatchFee": 8,
+   "description": "Hand-oiled walnut shelving and brass lamps."
+  },
+  {
+   "level": 3,
+   "name": "Marble Salon",
+   "slots": 9,
+   "cost": 25000,
+   "viewingRate": 0.0004,
+   "perWatchFee": 15,
+   "description": "Nero Marquina marble and museum glass."
+  },
+  {
+   "level": 4,
+   "name": "Champagne Lounge",
+   "slots": 12,
+   "cost": 100000,
+   "viewingRate": 0.0005,
+   "perWatchFee": 30,
+   "description": "Champagne-gold trim and private viewings."
+  },
+  {
+   "level": 5,
+   "name": "Grand Atelier",
+   "slots": 15,
+   "cost": 400000,
+   "viewingRate": 0.0006,
+   "perWatchFee": 60,
+   "description": "A double-height gallery with gallery lighting."
+  },
+  {
+   "level": 6,
+   "name": "The Sovereign Vault",
+   "slots": 18,
+   "cost": 1500000,
+   "viewingRate": 0.0008,
+   "perWatchFee": 120,
+   "description": "Climate-controlled cases behind a vault door."
+  }
+ ],
+ "boxes": [
+  {
+   "id": "starter",
+   "name": "Starter",
+   "price": 250,
+   "tagline": "Every collection starts somewhere.",
+   "finish": {
+    "base": "linear-gradient(180deg,#2b2724,#171513)",
+    "accent": "#bfb6a5",
+    "trim": "#8d8576",
+    "label": "STARTER"
+   },
+   "drops": [
+    {
+     "rarity": "common",
+     "chance": 97.8,
+     "watches": [
+      "casio-f91w",
+      "casio-dw5600",
+      "seiko-snk809",
+      "seiko-skx007"
+     ]
+    },
+    {
+     "rarity": "uncommon",
+     "chance": 2.1,
+     "watches": [
+      "cartier-tank-francaise-chrono",
+      "breitling-chronomat-b13050",
+      "cartier-tank-solo-xl",
+      "cartier-panthere",
+      "gs-sbgw005",
+      "tudor-bb54",
+      "cartier-tank-must-xl"
+     ]
+    },
+    {
+     "rarity": "rare",
+     "chance": 0.1,
+     "watches": [
+      "rolex-submariner-14060m",
+      "vacheron-patrimony-33091",
+      "rolex-datejust-116334",
+      "rolex-explorer-ii-16570",
+      "rolex-datejust-126234",
+      "rolex-sea-dweller-16600",
+      "rolex-milgauss-116400gv"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "classic",
+   "name": "Classic",
+   "price": 750,
+   "tagline": "Honest movements, timeless designs.",
+   "finish": {
+    "base": "linear-gradient(180deg,#4a2c1a,#26160c)",
+    "accent": "#d8b27a",
+    "trim": "#9a7445",
+    "label": "CLASSIC"
+   },
+   "drops": [
+    {
+     "rarity": "common",
+     "chance": 91.2,
+     "watches": [
+      "seiko-snk809",
+      "seiko-skx007",
+      "hamilton-khaki-field",
+      "tissot-prx"
+     ]
+    },
+    {
+     "rarity": "uncommon",
+     "chance": 8.5,
+     "watches": [
+      "cartier-tank-francaise-chrono",
+      "breitling-chronomat-b13050",
+      "cartier-tank-solo-xl",
+      "cartier-panthere",
+      "gs-sbgw005",
+      "tudor-bb54",
+      "cartier-tank-must-xl",
+      "omega-aqua-terra",
+      "cartier-tank-americaine",
+      "tudor-bb-chrono"
+     ]
+    },
+    {
+     "rarity": "rare",
+     "chance": 0.3,
+     "watches": [
+      "rolex-submariner-14060m",
+      "vacheron-patrimony-33091",
+      "rolex-datejust-116334",
+      "rolex-explorer-ii-16570",
+      "rolex-datejust-126234",
+      "rolex-sea-dweller-16600",
+      "rolex-milgauss-116400gv"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "luxury",
+   "name": "Luxury",
+   "price": 2500,
+   "tagline": "Swiss icons and Japanese artistry.",
+   "finish": {
+    "base": "linear-gradient(180deg,#14233a,#0a1220)",
+    "accent": "#d9c18f",
+    "trim": "#a88b56",
+    "label": "LUXURY"
+   },
+   "drops": [
+    {
+     "rarity": "common",
+     "chance": 59.3,
+     "watches": [
+      "hamilton-khaki-field",
+      "tissot-prx",
+      "tag-aquaracer-caf2110",
+      "tag-carrera-cv2010"
+     ]
+    },
+    {
+     "rarity": "uncommon",
+     "chance": 39.0,
+     "watches": [
+      "cartier-tank-francaise-chrono",
+      "breitling-chronomat-b13050",
+      "cartier-tank-solo-xl",
+      "cartier-panthere",
+      "gs-sbgw005",
+      "tudor-bb54",
+      "cartier-tank-must-xl"
+     ]
+    },
+    {
+     "rarity": "rare",
+     "chance": 1.5,
+     "watches": [
+      "rolex-submariner-14060m",
+      "vacheron-patrimony-33091",
+      "rolex-datejust-116334",
+      "rolex-explorer-ii-16570",
+      "rolex-datejust-126234",
+      "rolex-sea-dweller-16600",
+      "rolex-milgauss-116400gv",
+      "rolex-submariner-116610ln",
+      "zenith-el-primero-a384"
+     ]
+    },
+    {
+     "rarity": "epic",
+     "chance": 0.2,
+     "watches": [
+      "rolex-day-date-1803",
+      "rolex-sky-dweller-326934",
+      "rolex-gmt-1675"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "premium",
+   "name": "Premium",
+   "price": 7500,
+   "tagline": "The crown, the moon and the sea.",
+   "finish": {
+    "base": "linear-gradient(180deg,#123126,#081a13)",
+    "accent": "#e2c98f",
+    "trim": "#b2914f",
+    "label": "PREMIUM"
+   },
+   "drops": [
+    {
+     "rarity": "uncommon",
+     "chance": 82.7,
+     "watches": [
+      "cartier-tank-francaise-chrono",
+      "breitling-chronomat-b13050",
+      "cartier-tank-solo-xl",
+      "cartier-panthere",
+      "gs-sbgw005",
+      "tudor-bb54",
+      "cartier-tank-must-xl",
+      "omega-aqua-terra",
+      "cartier-tank-americaine",
+      "tudor-bb-chrono",
+      "omega-speedmaster-3570",
+      "omega-seamaster-300m",
+      "gs-sbga011",
+      "panerai-pam111",
+      "zenith-el-primero-36000",
+      "tag-monaco",
+      "omega-planet-ocean-03",
+      "cartier-tank-louis",
+      "jlc-reverso-day-date",
+      "omega-planet-ocean-01",
+      "cartier-ballon-bleu",
+      "rolex-datejust-16013",
+      "breitling-navitimer-806",
+      "jlc-reverso-tribute",
+      "rolex-explorer-14270",
+      "cartier-santos",
+      "rolex-explorer-114270",
+      "iwc-portugieser-chrono",
+      "hublot-big-bang",
+      "rolex-datejust-126200"
+     ]
+    },
+    {
+     "rarity": "rare",
+     "chance": 14.0,
+     "watches": [
+      "rolex-submariner-14060m",
+      "vacheron-patrimony-33091",
+      "rolex-datejust-116334",
+      "rolex-explorer-ii-16570",
+      "rolex-datejust-126234",
+      "rolex-sea-dweller-16600",
+      "rolex-milgauss-116400gv",
+      "rolex-submariner-116610ln",
+      "zenith-el-primero-a384",
+      "rolex-gmt-116710ln",
+      "iwc-big-pilot-saint-exupery",
+      "rolex-deepsea-116660"
+     ]
+    },
+    {
+     "rarity": "epic",
+     "chance": 3.0,
+     "watches": [
+      "rolex-day-date-1803",
+      "rolex-sky-dweller-326934",
+      "rolex-gmt-1675",
+      "rolex-explorer-ii-1655",
+      "ap-offshore-diver",
+      "ap-offshore",
+      "vacheron-overseas",
+      "rolex-daytona-16528",
+      "ap-royal-oak-chrono-25860",
+      "patek-calatrava-6006g"
+     ]
+    },
+    {
+     "rarity": "legendary",
+     "chance": 0.3,
+     "watches": [
+      "patek-aquanaut-5164a",
+      "ap-royal-oak-15202",
+      "ap-royal-oak-qp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elite",
+   "name": "Elite",
+   "price": 15000,
+   "tagline": "Steel sports legends.",
+   "finish": {
+    "base": "linear-gradient(180deg,#3a3d42,#1b1d20)",
+    "accent": "#f0e3c2",
+    "trim": "#b8ad97",
+    "label": "ELITE"
+   },
+   "drops": [
+    {
+     "rarity": "uncommon",
+     "chance": 28.0,
+     "watches": [
+      "zenith-el-primero-36000",
+      "tag-monaco",
+      "omega-planet-ocean-03",
+      "cartier-tank-louis",
+      "jlc-reverso-day-date",
+      "omega-planet-ocean-01",
+      "cartier-ballon-bleu",
+      "rolex-datejust-16013",
+      "breitling-navitimer-806",
+      "jlc-reverso-tribute",
+      "rolex-explorer-14270",
+      "cartier-santos",
+      "rolex-explorer-114270",
+      "iwc-portugieser-chrono",
+      "hublot-big-bang",
+      "rolex-datejust-126200"
+     ]
+    },
+    {
+     "rarity": "rare",
+     "chance": 61.0,
+     "watches": [
+      "rolex-submariner-14060m",
+      "vacheron-patrimony-33091",
+      "rolex-datejust-116334",
+      "rolex-explorer-ii-16570",
+      "rolex-datejust-126234",
+      "rolex-sea-dweller-16600",
+      "rolex-milgauss-116400gv",
+      "rolex-submariner-116610ln",
+      "zenith-el-primero-a384",
+      "rolex-gmt-116710ln",
+      "iwc-big-pilot-saint-exupery",
+      "rolex-deepsea-116660",
+      "rolex-gmt-16710-coke",
+      "rolex-gmt-16710-pepsi",
+      "rolex-gmt-116710blnr",
+      "patek-calatrava-3919g",
+      "rolex-yacht-master-ii-116680",
+      "tudor-bb58-gold",
+      "rolex-daytona-16523"
+     ]
+    },
+    {
+     "rarity": "epic",
+     "chance": 10.0,
+     "watches": [
+      "rolex-day-date-1803",
+      "rolex-sky-dweller-326934",
+      "rolex-gmt-1675",
+      "rolex-explorer-ii-1655",
+      "ap-offshore-diver",
+      "ap-offshore",
+      "vacheron-overseas",
+      "rolex-daytona-16528",
+      "ap-royal-oak-chrono-25860",
+      "patek-calatrava-6006g",
+      "patek-calatrava-5212a",
+      "rolex-daytona-116509"
+     ]
+    },
+    {
+     "rarity": "legendary",
+     "chance": 1.0,
+     "watches": [
+      "patek-aquanaut-5164a",
+      "ap-royal-oak-15202",
+      "ap-royal-oak-qp",
+      "patek-nautilus-5980",
+      "patek-nautilus-5711"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "royal",
+   "name": "Royal",
+   "price": 35000,
+   "tagline": "Precious metals and haute horlogerie.",
+   "finish": {
+    "base": "linear-gradient(180deg,#4a1220,#22070e)",
+    "accent": "#f1d9a0",
+    "trim": "#c39a52",
+    "label": "ROYAL"
+   },
+   "drops": [
+    {
+     "rarity": "rare",
+     "chance": 38.6,
+     "watches": [
+      "rolex-submariner-14060m",
+      "vacheron-patrimony-33091",
+      "rolex-datejust-116334",
+      "rolex-explorer-ii-16570",
+      "rolex-datejust-126234",
+      "rolex-sea-dweller-16600",
+      "rolex-milgauss-116400gv",
+      "rolex-submariner-116610ln",
+      "zenith-el-primero-a384",
+      "rolex-gmt-116710ln",
+      "iwc-big-pilot-saint-exupery",
+      "rolex-deepsea-116660",
+      "rolex-gmt-16710-coke",
+      "rolex-gmt-16710-pepsi",
+      "rolex-gmt-116710blnr",
+      "patek-calatrava-3919g",
+      "rolex-yacht-master-ii-116680",
+      "tudor-bb58-gold",
+      "rolex-daytona-16523"
+     ]
+    },
+    {
+     "rarity": "epic",
+     "chance": 54.0,
+     "watches": [
+      "rolex-day-date-1803",
+      "rolex-sky-dweller-326934",
+      "rolex-gmt-1675",
+      "rolex-explorer-ii-1655",
+      "ap-offshore-diver",
+      "ap-offshore",
+      "vacheron-overseas",
+      "rolex-daytona-16528",
+      "ap-royal-oak-chrono-25860",
+      "patek-calatrava-6006g",
+      "patek-calatrava-5212a",
+      "rolex-daytona-116509",
+      "ap-royal-oak-15500",
+      "ap-royal-oak-15510",
+      "patek-aquanaut-5167a"
+     ]
+    },
+    {
+     "rarity": "legendary",
+     "chance": 7.0,
+     "watches": [
+      "patek-aquanaut-5164a",
+      "ap-royal-oak-15202",
+      "ap-royal-oak-qp",
+      "patek-nautilus-5980",
+      "patek-nautilus-5711",
+      "patek-nautilus-5811",
+      "rm-030",
+      "rm-035",
+      "rm-011"
+     ]
+    },
+    {
+     "rarity": "grail",
+     "chance": 0.4,
+     "watches": [
+      "patek-nautilus-5740g",
+      "patek-aquanaut-5650g",
+      "rm-055"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grail",
+   "name": "Grail",
+   "price": 75000,
+   "tagline": "The watches collectors dream about.",
+   "finish": {
+    "base": "linear-gradient(180deg,#1c1612,#0b0806)",
+    "accent": "#f3dca4",
+    "trim": "#d1a85a",
+    "label": "GRAIL"
+   },
+   "drops": [
+    {
+     "rarity": "epic",
+     "chance": 64.0,
+     "watches": [
+      "rolex-day-date-1803",
+      "rolex-sky-dweller-326934",
+      "rolex-gmt-1675",
+      "rolex-explorer-ii-1655",
+      "ap-offshore-diver",
+      "ap-offshore",
+      "vacheron-overseas",
+      "rolex-daytona-16528",
+      "ap-royal-oak-chrono-25860",
+      "patek-calatrava-6006g",
+      "patek-calatrava-5212a",
+      "rolex-daytona-116509",
+      "ap-royal-oak-15500",
+      "ap-royal-oak-15510",
+      "patek-aquanaut-5167a"
+     ]
+    },
+    {
+     "rarity": "legendary",
+     "chance": 32.0,
+     "watches": [
+      "patek-aquanaut-5164a",
+      "ap-royal-oak-15202",
+      "ap-royal-oak-qp",
+      "patek-nautilus-5980",
+      "patek-nautilus-5711",
+      "patek-nautilus-5811",
+      "rm-030",
+      "rm-035",
+      "rm-011"
+     ]
+    },
+    {
+     "rarity": "grail",
+     "chance": 4.0,
+     "watches": [
+      "patek-nautilus-5740g",
+      "patek-aquanaut-5650g",
+      "rm-055"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "billionaire",
+   "name": "Billionaire",
+   "price": 150000,
+   "tagline": "Only the impossible.",
+   "finish": {
+    "base": "linear-gradient(180deg,#e9e4da,#9c968b)",
+    "accent": "#fff4d6",
+    "trim": "#c9a96e",
+    "label": "BILLIONAIRE"
+   },
+   "drops": [
+    {
+     "rarity": "epic",
+     "chance": 8.0,
+     "watches": [
+      "rolex-explorer-ii-1655",
+      "ap-offshore-diver",
+      "ap-offshore",
+      "vacheron-overseas",
+      "rolex-daytona-16528",
+      "ap-royal-oak-chrono-25860",
+      "patek-calatrava-6006g",
+      "patek-calatrava-5212a",
+      "rolex-daytona-116509",
+      "ap-royal-oak-15500",
+      "ap-royal-oak-15510",
+      "patek-aquanaut-5167a"
+     ]
+    },
+    {
+     "rarity": "legendary",
+     "chance": 70.0,
+     "watches": [
+      "patek-aquanaut-5164a",
+      "ap-royal-oak-15202",
+      "ap-royal-oak-qp",
+      "patek-nautilus-5980",
+      "patek-nautilus-5711",
+      "patek-nautilus-5811",
+      "rm-030",
+      "rm-035",
+      "rm-011"
+     ]
+    },
+    {
+     "rarity": "grail",
+     "chance": 22.0,
+     "watches": [
+      "patek-nautilus-5740g",
+      "patek-aquanaut-5650g",
+      "rm-055"
+     ]
+    }
+   ]
+  }
+ ]
+}

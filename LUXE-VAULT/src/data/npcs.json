@@ -1,0 +1,114 @@
+{
+  "npcs": [
+    {
+      "id": "victoria",
+      "name": "Victoria Ashford",
+      "title": "Private banker",
+      "city": "Geneva",
+      "personality": "shrewd",
+      "budget": 450000,
+      "favoriteBrands": ["Patek Philippe", "Vacheron Constantin"],
+      "willingness": 1.0,
+      "bio": "Third-generation collector. Knows every reference by heart and never overpays."
+    },
+    {
+      "id": "marco",
+      "name": "Marco Bellini",
+      "title": "Yacht broker",
+      "city": "Monaco",
+      "personality": "impulsive",
+      "budget": 220000,
+      "favoriteBrands": ["Rolex", "Richard Mille"],
+      "willingness": 0.97,
+      "bio": "Buys on instinct, sells on boredom. Loves anything sporty with a bracelet."
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji Morita",
+      "title": "Architect",
+      "city": "Tokyo",
+      "personality": "purist",
+      "budget": 90000,
+      "favoriteBrands": ["Grand Seiko", "Jaeger-LeCoultre", "Patek Philippe"],
+      "willingness": 1.0,
+      "bio": "Values finishing over hype. Only trades for pieces from the houses he admires."
+    },
+    {
+      "id": "amara",
+      "name": "Amara Okafor",
+      "title": "Tech founder",
+      "city": "London",
+      "personality": "hype",
+      "budget": 600000,
+      "favoriteBrands": ["Audemars Piguet", "Richard Mille", "Patek Philippe"],
+      "willingness": 1.02,
+      "bio": "Wants whatever is impossible to get this month — and has the budget to chase it."
+    },
+    {
+      "id": "henri",
+      "name": "Henri Laurent",
+      "title": "Retired surgeon",
+      "city": "Lyon",
+      "personality": "generous",
+      "budget": 120000,
+      "favoriteBrands": ["Omega", "Cartier", "Breitling"],
+      "willingness": 0.95,
+      "bio": "Collects for the stories. Happy to give a newcomer a fair deal."
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía Navarro",
+      "title": "Gallery owner",
+      "city": "Madrid",
+      "personality": "patient",
+      "budget": 160000,
+      "favoriteBrands": ["Cartier", "Jaeger-LeCoultre", "Vacheron Constantin"],
+      "willingness": 1.0,
+      "bio": "Design first. Waits months for the right piece and the right price."
+    },
+    {
+      "id": "jack",
+      "name": "Jack Whitmore",
+      "title": "Hedge fund analyst",
+      "city": "New York",
+      "personality": "shrewd",
+      "budget": 300000,
+      "favoriteBrands": ["Rolex", "Audemars Piguet"],
+      "willingness": 1.01,
+      "bio": "Treats watches like an asset class. Every trade has to pencil out."
+    },
+    {
+      "id": "lena",
+      "name": "Lena Hoffmann",
+      "title": "Rally driver",
+      "city": "Munich",
+      "personality": "impulsive",
+      "budget": 60000,
+      "favoriteBrands": ["TAG Heuer", "Zenith", "Tudor", "Breitling"],
+      "willingness": 0.96,
+      "bio": "Chronographs, motorsport heritage, and a soft spot for a good bargain."
+    },
+    {
+      "id": "omar",
+      "name": "Omar Haddad",
+      "title": "Hotelier",
+      "city": "Dubai",
+      "personality": "generous",
+      "budget": 900000,
+      "favoriteBrands": ["Rolex", "Patek Philippe", "Richard Mille"],
+      "willingness": 0.98,
+      "bio": "Collects gold and grails. Pays well for pieces that make an entrance."
+    },
+    {
+      "id": "grace",
+      "name": "Grace Liu",
+      "title": "Watchmaking student",
+      "city": "Singapore",
+      "personality": "patient",
+      "budget": 15000,
+      "favoriteBrands": ["Seiko", "Tissot", "Hamilton", "Tudor", "Casio"],
+      "willingness": 1.0,
+      "bio": "Building a first collection one honest movement at a time."
+    }
+  ]
+}

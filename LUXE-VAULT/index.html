@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>LUXE VAULT</title>
+    <meta name="description" content="LUXE VAULT — collect, trade and showcase real luxury watches. A mobile collecting game." />
+    <meta name="theme-color" content="#0a0908" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- PWA / iOS home screen -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Luxe Vault" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <!-- iPhone 15 / 15 Pro launch image (1179x2556 @3x) -->
+    <link
+      rel="apple-touch-startup-image"
+      media="screen and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+      href="./icons/splash-1179x2556.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="screen and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+      href="./icons/splash-1170x2532.png"
+    />
+    <style>
+      /* Shown until the app mounts — avoids a white flash on launch. */
+      html, body { background: #0a0908; margin: 0; }
+      #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+        color: #ecd9ab; font: 15px/1 'Didot', 'Bodoni 72', Georgia, serif; letter-spacing: .4em; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="boot">LUXE VAULT</div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
