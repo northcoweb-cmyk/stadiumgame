@@ -1,0 +1,1659 @@
+[
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-canucks-2026-12-01",
+    "title": "Washington Capitals vs. Vancouver Canucks",
+    "performers": [
+      "Washington Capitals",
+      "Vancouver Canucks"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2026-12-01",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the Vancouver Canucks visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "Capital One Arena — Capitals vs. Canucks",
+        "url": "https://www.capitalonearena.com/events/detail/washington-capitals-vs-vancouver-canucks-12012026",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "georgetown-vs-umass-lowell-2026-12-02",
+    "title": "Georgetown Hoyas vs. UMass Lowell",
+    "performers": [
+      "Georgetown Hoyas",
+      "UMass Lowell"
+    ],
+    "primaryPerformer": "Georgetown Hoyas",
+    "category": "college-basketball",
+    "categoryLabel": "College Basketball",
+    "date": "2026-12-02",
+    "time": null,
+    "timeNote": "Tip time not listed in the official schedule announcement.",
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "Georgetown men's basketball non-conference game against UMass Lowell at Capital One Arena.",
+    "officialUrl": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+    "ticketUrl": "https://guhoyas.com/sports/mbball/schedule",
+    "sources": [
+      {
+        "label": "GUHoyas.com — Georgetown announces 2026-27 non-conference schedule",
+        "url": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and venue from Georgetown Athletics' official schedule release."
+    },
+    "image": "venue-capital-one-arena",
+    "priceScale": 0.4
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": true,
+    "id": "pentatonix-2026-12-03",
+    "title": "Pentatonix: Christmas in the City Tour",
+    "performers": [
+      "Pentatonix"
+    ],
+    "primaryPerformer": "Pentatonix",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "cfg-bank-arena",
+    "layout": "concert",
+    "description": "The a cappella group's 2026 holiday arena tour stops in Baltimore.",
+    "officialUrl": "https://baltimore.org/event/pentatonix-baltimore-md-christmas-in-the-city-tour/",
+    "ticketUrl": "https://www.cfgbankarena.com/",
+    "sources": [
+      {
+        "label": "Visit Baltimore — Pentatonix event listing",
+        "url": "https://baltimore.org/event/pentatonix-baltimore-md-christmas-in-the-city-tour/",
+        "type": "press"
+      },
+      {
+        "label": "FOX45 Baltimore — tour announcement",
+        "url": "https://foxbaltimore.com/news/local/pentatonix2026-christmas-in-the-city-tour-baltimore",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Corroborated by Visit Baltimore and FOX45; Ticketmaster listed as official agent."
+    },
+    "image": "perf-pentatonix",
+    "priceScale": 0.8
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "the-arrival-eaglebank-2026-12-05",
+    "title": "The Arrival — A Christmas Experience",
+    "performers": [
+      "The Arrival"
+    ],
+    "primaryPerformer": "The Arrival",
+    "category": "other",
+    "categoryLabel": "Live Entertainment",
+    "date": "2026-12-05",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "eaglebank-arena",
+    "layout": "concert",
+    "description": "A Christmas-season live production at EagleBank Arena.",
+    "officialUrl": "https://www.eaglebankarena.com/",
+    "ticketUrl": "https://www.eaglebankarena.com/",
+    "sources": [
+      {
+        "label": "RateYourSeats — The Arrival at EagleBank Arena, Dec 5 2026",
+        "url": "https://www.rateyourseats.com/tickets/events/the-arrival-tickets-fairfax-eaglebank-arena-december-5-2026-7625108",
+        "type": "listing"
+      },
+      {
+        "label": "HappeningNext — The Arrival",
+        "url": "https://happeningnext.com/event/the-arrival-eid3fk9hqnlkw",
+        "type": "listing"
+      }
+    ],
+    "verification": {
+      "status": "listed",
+      "notes": "Found only on third-party listing sites; not confirmed by the venue. Shown as an unconfirmed listing."
+    },
+    "image": "venue-eaglebank-arena",
+    "priceScale": 0.5
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wild-n-out-2026-12-09",
+    "title": "Nick Cannon Presents: Wild 'N Out Live — The Next Generation Tour",
+    "performers": [
+      "Nick Cannon",
+      "Wild 'N Out"
+    ],
+    "primaryPerformer": "Nick Cannon",
+    "category": "comedy",
+    "categoryLabel": "Comedy",
+    "date": "2026-12-09",
+    "time": "20:00",
+    "timeNote": null,
+    "venueId": "cfg-bank-arena",
+    "layout": "concert",
+    "description": "The improv-and-music show from the long-running TV series, live in arena form.",
+    "officialUrl": "https://baltimore.org/event/nick-cannon-presents-wild-n-out-live-the-next-generation-tour/",
+    "ticketUrl": "https://www.cfgbankarena.com/",
+    "sources": [
+      {
+        "label": "Visit Baltimore — event listing",
+        "url": "https://baltimore.org/event/nick-cannon-presents-wild-n-out-live-the-next-generation-tour/",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Listed by Visit Baltimore (official destination marketing organization)."
+    },
+    "image": "perf-nick-cannon",
+    "priceScale": 0.7
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "georgetown-vs-rider-2026-12-09",
+    "title": "Georgetown Hoyas vs. Rider",
+    "performers": [
+      "Georgetown Hoyas",
+      "Rider"
+    ],
+    "primaryPerformer": "Georgetown Hoyas",
+    "category": "college-basketball",
+    "categoryLabel": "College Basketball",
+    "date": "2026-12-09",
+    "time": null,
+    "timeNote": "Tip time not listed in the official schedule announcement.",
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "Georgetown men's basketball non-conference game against Rider at Capital One Arena.",
+    "officialUrl": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+    "ticketUrl": "https://guhoyas.com/sports/mbball/schedule",
+    "sources": [
+      {
+        "label": "GUHoyas.com — Georgetown announces 2026-27 non-conference schedule",
+        "url": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and venue from Georgetown Athletics' official schedule release."
+    },
+    "image": "venue-capital-one-arena",
+    "priceScale": 0.4
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wizards-vs-pacers-2026-12-10",
+    "title": "Washington Wizards vs. Indiana Pacers",
+    "performers": [
+      "Washington Wizards",
+      "Indiana Pacers"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the Indiana Pacers visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 0.85
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": true,
+    "trending": true,
+    "id": "army-navy-2026-12-12",
+    "title": "Army vs. Navy — 127th Army–Navy Game",
+    "performers": [
+      "Army Black Knights",
+      "Navy Midshipmen"
+    ],
+    "primaryPerformer": "Army–Navy Game",
+    "category": "college-football",
+    "categoryLabel": "College Football",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "timeNote": "Kickoff per broadcast listings (CBS).",
+    "venueId": "metlife-stadium",
+    "layout": "football",
+    "description": "America's Game: the 127th meeting of Army and Navy closes the college football regular season at MetLife Stadium.",
+    "officialUrl": "https://www.usna.edu/PAO/events/2026/12/Army-Navy_Football_Game.php",
+    "ticketUrl": "https://navysports.com/",
+    "sources": [
+      {
+        "label": "U.S. Naval Academy — Army Navy Football Game event",
+        "url": "https://www.usna.edu/PAO/events/2026/12/Army-Navy_Football_Game.php",
+        "type": "official"
+      },
+      {
+        "label": "Military.com — Army-Navy future locations",
+        "url": "https://www.military.com/off-duty/see-where-army-navy-game-headed-next-5-years.html",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date and venue from USNA; kickoff time from broadcast listings."
+    },
+    "image": "game-army-navy",
+    "imageCaption": "Photo from the 2024 Army–Navy Game at Northwest Stadium (not the 2026 venue).",
+    "priceScale": 1.15
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wizards-vs-hornets-2026-12-12",
+    "title": "Washington Wizards vs. Charlotte Hornets",
+    "performers": [
+      "Washington Wizards",
+      "Charlotte Hornets"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2026-12-12",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the Charlotte Hornets visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "NBA.com — Wizards 2026-27 game notes",
+        "url": "https://www.nba.com/gamenotes/wizards.pdf",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Hornets updated 2026-27 schedule",
+        "url": "https://www.nba.com/hornets/news/charlotte-hornets-announce-updated-2026-27-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 0.85
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": true,
+    "id": "georgetown-vs-north-carolina-2026-12-12",
+    "title": "Georgetown Hoyas vs. North Carolina",
+    "performers": [
+      "Georgetown Hoyas",
+      "North Carolina"
+    ],
+    "primaryPerformer": "Georgetown Hoyas",
+    "category": "college-basketball",
+    "categoryLabel": "College Basketball",
+    "date": "2026-12-12",
+    "time": null,
+    "timeNote": "Tip time not listed in the official schedule announcement.",
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "Georgetown men's basketball non-conference game against North Carolina at Capital One Arena.",
+    "officialUrl": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+    "ticketUrl": "https://guhoyas.com/sports/mbball/schedule",
+    "sources": [
+      {
+        "label": "GUHoyas.com — Georgetown announces 2026-27 non-conference schedule",
+        "url": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and venue from Georgetown Athletics' official schedule release."
+    },
+    "image": "venue-capital-one-arena",
+    "priceScale": 0.85
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": true,
+    "trending": true,
+    "id": "commanders-vs-texans-2026-12-13",
+    "title": "Washington Commanders vs. Houston Texans",
+    "performers": [
+      "Washington Commanders",
+      "Houston Texans"
+    ],
+    "primaryPerformer": "Washington Commanders",
+    "category": "nfl",
+    "categoryLabel": "NFL",
+    "date": "2026-12-13",
+    "time": "13:00",
+    "timeNote": "Week 14. NFL kickoff times can be flexed.",
+    "venueId": "northwest-stadium",
+    "layout": "football",
+    "description": "NFL Week 14 at Northwest Stadium — Washington hosts Houston.",
+    "officialUrl": "https://www.commanders.com/schedule/",
+    "ticketUrl": "https://www.commanders.com/tickets/",
+    "sources": [
+      {
+        "label": "Commanders.com — Commanders announce 2026 schedule",
+        "url": "https://www.commanders.com/news/commanders-announce-2026-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NFL.com — Commanders 2026 schedule",
+        "url": "https://www.nfl.com/schedules/2026/by-team/washington-commanders",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Confirmed on Commanders.com and NFL.com."
+    },
+    "image": "venue-northwest-stadium",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "ravens-vs-buccaneers-2026-12-13",
+    "title": "Baltimore Ravens vs. Tampa Bay Buccaneers",
+    "performers": [
+      "Baltimore Ravens",
+      "Tampa Bay Buccaneers"
+    ],
+    "primaryPerformer": "Baltimore Ravens",
+    "category": "nfl",
+    "categoryLabel": "NFL",
+    "date": "2026-12-13",
+    "time": "13:00",
+    "timeNote": "Week 14. NFL kickoff times can be flexed.",
+    "venueId": "mt-bank-stadium",
+    "layout": "football",
+    "description": "NFL Week 14 at M&T Bank Stadium — Baltimore hosts Tampa Bay.",
+    "officialUrl": "https://www.baltimoreravens.com/news/baltimore-ravens-2026-schedule",
+    "ticketUrl": "https://www.baltimoreravens.com/tickets/",
+    "sources": [
+      {
+        "label": "BaltimoreRavens.com — Ravens 2026 schedule",
+        "url": "https://www.baltimoreravens.com/news/baltimore-ravens-2026-schedule",
+        "type": "official"
+      },
+      {
+        "label": "WMAR-2 News — 2026 Ravens schedule",
+        "url": "https://www.wmar2news.com/ravens/2026-ravens-schedule-features-historic-international-game-four-primetime-contests",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed on BaltimoreRavens.com; corroborated by WMAR-2."
+    },
+    "image": "venue-mt-bank-stadium",
+    "priceScale": 1.1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "georgetown-vs-sacred-heart-2026-12-16",
+    "title": "Georgetown Hoyas vs. Sacred Heart",
+    "performers": [
+      "Georgetown Hoyas",
+      "Sacred Heart"
+    ],
+    "primaryPerformer": "Georgetown Hoyas",
+    "category": "college-basketball",
+    "categoryLabel": "College Basketball",
+    "date": "2026-12-16",
+    "time": null,
+    "timeNote": "Tip time not listed in the official schedule announcement.",
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "Georgetown men's basketball non-conference game against Sacred Heart at Capital One Arena.",
+    "officialUrl": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+    "ticketUrl": "https://guhoyas.com/sports/mbball/schedule",
+    "sources": [
+      {
+        "label": "GUHoyas.com — Georgetown announces 2026-27 non-conference schedule",
+        "url": "https://guhoyas.com/news/2026/6/25/mens-basketball-georgetown-announces-2026-27-mens-basketball-nonconference-schedule.aspx",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and venue from Georgetown Athletics' official schedule release."
+    },
+    "image": "venue-capital-one-arena",
+    "priceScale": 0.4
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": true,
+    "trending": false,
+    "id": "hamilton-national-theatre-2026-12-16",
+    "title": "Hamilton",
+    "performers": [
+      "Hamilton (national tour)"
+    ],
+    "primaryPerformer": "Hamilton",
+    "category": "theater",
+    "categoryLabel": "Theater",
+    "date": "2026-12-16",
+    "endDate": "2027-02-07",
+    "time": null,
+    "timeNote": "Engagement runs Dec 16, 2026 – Feb 7, 2027. Seat selection here is for the opening performance; performance times not listed in the source we could check.",
+    "venueId": "national-theatre",
+    "layout": "theater",
+    "description": "The Tony-winning musical returns to Washington as part of Broadway at the National's 2026/27 season.",
+    "officialUrl": "https://broadwayatthenational.com/",
+    "ticketUrl": "https://broadwayatthenational.com/",
+    "sources": [
+      {
+        "label": "DC Theater Arts — Broadway at the National announces 2026/27 season",
+        "url": "https://dctheaterarts.org/2026/03/16/broadway-at-the-national-announces-2026-27-season/",
+        "type": "press"
+      },
+      {
+        "label": "BroadwayWorld — Broadway at the National 2026-27 season",
+        "url": "https://www.broadwayworld.com/article/MAYBE-HAPPY-ENDING-HELLS-KITCHEN-and-More-Set-For-Broadway-at-the-National-2026-27-Season-20260317",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Engagement dates from season announcement coverage."
+    },
+    "image": "venue-national-theatre",
+    "priceScale": 1.2
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-wings-2026-12-17",
+    "title": "Washington Capitals vs. Detroit Red Wings",
+    "performers": [
+      "Washington Capitals",
+      "Detroit Red Wings"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2026-12-17",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the Detroit Red Wings visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1.05
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": true,
+    "id": "wizards-vs-knicks-2026-12-18",
+    "title": "Washington Wizards vs. New York Knicks",
+    "performers": [
+      "Washington Wizards",
+      "New York Knicks"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the New York Knicks visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "NBA.com — Wizards 2026-27 game notes",
+        "url": "https://www.nba.com/gamenotes/wizards.pdf",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 1.25
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-blues-2026-12-19",
+    "title": "Washington Capitals vs. St. Louis Blues",
+    "performers": [
+      "Washington Capitals",
+      "St. Louis Blues"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the St. Louis Blues visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "commanders-vs-falcons-2026-12-20",
+    "title": "Washington Commanders vs. Atlanta Falcons",
+    "performers": [
+      "Washington Commanders",
+      "Atlanta Falcons"
+    ],
+    "primaryPerformer": "Washington Commanders",
+    "category": "nfl",
+    "categoryLabel": "NFL",
+    "date": "2026-12-20",
+    "time": "13:00",
+    "timeNote": "Week 15. NFL kickoff times can be flexed.",
+    "venueId": "northwest-stadium",
+    "layout": "football",
+    "description": "NFL Week 15 at Northwest Stadium — Washington hosts Atlanta.",
+    "officialUrl": "https://www.commanders.com/schedule/",
+    "ticketUrl": "https://www.commanders.com/tickets/",
+    "sources": [
+      {
+        "label": "Commanders.com — Commanders announce 2026 schedule",
+        "url": "https://www.commanders.com/news/commanders-announce-2026-schedule",
+        "type": "official"
+      },
+      {
+        "label": "WJLA — Commanders release 2026 schedule",
+        "url": "https://wjla.com/sports/washington-commanders/commanders-schedule-washington-dc-sports-football-season-2026-nfc-east-philadelphia-eagles-matchup-conference-challenge",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Confirmed on Commanders.com; corroborated by WJLA."
+    },
+    "image": "venue-northwest-stadium",
+    "priceScale": 0.95
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": true,
+    "id": "wwe-raw-smackdown-2026-12-21",
+    "title": "WWE Monday Night Raw & Friday Night SmackDown",
+    "performers": [
+      "WWE"
+    ],
+    "primaryPerformer": "WWE",
+    "category": "wrestling",
+    "categoryLabel": "Wrestling",
+    "date": "2026-12-21",
+    "time": "18:30",
+    "timeNote": "Doors 5:00 PM. Two shows, one night (Raw live; SmackDown taped).",
+    "venueId": "capital-one-arena",
+    "layout": "wrestling",
+    "description": "WWE brings a double taping of Raw and SmackDown to Capital One Arena.",
+    "officialUrl": "https://www.wwe.com/event/two-shows-one-night-raw-smackdown-1",
+    "ticketUrl": "https://www.capitalonearena.com/events/detail/wwe-1226",
+    "sources": [
+      {
+        "label": "WWE.com — Two Shows, One Night: Raw & SmackDown",
+        "url": "https://www.wwe.com/event/two-shows-one-night-raw-smackdown-1",
+        "type": "official"
+      },
+      {
+        "label": "Capital One Arena — WWE Raw & SmackDown",
+        "url": "https://www.capitalonearena.com/events/detail/wwe-1226",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "WWE.com and Capital One Arena list Dec 21, 6:30 PM."
+    },
+    "image": "perf-wwe-raw",
+    "imageCaption": "WWE Raw production photo from a 2014 event (not this venue).",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wizards-vs-raptors-2026-12-22",
+    "title": "Washington Wizards vs. Toronto Raptors",
+    "performers": [
+      "Washington Wizards",
+      "Toronto Raptors"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2026-12-22",
+    "time": null,
+    "timeNote": "Start time not shown in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the Toronto Raptors visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "NBA.com — Wizards 2026-27 game notes",
+        "url": "https://www.nba.com/gamenotes/wizards.pdf",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 0.85
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wizards-vs-cavaliers-2026-12-23",
+    "title": "Washington Wizards vs. Cleveland Cavaliers",
+    "performers": [
+      "Washington Wizards",
+      "Cleveland Cavaliers"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2026-12-23",
+    "time": null,
+    "timeNote": "Start time not shown in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the Cleveland Cavaliers visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "NBA.com — Wizards 2026-27 game notes",
+        "url": "https://www.nba.com/gamenotes/wizards.pdf",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 0.95
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wizards-vs-blazers-2026-12-26",
+    "title": "Washington Wizards vs. Portland Trail Blazers",
+    "performers": [
+      "Washington Wizards",
+      "Portland Trail Blazers"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2026-12-26",
+    "time": "13:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the Portland Trail Blazers visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "NBA.com — Wizards 2026-27 game notes",
+        "url": "https://www.nba.com/gamenotes/wizards.pdf",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 0.8
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-jackets-2026-12-26",
+    "title": "Washington Capitals vs. Columbus Blue Jackets",
+    "performers": [
+      "Washington Capitals",
+      "Columbus Blue Jackets"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2026-12-26",
+    "time": "19:00",
+    "timeNote": "The Capitals' schedule release lists 7 PM; the team's third-jersey announcement lists 8 PM. Confirm on NHL.com.",
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the Columbus Blue Jackets visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "ravens-vs-browns-2026-12-27",
+    "title": "Baltimore Ravens vs. Cleveland Browns",
+    "performers": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
+    ],
+    "primaryPerformer": "Baltimore Ravens",
+    "category": "nfl",
+    "categoryLabel": "NFL",
+    "date": "2026-12-27",
+    "time": "13:00",
+    "timeNote": "Week 16. NFL kickoff times can be flexed.",
+    "venueId": "mt-bank-stadium",
+    "layout": "football",
+    "description": "NFL Week 16 AFC North matchup at M&T Bank Stadium.",
+    "officialUrl": "https://www.baltimoreravens.com/news/baltimore-ravens-2026-schedule",
+    "ticketUrl": "https://www.baltimoreravens.com/tickets/",
+    "sources": [
+      {
+        "label": "BaltimoreRavens.com — Ravens 2026 schedule",
+        "url": "https://www.baltimoreravens.com/news/baltimore-ravens-2026-schedule",
+        "type": "official"
+      },
+      {
+        "label": "WMAR-2 News — 2026 Ravens schedule",
+        "url": "https://www.wmar2news.com/ravens/2026-ravens-schedule-features-historic-international-game-four-primetime-contests",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed on BaltimoreRavens.com; corroborated by WMAR-2."
+    },
+    "image": "venue-mt-bank-stadium",
+    "priceScale": 1.1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "tso-2026-12-27-matinee",
+    "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve (3 PM)",
+    "performers": [
+      "Trans-Siberian Orchestra"
+    ],
+    "primaryPerformer": "Trans-Siberian Orchestra",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2026-12-27",
+    "time": "15:00",
+    "timeNote": "Matinee — a second show plays at 7:30 PM.",
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "TSO's 30th-anniversary winter tour of 'The Ghosts of Christmas Eve'.",
+    "officialUrl": "https://www.capitalonearena.com/events",
+    "ticketUrl": "https://www.capitalonearena.com/events",
+    "sources": [
+      {
+        "label": "Capital One Arena events (TSO, Dec 27 3:00 PM)",
+        "url": "https://www.capitalonearena.com/events",
+        "type": "official"
+      },
+      {
+        "label": "Blabbermouth — TSO 30th-anniversary tour dates",
+        "url": "https://blabbermouth.net/news/trans-siberian-orchestra-announces-30th-anniversary-tour-for-november-december-2026",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed by Capital One Arena; both show times in tour announcement."
+    },
+    "image": "perf-tso",
+    "priceScale": 0.75
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "tso-2026-12-27-evening",
+    "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve (7:30 PM)",
+    "performers": [
+      "Trans-Siberian Orchestra"
+    ],
+    "primaryPerformer": "Trans-Siberian Orchestra",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2026-12-27",
+    "time": "19:30",
+    "timeNote": "Evening show — a matinee plays at 3 PM.",
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "TSO's 30th-anniversary winter tour of 'The Ghosts of Christmas Eve'.",
+    "officialUrl": "https://www.capitalonearena.com/events",
+    "ticketUrl": "https://www.capitalonearena.com/events",
+    "sources": [
+      {
+        "label": "Blabbermouth — TSO 30th-anniversary tour dates",
+        "url": "https://blabbermouth.net/news/trans-siberian-orchestra-announces-30th-anniversary-tour-for-november-december-2026",
+        "type": "press"
+      },
+      {
+        "label": "SeatGeek — TSO 30th anniversary tour dates",
+        "url": "https://seatgeek.com/blog/trans-siberian-orchestra-30th-anniversary-winter-tour-the-ghosts-of-christmas-eve-dates-presales-and-tickets",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "7:30 PM show listed in the tour announcement and SeatGeek; arena page we could check showed the 3 PM show."
+    },
+    "image": "perf-tso",
+    "priceScale": 0.8
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": true,
+    "trending": true,
+    "id": "capitals-vs-oilers-2026-12-28",
+    "title": "Washington Capitals vs. Edmonton Oilers",
+    "performers": [
+      "Washington Capitals",
+      "Edmonton Oilers"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2026-12-28",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the Edmonton Oilers visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1.35
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "trixie-mattel-nye-2026-12-31",
+    "title": "New Year's Eve with DJ Trixie Mattel",
+    "performers": [
+      "Trixie Mattel"
+    ],
+    "primaryPerformer": "Trixie Mattel",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2026-12-31",
+    "time": "22:00",
+    "timeNote": "Doors 9:00 PM.",
+    "venueId": "the-anthem",
+    "layout": "hall",
+    "description": "Ring in 2027 at The Anthem with a DJ set from Trixie Mattel.",
+    "officialUrl": "https://impconcerts.com/?p=435639",
+    "ticketUrl": "https://www.theanthemdc.com/",
+    "sources": [
+      {
+        "label": "I.M.P. (The Anthem's operator) — event page",
+        "url": "https://impconcerts.com/?p=435639",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed by the venue operator I.M.P."
+    },
+    "image": "perf-trixie-mattel",
+    "priceScale": 0.75
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-hurricanes-2027-01-14",
+    "title": "Washington Capitals vs. Carolina Hurricanes",
+    "performers": [
+      "Washington Capitals",
+      "Carolina Hurricanes"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2027-01-14",
+    "time": null,
+    "timeNote": "Start time not listed in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the Carolina Hurricanes visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1.15
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-avalanche-2027-01-16",
+    "title": "Washington Capitals vs. Colorado Avalanche",
+    "performers": [
+      "Washington Capitals",
+      "Colorado Avalanche"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2027-01-16",
+    "time": null,
+    "timeNote": "Start time not listed in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the Colorado Avalanche visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1.15
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "capitals-vs-islanders-2027-01-22",
+    "title": "Washington Capitals vs. New York Islanders",
+    "performers": [
+      "Washington Capitals",
+      "New York Islanders"
+    ],
+    "primaryPerformer": "Washington Capitals",
+    "category": "nhl",
+    "categoryLabel": "NHL",
+    "date": "2027-01-22",
+    "time": null,
+    "timeNote": "Start time not listed in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "hockey",
+    "description": "NHL regular-season hockey: the New York Islanders visit the Washington Capitals at Capital One Arena.",
+    "officialUrl": "https://www.nhl.com/capitals/schedule",
+    "ticketUrl": "https://www.nhl.com/capitals/tickets",
+    "sources": [
+      {
+        "label": "NHL.com — Capitals announce 2026-27 regular-season schedule",
+        "url": "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule",
+        "type": "official"
+      },
+      {
+        "label": "NHL.com — Capitals schedule",
+        "url": "https://www.nhl.com/capitals/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date, opponent and home/away confirmed against NHL.com / Capital One Arena listings."
+    },
+    "image": "game-capitals",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "jeff-dunham-2027-01-23",
+    "title": "Jeff Dunham",
+    "performers": [
+      "Jeff Dunham"
+    ],
+    "primaryPerformer": "Jeff Dunham",
+    "category": "comedy",
+    "categoryLabel": "Comedy",
+    "date": "2027-01-23",
+    "time": "15:00",
+    "timeNote": null,
+    "venueId": "dar-constitution-hall",
+    "layout": "theater",
+    "description": "The ventriloquist comedian and his cast of characters at DAR Constitution Hall.",
+    "officialUrl": "https://www.ticketnews.com/2026/09/jeff-dunham-washington-tickets-on-sale-at-dar-constitution-hall/",
+    "ticketUrl": "https://www.dar.org/constitution-hall",
+    "sources": [
+      {
+        "label": "TicketNews — Jeff Dunham Washington on sale",
+        "url": "https://www.ticketnews.com/2026/09/jeff-dunham-washington-tickets-on-sale-at-dar-constitution-hall/",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Reported by TicketNews."
+    },
+    "image": "perf-jeff-dunham",
+    "priceScale": 0.65
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "fantasia-anthony-hamilton-2027-02-05",
+    "title": "Fantasia & Anthony Hamilton: Love of Soul Tour",
+    "performers": [
+      "Fantasia",
+      "Anthony Hamilton",
+      "October London"
+    ],
+    "primaryPerformer": "Fantasia",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2027-02-05",
+    "time": null,
+    "timeNote": "Show time not listed in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "Fantasia and Anthony Hamilton co-headline with special guest October London.",
+    "officialUrl": "https://www.ticketnews.com/2026/09/fantasia-anthony-hamilton-love-of-soul-tour-2027/",
+    "ticketUrl": "https://www.capitalonearena.com/events",
+    "sources": [
+      {
+        "label": "TicketNews — Love of Soul Tour 2027",
+        "url": "https://www.ticketnews.com/2026/09/fantasia-anthony-hamilton-love-of-soul-tour-2027/",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Tour date reported by TicketNews; confirm on the arena calendar."
+    },
+    "image": "perf-fantasia",
+    "priceScale": 0.9
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "dancing-with-the-stars-live-2027-02-07",
+    "title": "Dancing with the Stars: Live!",
+    "performers": [
+      "Dancing with the Stars"
+    ],
+    "primaryPerformer": "Dancing with the Stars",
+    "category": "other",
+    "categoryLabel": "Live Entertainment",
+    "date": "2027-02-07",
+    "time": null,
+    "timeNote": "Show time not listed in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "The live touring production of the ballroom competition series.",
+    "officialUrl": "https://www.ticketnews.com/2026/10/dancing-with-the-stars-washington-tickets-on-sale-at-capital-one-arena/",
+    "ticketUrl": "https://www.capitalonearena.com/events",
+    "sources": [
+      {
+        "label": "TicketNews — DWTS Washington on sale at Capital One Arena",
+        "url": "https://www.ticketnews.com/2026/10/dancing-with-the-stars-washington-tickets-on-sale-at-capital-one-arena/",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Reported by TicketNews."
+    },
+    "image": "venue-capital-one-arena-concert",
+    "priceScale": 0.85
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "morgan-jay-2027-02-12-early",
+    "title": "Morgan Jay — Special Taping (7 PM)",
+    "performers": [
+      "Morgan Jay"
+    ],
+    "primaryPerformer": "Morgan Jay",
+    "category": "comedy",
+    "categoryLabel": "Comedy",
+    "date": "2027-02-12",
+    "time": "19:00",
+    "timeNote": "Early show — a second show plays at 9:30 PM.",
+    "venueId": "warner-theatre",
+    "layout": "theater",
+    "description": "Comedian and musician Morgan Jay tapes his upcoming special at the Warner Theatre.",
+    "officialUrl": "https://wjla.com/news/local/comedian-morgan-jay-tape-upcoming-special-washington-dc-warner-theatre",
+    "ticketUrl": "https://www.warnertheatredc.com/",
+    "sources": [
+      {
+        "label": "WJLA — Morgan Jay to tape special at the Warner Theatre",
+        "url": "https://wjla.com/news/local/comedian-morgan-jay-tape-upcoming-special-washington-dc-warner-theatre",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Reported by WJLA (ABC7)."
+    },
+    "image": "perf-morgan-jay",
+    "priceScale": 0.55
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "morgan-jay-2027-02-12-late",
+    "title": "Morgan Jay — Special Taping (9:30 PM)",
+    "performers": [
+      "Morgan Jay"
+    ],
+    "primaryPerformer": "Morgan Jay",
+    "category": "comedy",
+    "categoryLabel": "Comedy",
+    "date": "2027-02-12",
+    "time": "21:30",
+    "timeNote": "Late show — an early show plays at 7 PM.",
+    "venueId": "warner-theatre",
+    "layout": "theater",
+    "description": "Comedian and musician Morgan Jay tapes his upcoming special at the Warner Theatre.",
+    "officialUrl": "https://wjla.com/news/local/comedian-morgan-jay-tape-upcoming-special-washington-dc-warner-theatre",
+    "ticketUrl": "https://www.warnertheatredc.com/",
+    "sources": [
+      {
+        "label": "WJLA — Morgan Jay to tape special at the Warner Theatre",
+        "url": "https://wjla.com/news/local/comedian-morgan-jay-tape-upcoming-special-washington-dc-warner-theatre",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Reported by WJLA (ABC7)."
+    },
+    "image": "perf-morgan-jay",
+    "priceScale": 0.55
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": true,
+    "trending": true,
+    "id": "gracie-abrams-2027-03-04",
+    "title": "Gracie Abrams: Look at My Life Tour",
+    "performers": [
+      "Gracie Abrams"
+    ],
+    "primaryPerformer": "Gracie Abrams",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2027-03-04",
+    "time": "20:00",
+    "timeNote": "Night 1 of 2.",
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "Gracie Abrams brings her largest headline run to date to Capital One Arena for two nights.",
+    "officialUrl": "https://www.capitalonearena.com/events/detail/gracie-abrams-030427",
+    "ticketUrl": "https://www.capitalonearena.com/events/detail/gracie-abrams-030427",
+    "sources": [
+      {
+        "label": "Capital One Arena — Gracie Abrams",
+        "url": "https://www.capitalonearena.com/events/detail/gracie-abrams-030427",
+        "type": "official"
+      },
+      {
+        "label": "WCBM — Gracie Abrams brings tour to DC in 2027",
+        "url": "https://wcbm.com/local-story/gracie-abrams-brings-look-at-my-life-tour-to-dcs-capital-one-arena-in-2027/",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Capital One Arena lists March 4 & 5, 2027."
+    },
+    "image": "perf-gracie-abrams",
+    "priceScale": 1.15
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "gracie-abrams-2027-03-05",
+    "title": "Gracie Abrams: Look at My Life Tour",
+    "performers": [
+      "Gracie Abrams"
+    ],
+    "primaryPerformer": "Gracie Abrams",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2027-03-05",
+    "time": null,
+    "timeNote": "Night 2 of 2. Start time not shown in the source we could check.",
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "Second night of Gracie Abrams' Look at My Life Tour in Washington.",
+    "officialUrl": "https://www.capitalonearena.com/events/detail/gracie-abrams-030427",
+    "ticketUrl": "https://www.capitalonearena.com/events/detail/gracie-abrams-030427",
+    "sources": [
+      {
+        "label": "Capital One Arena — Gracie Abrams",
+        "url": "https://www.capitalonearena.com/events/detail/gracie-abrams-030427",
+        "type": "official"
+      },
+      {
+        "label": "WCBM — Gracie Abrams brings tour to DC in 2027",
+        "url": "https://wcbm.com/local-story/gracie-abrams-brings-look-at-my-life-tour-to-dcs-capital-one-arena-in-2027/",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Capital One Arena lists March 4 & 5, 2027."
+    },
+    "image": "perf-gracie-abrams",
+    "priceScale": 1.1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "wizards-vs-76ers-2027-03-18",
+    "title": "Washington Wizards vs. Philadelphia 76ers",
+    "performers": [
+      "Washington Wizards",
+      "Philadelphia 76ers"
+    ],
+    "primaryPerformer": "Washington Wizards",
+    "category": "nba",
+    "categoryLabel": "NBA",
+    "date": "2027-03-18",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "basketball",
+    "description": "NBA regular-season basketball: the Philadelphia 76ers visit the Washington Wizards at Capital One Arena.",
+    "officialUrl": "https://www.nba.com/wizards/schedule",
+    "ticketUrl": "https://www.nba.com/wizards/tickets",
+    "sources": [
+      {
+        "label": "Capital One Arena — Wizards vs. 76ers",
+        "url": "https://www.capitalonearena.com/events/detail/washington-wizards-vs-philadelphia-76ers-03182027",
+        "type": "official"
+      },
+      {
+        "label": "NBA.com — Wizards schedule",
+        "url": "https://www.nba.com/wizards/schedule",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Listed as a Wizards home game on NBA.com (team schedule / official game notes). Schedules can change — confirm before travelling."
+    },
+    "image": "game-wizards",
+    "priceScale": 0.95
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": true,
+    "id": "def-leppard-goo-goo-dolls-2027-03-21",
+    "title": "Def Leppard and Goo Goo Dolls",
+    "performers": [
+      "Def Leppard",
+      "Goo Goo Dolls"
+    ],
+    "primaryPerformer": "Def Leppard",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2027-03-21",
+    "time": "19:00",
+    "timeNote": null,
+    "venueId": "capital-one-arena",
+    "layout": "concert",
+    "description": "Arena-rock double bill: Def Leppard with Goo Goo Dolls.",
+    "officialUrl": "https://www.capitalonearena.com/events/detail/def-leppard-goo-goo-dolls-03212027",
+    "ticketUrl": "https://www.capitalonearena.com/events/detail/def-leppard-goo-goo-dolls-03212027",
+    "sources": [
+      {
+        "label": "Capital One Arena — Def Leppard and Goo Goo Dolls",
+        "url": "https://www.capitalonearena.com/events/detail/def-leppard-goo-goo-dolls-03212027",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Capital One Arena event page."
+    },
+    "image": "perf-def-leppard",
+    "priceScale": 1
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": true,
+    "trending": true,
+    "id": "nationals-vs-phillies-2027-03-25",
+    "title": "Washington Nationals vs. Philadelphia Phillies — Opening Day",
+    "performers": [
+      "Washington Nationals",
+      "Philadelphia Phillies"
+    ],
+    "primaryPerformer": "Washington Nationals",
+    "category": "mlb",
+    "categoryLabel": "MLB",
+    "date": "2027-03-25",
+    "time": "16:05",
+    "timeNote": null,
+    "venueId": "nationals-park",
+    "layout": "baseball",
+    "description": "Opening Day 2027 — the earliest season start in Nationals history — against the Phillies at Nationals Park.",
+    "officialUrl": "https://www.mlb.com/nationals/press-release/washington-nationals-announce-2027-schedule",
+    "ticketUrl": "https://www.mlb.com/nationals/tickets/single-game-tickets",
+    "sources": [
+      {
+        "label": "MLB.com — Washington Nationals announce 2027 schedule",
+        "url": "https://www.mlb.com/nationals/press-release/washington-nationals-announce-2027-schedule",
+        "type": "official"
+      },
+      {
+        "label": "MLB.com — Phillies 2027 schedule release",
+        "url": "https://www.mlb.com/press-release/2027-mlb-season-schedule-announced-phillies-home-opener-set-for-thursday-april-1-against-the-washington-nationals",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "official",
+      "notes": "Date/opponent from MLB.com; 4:05 PM from the Nationals' single-game ticket page."
+    },
+    "image": "venue-nationals-park",
+    "priceScale": 1.25
+  },
+  {
+    "timezone": "America/New_York",
+    "checkedOn": "2026-12-01",
+    "featured": false,
+    "trending": false,
+    "id": "riley-green-2027-07-22",
+    "title": "Riley Green: That's Just Me Tour",
+    "performers": [
+      "Riley Green"
+    ],
+    "primaryPerformer": "Riley Green",
+    "category": "concert",
+    "categoryLabel": "Concert",
+    "date": "2027-07-22",
+    "time": null,
+    "timeNote": "Show time not listed in the source we could check.",
+    "venueId": "merriweather-post-pavilion",
+    "layout": "amphitheater",
+    "description": "Country star Riley Green brings his That's Just Me Tour to Merriweather.",
+    "officialUrl": "https://www.wmar2news.com/news/region/howard-county/riley-green-is-coming-to-merriweather-post-pavilion-in-2027-heres-when-tickets-go-on-sale",
+    "ticketUrl": "https://merriweathermusic.com/",
+    "sources": [
+      {
+        "label": "WMAR-2 News — Riley Green coming to Merriweather in 2027",
+        "url": "https://www.wmar2news.com/news/region/howard-county/riley-green-is-coming-to-merriweather-post-pavilion-in-2027-heres-when-tickets-go-on-sale",
+        "type": "press"
+      }
+    ],
+    "verification": {
+      "status": "press",
+      "notes": "Reported by WMAR-2 News."
+    },
+    "image": "perf-riley-green",
+    "priceScale": 0.85
+  }
+]

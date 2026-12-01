@@ -1,0 +1,57 @@
+{
+  "perf-pentatonix": {
+    "src": "images/perf-pentatonix.jpg",
+    "title": "Pentatonix 2015",
+    "author": "Ralph Arvesen",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pentatonix_2015.jpg",
+    "credit": "https://www.flickr.com/photos/rarvesen/21036296972/",
+    "dateTaken": "2015-08-29",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "perf-def-leppard": {
+    "src": "images/perf-def-leppard.jpg",
+    "title": "Def Leppard (14825665090)",
+    "author": "Morgan Williams",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Def_Leppard_(14825665090).jpg",
+    "credit": "Def Leppard",
+    "dateTaken": "2014-08-23 15:40",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "perf-fantasia": {
+    "src": "images/perf-fantasia.jpg",
+    "title": "Fantasia Barrino",
+    "author": "Jyle Dupuis from Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fantasia_Barrino.jpg",
+    "credit": "Fantasia Barrino",
+    "dateTaken": "2009-02-12 15:50",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "perf-brett-goldstein": {
+    "src": "images/perf-brett-goldstein.jpg",
+    "title": "Brett Goldstein at the 2015 Sci-Fi-London Film Festival",
+    "author": "Dilated Time",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brett_Goldstein_at_the_2015_Sci-Fi-London_Film_Festival.jpg",
+    "credit": "https://www.flickr.com/photos/dilatedtime/31559754122/",
+    "dateTaken": "2015-06-07 21:24:17",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  },
+  "perf-nick-cannon": {
+    "src": "images/perf-nick-cannon.jpg",
+    "title": "Nick Cannon by David Shankbone",
+    "author": "David Shankbone",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nick_Cannon_by_David_Shankbone.jpg",
+    "credit": "Nick Cannon David Shankbone 2010 NYC",
+    "dateTaken": "Taken on 5 August 2010",
+    "modified": "Resized/re-encoded to max 1400px JPEG; otherwise unaltered (cropping is done visually via CSS object-fit)."
+  }
+}
